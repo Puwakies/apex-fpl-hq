@@ -1,223 +1,223 @@
 {
-  "updated": "2026-11-26T17:25:00.434Z",
+  "updated": "2026-12-08T00:30:01.032Z",
   "likely_rises": [
     {
-      "player": "Okafor",
-      "team": "LEE",
-      "pos": "MID",
-      "net_transfers": 127286,
-      "net_rate": 79.554,
-      "price": 5.7,
+      "player": "Mateta",
+      "team": "CRY",
+      "pos": "FWD",
+      "net_transfers": 47118,
+      "net_rate": 29.449,
+      "price": 6.3,
       "price_change": 0
     },
     {
-      "player": "Williams-Barnett",
-      "team": "TOT",
+      "player": "Mbaye",
+      "team": "AVL",
       "pos": "MID",
-      "net_transfers": 27010,
-      "net_rate": 67.525,
-      "price": 4.4,
+      "net_transfers": 2597,
+      "net_rate": 25.97,
+      "price": 6,
       "price_change": 0
     },
     {
-      "player": "Wirtz",
-      "team": "LIV",
+      "player": "O.Dango",
+      "team": "BRE",
       "pos": "MID",
-      "net_transfers": 501901,
-      "net_rate": 42.534,
-      "price": 7.4,
-      "price_change": 0.1
-    },
-    {
-      "player": "Arrizabalaga",
-      "team": "ARS",
-      "pos": "GK",
-      "net_transfers": 3992,
-      "net_rate": 39.92,
-      "price": 4.9,
+      "net_transfers": 27154,
+      "net_rate": 24.685,
+      "price": 6.2,
       "price_change": 0
     },
     {
-      "player": "Ngumoha",
-      "team": "LIV",
+      "player": "Yeremy",
+      "team": "CRY",
       "pos": "MID",
-      "net_transfers": 21644,
-      "net_rate": 30.92,
-      "price": 5.7,
+      "net_transfers": 6750,
+      "net_rate": 22.5,
+      "price": 5.5,
       "price_change": 0
-    },
-    {
-      "player": "Hill",
-      "team": "BOU",
-      "pos": "DEF",
-      "net_transfers": 126404,
-      "net_rate": 26.334,
-      "price": 5.7,
-      "price_change": 0.1
     },
     {
       "player": "Emegha",
       "team": "CHE",
       "pos": "FWD",
-      "net_transfers": 2527,
-      "net_rate": 25.27,
+      "net_transfers": 24492,
+      "net_rate": 22.265,
       "price": 4.9,
       "price_change": 0
     },
     {
-      "player": "Wan-Bissaka",
+      "player": "Madjo",
       "team": "AVL",
+      "pos": "FWD",
+      "net_transfers": 6130,
+      "net_rate": 20.433,
+      "price": 5.3,
+      "price_change": 0
+    },
+    {
+      "player": "Estêvão",
+      "team": "CHE",
+      "pos": "MID",
+      "net_transfers": 16340,
+      "net_rate": 18.156,
+      "price": 6.3,
+      "price_change": 0
+    },
+    {
+      "player": "Muniz",
+      "team": "FUL",
+      "pos": "FWD",
+      "net_transfers": 16248,
+      "net_rate": 18.053,
+      "price": 5.3,
+      "price_change": 0
+    },
+    {
+      "player": "Cunha",
+      "team": "MUN",
+      "pos": "MID",
+      "net_transfers": 86672,
+      "net_rate": 14.943,
+      "price": 7.7,
+      "price_change": 0
+    },
+    {
+      "player": "Elvedi",
+      "team": "LEE",
       "pos": "DEF",
-      "net_transfers": 4848,
-      "net_rate": 24.24,
+      "net_transfers": 4182,
+      "net_rate": 13.94,
       "price": 4.5,
       "price_change": 0
     },
     {
-      "player": "Madueke",
-      "team": "ARS",
+      "player": "Caicedo",
+      "team": "CHE",
       "pos": "MID",
-      "net_transfers": 16478,
-      "net_rate": 23.54,
-      "price": 6.2,
+      "net_transfers": 13789,
+      "net_rate": 12.535,
+      "price": 5.3,
       "price_change": 0
     },
     {
-      "player": "Van den Berg",
-      "team": "BRE",
-      "pos": "DEF",
-      "net_transfers": 1923,
-      "net_rate": 19.23,
-      "price": 4.9,
-      "price_change": 0
-    },
-    {
-      "player": "Trafford",
-      "team": "LEE",
-      "pos": "GK",
-      "net_transfers": 144813,
-      "net_rate": 17.447,
+      "player": "Rudoni",
+      "team": "COV",
+      "pos": "MID",
+      "net_transfers": 44603,
+      "net_rate": 11.738,
       "price": 5.1,
       "price_change": 0.1
-    },
-    {
-      "player": "Kluivert",
-      "team": "BOU",
-      "pos": "MID",
-      "net_transfers": 20878,
-      "net_rate": 17.398,
-      "price": 5.9,
-      "price_change": 0
     }
   ],
   "likely_falls": [
     {
-      "player": "Tel",
-      "team": "TOT",
-      "pos": "MID",
-      "net_transfers": -6803,
-      "net_rate": -22.677,
-      "price": 5.6,
-      "price_change": 0
-    },
-    {
-      "player": "Penders",
-      "team": "CHE",
-      "pos": "GK",
-      "net_transfers": -3456,
-      "net_rate": -11.52,
-      "price": 4.4,
-      "price_change": 0
-    },
-    {
-      "player": "Tarkowski",
-      "team": "EVE",
-      "pos": "DEF",
-      "net_transfers": -186662,
-      "net_rate": -10.98,
-      "price": 6.2,
-      "price_change": 0
-    },
-    {
-      "player": "Doku",
-      "team": "MCI",
-      "pos": "MID",
-      "net_transfers": -42048,
-      "net_rate": -10.512,
-      "price": 7.5,
-      "price_change": 0
-    },
-    {
-      "player": "Gakpo",
+      "player": "Barcola",
       "team": "LIV",
       "pos": "MID",
-      "net_transfers": -64106,
-      "net_rate": -10.017,
-      "price": 7.1,
+      "net_transfers": -82619,
+      "net_rate": -23.605,
+      "price": 8.1,
       "price_change": 0
     },
     {
-      "player": "Iroegbunam",
-      "team": "HUL",
+      "player": "Okafor",
+      "team": "LEE",
       "pos": "MID",
-      "net_transfers": -962,
-      "net_rate": -9.62,
-      "price": 5,
+      "net_transfers": -40063,
+      "net_rate": -16.025,
+      "price": 5.8,
       "price_change": 0
     },
     {
-      "player": "Neto",
-      "team": "CHE",
+      "player": "Bobb",
+      "team": "FUL",
       "pos": "MID",
-      "net_transfers": -41601,
-      "net_rate": -9.455,
-      "price": 6.6,
+      "net_transfers": -2256,
+      "net_rate": -7.52,
+      "price": 5.5,
       "price_change": 0
     },
     {
-      "player": "Marmoush",
-      "team": "TOT",
-      "pos": "FWD",
-      "net_transfers": -21505,
-      "net_rate": -9.35,
-      "price": 7,
+      "player": "Mac Allister",
+      "team": "LIV",
+      "pos": "MID",
+      "net_transfers": -8529,
+      "net_rate": -7.107,
+      "price": 5.4,
+      "price_change": 0
+    },
+    {
+      "player": "Dunk",
+      "team": "BHA",
+      "pos": "DEF",
+      "net_transfers": -7065,
+      "net_rate": -6.423,
+      "price": 4.5,
+      "price_change": 0
+    },
+    {
+      "player": "McAtee",
+      "team": "NFO",
+      "pos": "MID",
+      "net_transfers": -605,
+      "net_rate": -6.05,
+      "price": 5.5,
       "price_change": 0
     },
     {
       "player": "Kostoulas",
       "team": "BHA",
       "pos": "FWD",
-      "net_transfers": -79251,
-      "net_rate": -9.215,
-      "price": 5.7,
-      "price_change": -0.1
-    },
-    {
-      "player": "Yalcouyé",
-      "team": "BHA",
-      "pos": "MID",
-      "net_transfers": -20480,
-      "net_rate": -8.904,
-      "price": 4.4,
+      "net_transfers": -32428,
+      "net_rate": -5.791,
+      "price": 5.5,
       "price_change": 0
     },
     {
-      "player": "Xhaka",
+      "player": "E.Le Fée",
       "team": "SUN",
       "pos": "MID",
-      "net_transfers": -17856,
-      "net_rate": -8.503,
-      "price": 5.3,
+      "net_transfers": -10917,
+      "net_rate": -5.458,
+      "price": 5.6,
       "price_change": 0
     },
     {
-      "player": "Cherki",
-      "team": "MCI",
+      "player": "Palacios",
+      "team": "IPS",
       "pos": "MID",
-      "net_transfers": -263230,
-      "net_rate": -8.464,
-      "price": 7.8,
+      "net_transfers": -539,
+      "net_rate": -5.39,
+      "price": 5,
+      "price_change": 0
+    },
+    {
+      "player": "King",
+      "team": "FUL",
+      "pos": "MID",
+      "net_transfers": -10491,
+      "net_rate": -5.245,
+      "price": 5.2,
       "price_change": -0.1
+    },
+    {
+      "player": "Henderson",
+      "team": "CHE",
+      "pos": "MID",
+      "net_transfers": -4623,
+      "net_rate": -5.137,
+      "price": 4.9,
+      "price_change": 0
+    },
+    {
+      "player": "Kroupi.Jr",
+      "team": "BOU",
+      "pos": "MID",
+      "net_transfers": -4024,
+      "net_rate": -5.03,
+      "price": 7.3,
+      "price_change": 0
     }
   ]
 }
