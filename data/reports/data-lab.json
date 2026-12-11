@@ -1,118 +1,145 @@
 {
- "gw": 12,
- "agent": "data-lab",
- "checked": "2026-11-27",
- "season": "2026/27",
- "files": {
-  "squad": "OK (15 players, gw12, picks_gw11)",
-  "xpts": "OK (150 rows, gw12)",
-  "league": "PARTIAL (context only, context GW=11 = standings through GW11; differentials/template arrays empty)",
-  "news": "OK (40 items, none on squad players)",
-  "price": "OK (12 rises/12 falls)",
-  "gemini": "OK (gw12)",
-  "player_pool": "EMPTY (players: [] , gw12)"
- },
- "updated": "all 2026-11-26T17:24-17:25Z",
- "missing": [
-  "player_pool.players (empty array)"
- ],
- "stop": true,
- "stop_reason": "player_pool.json has 0 players; Apps Script push incomplete for this file. All other files present and GW12.",
- "squad": {
-  "team": "Puwakies Jjimyang",
-  "captain": "Gro\u00df",
-  "vice": "Haaland",
-  "bank": 1.8,
-  "value": 104.2,
-  "total_points": 714,
-  "overall_rank": 318806,
-  "chips_used": [
-   "BB@GW2",
-   "WC@GW3",
-   "TC@GW4",
-   "FH@GW9"
+  "gw": 15,
+  "agent": "data-lab",
+  "season": "2026/27",
+  "files": {
+    "squad": "OK (15 players, gw15, picks_gw14, updated 2026-12-08T00:29:54Z)",
+    "xpts": "OK (150 rows, gw15, 2026-12-08T00:29:56Z)",
+    "league": "PARTIAL (18 managers, context GW=14 standings; differentials/template arrays empty; rank 5, 871 pts, gap 31 to ztorlafax 902)",
+    "news": "OK (40 items, 2026-12-08T00:29:59Z)",
+    "price": "OK (12 rises/12 falls, 2026-12-08T00:30:01Z)",
+    "gemini": "OK (gw15, 2026-12-08T00:30:02Z)",
+    "player_pool": "EMPTY (players: [], gw15, 2026-12-08T00:30:03Z)"
+  },
+  "missing": [
+    "player_pool.players (empty array)"
   ],
-  "chips_left": [
-   "WC x1"
+  "stop": false,
+  "stop_reason": "player_pool.json has zero rows; Apps Script push incomplete for that file",
+  "squad": {
+    "captain": "Calvert-Lewin",
+    "vice": "Barnes",
+    "bank": 3.7,
+    "value": 105.4,
+    "chips_used": [
+      "BB@GW2",
+      "WC@GW3",
+      "TC@GW4",
+      "FH@GW9"
+    ],
+    "chips_left": [
+      "WC×1"
+    ],
+    "xi": [
+      "Trafford",
+      "Muharemović",
+      "De Cuyper",
+      "Konsa",
+      "Rogers",
+      "Barnes",
+      "Groß",
+      "Tavernier",
+      "Wirtz",
+      "Haaland",
+      "Calvert-Lewin"
+    ],
+    "bench": [
+      "Kinsky",
+      "Van Hecke",
+      "Egan",
+      "Isak"
+    ],
+    "squad_xpts": {
+      "Trafford": 5.42,
+      "Muharemović": 5.95,
+      "De Cuyper": 6.23,
+      "Konsa": 3.95,
+      "Rogers": 2.11,
+      "Barnes": 10.27,
+      "Groß": 5.74,
+      "Tavernier": 2.91,
+      "Wirtz": 11.44,
+      "Haaland": 5.71,
+      "Calvert-Lewin": 6.9,
+      "Kinsky": 7.53,
+      "Van Hecke": 7.06,
+      "Egan": 4.11,
+      "Isak": 4.11
+    }
+  },
+  "top_xpts": [
+    [
+      "Wirtz",
+      "LIV",
+      "MID",
+      11.44
+    ],
+    [
+      "Barnes",
+      "NEW",
+      "MID",
+      10.27
+    ],
+    [
+      "B.Fernandes",
+      "MUN",
+      "MID",
+      9.61
+    ],
+    [
+      "Roefs",
+      "SUN",
+      "GK",
+      8.8
+    ],
+    [
+      "Tzolakis",
+      "HUL",
+      "GK",
+      8.76
+    ],
+    [
+      "Rudoni",
+      "COV",
+      "MID",
+      8.54
+    ],
+    [
+      "Szoboszlai",
+      "LIV",
+      "MID",
+      8.11
+    ],
+    [
+      "Mukiele",
+      "SUN",
+      "DEF",
+      8.1
+    ],
+    [
+      "Verbruggen",
+      "BHA",
+      "GK",
+      7.88
+    ],
+    [
+      "Hume",
+      "SUN",
+      "DEF",
+      7.88
+    ]
   ],
-  "xi": [
-   "Kinsky",
-   "De Cuyper",
-   "Van Hecke",
-   "Konsa",
-   "Calafiori",
-   "Rogers",
-   "Palmer",
-   "Gro\u00df",
-   "Tavernier",
-   "Haaland",
-   "Isak"
+  "gemini": {
+    "captain": "Wirtz",
+    "captain_xpts": 11.44,
+    "vice": "Barnes",
+    "transfer": "Groß -> B.Fernandes",
+    "chip": null,
+    "projected_xpts": 64.25
+  },
+  "notes": [
+    "Real captain Calvert-Lewin differs from Gemini Wirtz",
+    "Gemini XI includes Isak/Egan/Muharemovic mismatches vs real squad; B.Fernandes not owned (11.6m, bank 3.7 + Groß 6.4 = 10.1, unaffordable)"
   ],
-  "bench": [
-   "Leno",
-   "Barnes",
-   "Wissa",
-   "Egan"
-  ]
- },
- "top_xpts": [
-  [
-   "Hill",
-   "BOU",
-   "DEF",
-   11.09
-  ],
-  [
-   "McBurnie",
-   "HUL",
-   "FWD",
-   10.48
-  ],
-  [
-   "Muharemovi\u0107",
-   "LEE",
-   "DEF",
-   10.18
-  ],
-  [
-   "Van Hecke",
-   "BHA",
-   "DEF",
-   9.94
-  ],
-  [
-   "Konsa",
-   "AVL",
-   "DEF",
-   9.54
-  ],
-  [
-   "Wirtz",
-   "LIV",
-   "MID",
-   9.53
-  ]
- ],
- "gemini": {
-  "captain": "Hill",
-  "captain_xpts": 11.09,
-  "vice": "Van Hecke",
-  "transfer": "Egan -> Hill",
-  "chip": null,
-  "projected_xpts": 65.02,
-  "confidence": "medium"
- },
- "league": {
-  "rank": 5,
-  "of": 18,
-  "leader": "Ohmbappe (753)",
-  "gap": 39
- },
- "flags": [
-  "player_pool empty",
-  "Gemini key_risk: several squad members lack xPts entries",
-  "Low squad xPts: Wissa 0.47, Barnes 3.82, Palmer 3.87, Calafiori 4.28, Haaland 4.48",
-  "Hill (Gemini captain) not in squad; needs Egan transfer",
-  "No news flags on squad players"
- ]
+  "stop_note": "player_pool.json empty (optional file, not in /brief required list) - proceed; transfer targets limited to xpts.json (150 rows)"
 }

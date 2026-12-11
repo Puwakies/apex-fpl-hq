@@ -1,62 +1,71 @@
 {
   "engine": "claude",
-  "gw": 12,
-  "generated": "2026-11-27",
+  "gw": 15,
+  "deadline": "2026-12-12T13:30:00Z",
   "captain": "Haaland",
   "captain_type": "template",
   "captain_trigger": "none",
-  "captain_note": "LOCKED rule: Haaland is the season cum_pts leader among owned nailed premiums (72 pts, 98.9% mins, 270/270 GW9-11). He is also intel.captain_shield (EO est 150%) and has no OUT/doubt flag, so he is not faded. His low GW12 xPts (4.48, MCI FDR 5) and form of 2,2,2 are excluded by protocol. De Cuyper (76) and Groß (74) have more cum_pts but are not premiums (<7.5m). Isak (66) fails the 85% nailed gate. The current armband on Groß is replaced. A human override based on real-time lineup info is still allowed.",
-  "vice": "Rogers",
-  "vice_note": "Next eligible nailed premium by cum_pts (57, 270/270 recent mins). Same as sim-lab recommend_vc.",
+  "captain_reason": "LOCKED rule: season cum_pts leader among owned nailed premiums = Haaland 95 pts (6.79 ppg, 270/270 mins GW12-14, AVAILABLE). Also intel captain_shield #1 (est. EO 140), so do not fade. FDR4 / xPts 5.71 is ignored by protocol. Real captain Calvert-Lewin (70 pts, non-premium) is flagged by intel as the biggest rank risk this GW.",
+  "vice": "Wirtz",
+  "vice_reason": "Next-highest cum_pts nailed premium (79 pts, 260/270 mins), also intel secondary shield and top xPts 11.44.",
+  "formation": "3-4-3",
   "starting_xi": [
-    {"name": "Kinsky", "pos": "GK", "price": 4.4, "xpts": 7.88},
-    {"name": "Hill", "pos": "DEF", "price": 5.7, "xpts": 11.09},
-    {"name": "Van Hecke", "pos": "DEF", "price": 5.2, "xpts": 9.94},
-    {"name": "Konsa", "pos": "DEF", "price": 4.9, "xpts": 9.54},
-    {"name": "De Cuyper", "pos": "DEF", "price": 5.5, "xpts": 7.23},
-    {"name": "Tavernier", "pos": "MID", "price": 6.8, "xpts": 8.2},
-    {"name": "Groß", "pos": "MID", "price": 6.3, "xpts": 5.57},
-    {"name": "Rogers", "pos": "MID", "price": 8.3, "xpts": 4.83},
-    {"name": "Palmer", "pos": "MID", "price": 9.8, "xpts": 3.87},
-    {"name": "Isak", "pos": "FWD", "price": 9.4, "xpts": 7.28},
-    {"name": "Haaland", "pos": "FWD", "price": 15.8, "xpts": 4.48}
+    {"name": "Kinsky", "pos": "GK", "price": 4.5, "xpts": 7.53},
+    {"name": "Van Hecke", "pos": "DEF", "price": 5.3, "xpts": 7.06},
+    {"name": "De Cuyper", "pos": "DEF", "price": 5.7, "xpts": 6.23},
+    {"name": "Muharemović", "pos": "DEF", "price": 5.3, "xpts": 5.95},
+    {"name": "Wirtz", "pos": "MID", "price": 8.0, "xpts": 11.44},
+    {"name": "Barnes", "pos": "MID", "price": 6.4, "xpts": 10.27},
+    {"name": "Rudoni", "pos": "MID", "price": 5.1, "xpts": 8.54},
+    {"name": "Groß", "pos": "MID", "price": 6.4, "xpts": 5.74},
+    {"name": "Calvert-Lewin", "pos": "FWD", "price": 6.3, "xpts": 6.9},
+    {"name": "Haaland", "pos": "FWD", "price": 15.8, "xpts": 5.71},
+    {"name": "Isak", "pos": "FWD", "price": 9.4, "xpts": 4.11}
   ],
-  "formation": "4-4-2",
   "bench": [
-    {"name": "Leno", "pos": "GK", "price": 4.5},
-    {"name": "Barnes", "pos": "MID", "price": 6.0},
-    {"name": "Egan", "pos": "DEF", "price": 4.0},
-    {"name": "Wissa", "pos": "FWD", "price": 5.9}
+    {"name": "Trafford", "pos": "GK", "price": 5.2},
+    {"name": "Egan", "pos": "DEF", "price": 3.9},
+    {"name": "Konsa", "pos": "DEF", "price": 4.8},
+    {"name": "Rogers", "pos": "MID", "price": 8.0}
   ],
-  "rotation_gate": {
-    "benched_by_gate": [
-      "Wissa: 93/270 mins GW9-11 (31 per game), xPts 0.47. Fails the 60-minute gate.",
-      "Egan: 135/270 mins GW9-11 (45 per game). Fails the 60-minute gate."
-    ],
-    "passed": "All 11 starters have at least 242/270 recent mins and no news or medical rotation flags. Isak fails the 85% season captain gate (missed GW6) but has 264/270 recent mins, so he is safe to start."
+  "xi_changes_vs_real": [
+    "Kinsky (7.53, FDR2) in for Trafford (5.42, FDR4) in goal",
+    "Van Hecke (7.06, FDR2) in for Konsa (3.95, 180/270 mins GW12-14, 79% season mins)",
+    "Isak (4.11, 243/270 mins) starts in place of Rogers (2.11, FDR5)",
+    "Rudoni (transfer in) replaces Tavernier (sold)",
+    "Armband moved from Calvert-Lewin to Haaland; vice moved from Barnes to Wirtz"
+  ],
+  "gates": {
+    "rotation_risk_gate": "Checked with sim-lab GW12-14 minutes, since there is no per-match sub-off data in the repo. No owned player averages under 60 min. Borderline cases are Konsa (180/270 = 60.0 avg, 79% season mins), Egan (180/270 = 60.0 avg) and Tavernier (193/270 = 64 avg, trending down, nailed=false). Konsa and Egan are benched, and Tavernier is sold. news-desk and medical-bay have no rotation or injury flags on any of the 15.",
+    "blank_check": "All 15 owned players have a GW15 xpts row and FDR, so there is no BGW evidence. Fixture-room says DGW/BGW status is undetermined because features.json is stale (GW1-5).",
+    "fdr5_count_in_xi": "0 starters at FDR5. Rogers (CHE) and Tavernier (BOU) were the FDR5 assets, and both are out of the XI. Not a high-blank-risk week.",
+    "bench_depth": "Trafford is the reliable bench GK (100% mins). Rogers (270) and Egan (180) give at least 2 outfielders over 45 mins."
   },
-  "blank_check": "All 20 teams appear in the GW12 xpts.json, so no BGW is detected. No starter has FDR 5 except Haaland (1 of 11), so this is not a high-blank-risk week. Note fixtures.json is stale. fixture.json covers GW12 only.",
   "transfers": {
-    "out": "Calafiori (ARS, DEF, 5.9, xPts 4.28, FDR 4)",
-    "in": "Hill (BOU, DEF, 5.7, xPts 11.09, FDR 3)",
+    "out": "Tavernier (BOU MID 7.0)",
+    "in": "Rudoni (COV MID 5.1)",
     "hits": 0,
-    "bank": 2.0,
-    "reason": "Best single-FT gain: +6.81 xPts in the XI. Hill is verified nailed (100% mins, 270/270 GW9-11) with no flag, and he is rising (market act_now: high). Adds a 2nd BOU player alongside Tavernier. Assumes Calafiori sells at 5.9; check his selling price in the app. Alternatives considered: Wissa to McBurnie (about +6.6 only if McBurnie starts over Palmer, and his minutes are unverified) and Palmer to Wirtz (+5.66). Both are weaker, and taking either as a -4 hit is not justified. Wissa to McBurnie or Evanilson is the queued FT for GW13."
+    "bank": 5.6,
+    "bank_note": "5.6 assumes a selling price of 7.0. Tavernier rose from 6.8 in GW12, so the real selling price may be 6.9, giving a bank of about 5.5.",
+    "reason": "Tavernier fails the nailed check (193/270 mins GW12-14, 89% season), plays FDR5 and has xPts 2.91. Rudoni has xPts 8.54 at FDR3, is 1.9m cheaper and has a rise flagged by market-desk, so buying before tonight's change matters. Net XI gain is about +4.4 xPts over the next-best starter (Isak/Egan 4.11). It also banks funds for a Rogers upgrade next week.",
+    "alternative": "Rogers -> B.Fernandes (xPts 9.61, FDR2) is worth about +1 xPts more this GW. It is affordable only if Rogers' selling price is at least 7.9 (bank 3.7). His price fell from 8.3 to 8.0, so check the selling price in the app. Not the primary pick because affordability is unverified, Rudoni's rise is imminent and there is no blind minutes data on B.Fernandes (25/26 rotation precedent).",
+    "data_note": "player_pool.json is empty, so targets come from xpts.json only. FT count is not in squad.json; 1 FT is assumed."
   },
   "chip": {
     "name": "none",
     "action": "save",
-    "reason": "Only WC×1 is left (BB/WC/TC/FH already used in GW2/3/4/9). WC trigger not met: 0 starters are rotation-flagged after the gate (Wissa and Egan are on the bench), and the season average is about 64.9/GW (714 pts over 11 GWs), so no 3-GW sub-55 signal is visible. No DGW/BGW is known. If this WC belongs to the first-half set, it expires at the GW19 deadline (Sat 2 Jan, 13:30 GMT) and does not carry over. That is 7 GWs away, and the forcing rule activates at GW16 (4 GWs away). Verify in the FPL app whether this is the first-half or second-half WC."
+    "reason": "Only WC is left (BB GW2, WC GW3, TC GW4, FH GW9 are used, so the whole first-half set is spent and nothing is lost at the GW19 deadline). WC trigger not met: 0 starters rotation-flagged under the <60-min gate (3+ needed), and the season average is 871/14 = 62.2 per GW, with no 3-GW rolling data under 55. No DGW/BGW evidence. If chips_left WC is actually a first-half chip, the GW16-18 forcing rule applies, so verify in the FPL app."
   },
-  "projected_xpts": 84.39,
-  "projected_xpts_calc": "XI sum 79.91 + captain Haaland 4.48 = 84.39. Rechecked because it is over 80. The arithmetic is correct. The excess comes from inflated xpts.json values (Hill 11.09, Van Hecke 9.94, Konsa 9.54 for single-GW DEFs). Intel suspects these may cover multiple GWs. A realistic single-GW band is about 60-70.",
+  "projected_xpts": 85.19,
+  "projected_xpts_note": "Re-summed because the result is over 80: XI 79.48 + Haaland captain bonus 5.71 = 85.19. The arithmetic checks out. The high number comes from xpts.json inflation (Wirtz 11.44, Barnes 10.27 and Rudoni 8.54 are unusually high single-GW values). Gemini's comparable figure is 64.25. Without the transfer the total would be 80.76.",
   "risks": [
-    "projected_xpts is above 80 because xpts.json DEF values look inflated (possibly a multi-GW horizon). Treat 84 as an upper bound.",
-    "Haaland as C has a low GW12 xPts (4.48, FDR 5) and form 2,2,2. Kept by the LOCKED rule and the captain_shield (EO about 150%). The human can override if lineup or presser news emerges.",
-    "Bench rule C is only partly met: Leno (GK) and Barnes (90 mins) are reliable, but Egan (45/game) and Wissa (31/game) are not. Fix Wissa with the GW13 FT.",
-    "Data conflicts are unresolved: Van Hecke TOT vs BHA, Konsa ARS vs AVL (data-lab). Squad.json teams are used.",
-    "Palmer (9.8m, xPts 3.87 at FDR 2) is an unexplained low outlier. He starts only because Barnes (3.82) is marginally lower. Check for a minutes or fitness reason.",
-    "No verified 2026/27 pressers or predicted lineups were available (news-desk). All starts are 'no flag', not confirmed XI.",
-    "Hill price rise may already be applied (+0.1). Buy before the deadline anyway. Confirm Calafiori's selling price covers it (needs bank of 1.8 + SP of at least 5.7)."
+    "Haaland captain at FDR4 (xPts 5.71) is the lowest-xPts option among the realistic armband candidates. Wirtz (11.44) and Barnes (10.27) project far higher, but protocol locks cum_pts and intel marks Haaland as the shield (EO ~140). The human may override with presser/lineup info.",
+    "Stale-file trap: the GW15 reports are under agent-named files (news-desk, medical-bay, fixture-room, sim-lab, market-desk). The short-named news.json, medical.json, fixture.json and sim.json are stale GW12 and were not used.",
+    "news.json cache is from 2026-12-08 (3 days old) and there are no 2026/27 pressers. All 'fit' statuses are unconfirmed lineups.",
+    "Rudoni has no blind minutes data in the repo, so the rotation gate cannot be verified for him. Check COV lineup news before the deadline.",
+    "Isak starts as the 11th man (xPts 4.11, 2.0 recent form). Egan is equal on xPts but borderline on minutes (180/270).",
+    "BHA has 7 players out (Dunk, Mitoma, O'Riley, Ferguson and others), so De Cuyper and Groß have defensive-collapse risk.",
+    "Mini-league: rank 5, 31 behind the leader. A differential captain (Wirtz/Barnes) is not triggered at GW15. Revisit late season if still behind.",
+    "fixture-room cannot see GW16-19 (features.json is stale). DGW/BGW detection is blind, so re-export features.json before any WC planning."
   ]
 }

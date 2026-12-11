@@ -1,49 +1,41 @@
 {
-  "gw": 12,
-  "generated": "2026-11-27",
-  "source": "data/cache/price.json (updated 2026-11-26T17:25Z), squad.json, xpts.json. player_pool.json ignored (empty). No ownership base available, so confidence uses net_rate and net_transfers only.",
-  "caveat": "price_change in price.json is non-zero for Wirtz, Hill, Trafford (+0.1) and Kostoulas, Cherki (-0.1). It may mean the move already happened, so those are treated as already moved or partly priced in. Verify in the FPL app.",
+  "gw": 15,
+  "agent": "market-desk",
+  "data_asof": "2026-12-08T00:30:01Z",
+  "caveat": "price.json is dated 2026-12-08; today is 2026-12-11. Flags may already have resolved. net_rate is the only momentum measure available (no ownership base).",
+  "squad_exposure": "None of the 15 owned players appear in price.json rises or falls. No owned-player price risk tonight.",
   "likely_rises": [
-    {"player": "Okafor", "team": "LEE", "price": 5.7, "net_transfers": 127286, "confidence": "high", "note": "Highest net_rate (79.6). xPts only 2.88, so a price-only play."},
-    {"player": "Williams-Barnett", "team": "TOT", "price": 4.4, "net_transfers": 27010, "confidence": "medium", "note": "High rate, small volume."},
-    {"player": "Wirtz", "team": "LIV", "price": 7.4, "net_transfers": 501901, "confidence": "medium", "note": "Largest volume. price_change +0.1 may already be applied. xPts 9.53, top MID target."},
-    {"player": "Hill", "team": "BOU", "price": 5.7, "net_transfers": 126404, "confidence": "medium", "note": "price_change +0.1 may already be applied. xPts 11.09, best DEF."},
-    {"player": "Trafford", "team": "LEE", "price": 5.1, "net_transfers": 144813, "confidence": "medium", "note": "price_change +0.1 may already be applied. xPts 9.44, best GK."},
-    {"player": "Ngumoha", "team": "LIV", "price": 5.7, "net_transfers": 21644, "confidence": "low"},
-    {"player": "Arrizabalaga", "team": "ARS", "price": 4.9, "net_transfers": 3992, "confidence": "low"},
-    {"player": "Madueke", "team": "ARS", "price": 6.2, "net_transfers": 16478, "confidence": "low"},
-    {"player": "Kluivert", "team": "BOU", "price": 5.9, "net_transfers": 20878, "confidence": "low"},
-    {"player": "Emegha", "team": "CHE", "price": 4.9, "net_transfers": 2527, "confidence": "low"},
-    {"player": "Wan-Bissaka", "team": "AVL", "price": 4.5, "net_transfers": 4848, "confidence": "low"},
-    {"player": "Van den Berg", "team": "BRE", "price": 4.9, "net_transfers": 1923, "confidence": "low"}
+    {"player": "Mateta", "net_transfers": 47118, "confidence": "high", "note": "Top rate (29.4) but xpts 1.99. Do not chase."},
+    {"player": "O.Dango", "net_transfers": 27154, "confidence": "high", "note": "xpts 6.44 at 6.2"},
+    {"player": "Emegha", "net_transfers": 24492, "confidence": "medium", "note": "FDR5, xpts 2.91. Skip."},
+    {"player": "Cunha", "net_transfers": 86672, "confidence": "medium", "note": "Largest volume, lower rate (14.9). xpts 4.23."},
+    {"player": "Muniz", "net_transfers": 16248, "confidence": "medium", "note": "xpts 6.59 at 5.3, FWD target"},
+    {"player": "Elvedi", "net_transfers": 4182, "confidence": "medium", "note": "LEE DEF 4.5, xpts 6.65, cheap enabler"},
+    {"player": "Rudoni", "net_transfers": 44603, "confidence": "low", "note": "Already +0.1 in feed, so the next rise is less certain. xpts 8.54 at 5.1 is the best value target."},
+    {"player": "Yeremy", "net_transfers": 6750, "confidence": "medium", "note": "xpts 5.16"},
+    {"player": "Estêvão", "net_transfers": 16340, "confidence": "low"},
+    {"player": "Caicedo", "net_transfers": 13789, "confidence": "low"},
+    {"player": "Mbaye", "net_transfers": 2597, "confidence": "low", "note": "Low volume, high rate"},
+    {"player": "Madjo", "net_transfers": 6130, "confidence": "low"}
   ],
   "likely_falls": [
-    {"player": "Cherki", "team": "MCI", "price": 7.8, "net_transfers": -263230, "confidence": "medium", "note": "price_change -0.1 may already be applied. Not owned."},
-    {"player": "Tarkowski", "team": "EVE", "price": 6.2, "net_transfers": -186662, "confidence": "medium", "note": "Large volume, xPts 1.01. Not owned."},
-    {"player": "Kostoulas", "team": "BHA", "price": 5.7, "net_transfers": -79251, "confidence": "medium", "note": "price_change -0.1 may already be applied. Not owned."},
-    {"player": "Gakpo", "team": "LIV", "price": 7.1, "net_transfers": -64106, "confidence": "medium", "note": "Not owned."},
-    {"player": "Doku", "team": "MCI", "price": 7.5, "net_transfers": -42048, "confidence": "medium", "note": "Not owned."},
-    {"player": "Neto", "team": "CHE", "price": 6.6, "net_transfers": -41601, "confidence": "low"},
-    {"player": "Tel", "team": "TOT", "price": 5.6, "net_transfers": -6803, "confidence": "low", "note": "Worst net_rate (-22.7), low volume."},
-    {"player": "Marmoush", "team": "TOT", "price": 7.0, "net_transfers": -21505, "confidence": "low"},
-    {"player": "Yalcouyé", "team": "BHA", "price": 4.4, "net_transfers": -20480, "confidence": "low"},
-    {"player": "Xhaka", "team": "SUN", "price": 5.3, "net_transfers": -17856, "confidence": "low"},
-    {"player": "Penders", "team": "CHE", "price": 4.4, "net_transfers": -3456, "confidence": "low"},
-    {"player": "Iroegbunam", "team": "HUL", "price": 5.0, "net_transfers": -962, "confidence": "low"}
+    {"player": "Barcola", "net_transfers": -82619, "confidence": "high", "note": "Not owned"},
+    {"player": "Okafor", "net_transfers": -40063, "confidence": "high", "note": "Not owned, xpts 1.97"},
+    {"player": "Kostoulas", "net_transfers": -32428, "confidence": "medium", "note": "Not owned"},
+    {"player": "King", "net_transfers": -10491, "confidence": "high", "note": "Already -0.1 in feed"},
+    {"player": "E.Le Fée", "net_transfers": -10917, "confidence": "medium"},
+    {"player": "Mac Allister", "net_transfers": -8529, "confidence": "medium"},
+    {"player": "Dunk", "net_transfers": -7065, "confidence": "low"},
+    {"player": "Bobb", "net_transfers": -2256, "confidence": "low"}
   ],
-  "squad_exposure": {
-    "owned_in_rise_list": [],
-    "owned_in_fall_list": [],
-    "note": "None of the 15 owned players appear in the rise or fall lists, so there is no price-driven sell pressure. Bank is 1.8m."
-  },
   "act_now": [
-    {"player": "Hill", "team": "BOU", "price": 5.7, "reason": "Top xPts in the pool (11.09) and rising. Candidate swap for De Cuyper (5.5, xPts 7.23) costs +0.2m and fits the 1.8m bank. If the +0.1 already landed, the rise is already priced in and he is still the best buy on xPts.", "urgency": "high"},
-    {"player": "Wirtz", "team": "LIV", "price": 7.4, "reason": "501k net transfers and xPts 9.53. Buy before any further rise if a MID slot can be funded.", "urgency": "medium"},
-    {"player": "Trafford", "team": "LEE", "price": 5.1, "reason": "xPts 9.44 and rising. GK upgrade over Kinsky (4.4, xPts 7.88) or Leno (4.5, xPts 6.65).", "urgency": "medium"}
+    {"player": "Rudoni", "action": "Buy before the rise if you want a cheap mid (xpts 8.54 at 5.1m). Funding is needed because bank is 3.7m."},
+    {"player": "Muniz", "action": "Rise risk, xpts 6.59 at 5.3m. Consider only if a FWD slot opens."},
+    {"player": "Elvedi", "action": "Rise risk, cheap DEF at 4.5m with xpts 6.65. Possible Konsa swap (xpts 3.95)."}
   ],
-  "monitor": [
-    "Okafor, Williams-Barnett: price-only risers with low xPts, so not worth a transfer.",
-    "Cherki, Doku, Gakpo, Tarkowski, Kostoulas, Neto: fall risks, none owned. Avoid buying.",
-    "Haaland (xPts 4.48, FDR 5), Palmer (3.87), Rogers (4.83), Barnes (3.82), Wissa (0.47) are owned. No price pressure, but their xPts are weak. That is a transfer question, not a price one."
+  "monitor": ["Cunha", "O.Dango", "Yeremy", "Mateta (price only, poor xpts)", "King", "Mac Allister"],
+  "notes": [
+    "Gemini Groß -> B.Fernandes is unaffordable. Bank 3.7 plus Groß 6.4 makes 10.1, against 11.6 needed.",
+    "player_pool.json was empty, so there is no ownership data. Confidence is based on net_rate only."
   ]
 }

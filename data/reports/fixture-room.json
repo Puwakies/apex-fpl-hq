@@ -1,32 +1,31 @@
 {
-  "gw": 12,
+  "gw": 15,
   "agent": "fixture-room",
-  "data_quality": "LIMITED: only a single-GW (GW12) FDR per player exists in data/cache/xpts.json (updated 2026-11-26). data/features.json is stale (generated 2026-07-23, target_gw 1, fixtures GW1-5) and was NOT used. data/cache/player_pool.json ignored per instruction. No GW13-16 fixture data and no home/away flag exists in the cache, so a weighted GW12-16 ranking was NOT possible. Ranks below are GW12 only, with no away weighting.",
+  "status": "PARTIAL",
+  "data_issue": "data/features.json is stale: meta.target_gw=1, generated 2026-07-23, fdr.next covers GW1-5 only. No GW15-19 fixture data exists in the repo, so a weighted next-5 ranking, DGW and BGW detection cannot be done. Only single-GW (GW15) FDR from data/cache/xpts.json is available, with no home/away split.",
+  "window": "GW15 only (single fixture)",
   "best_runs": [
-    {"team": "CHE", "fdr_avg": 2, "window": "GW12 only"},
-    {"team": "AVL", "fdr_avg": 2, "window": "GW12 only"},
-    {"team": "LEE", "fdr_avg": 2, "window": "GW12 only"},
-    {"team": "HUL", "fdr_avg": 2, "window": "GW12 only"},
-    {"team": "CRY", "fdr_avg": 2, "window": "GW12 only"}
+    {"team": "NEW", "fdr_avg": 2, "window": "GW15", "owned": ["Barnes"]},
+    {"team": "MUN", "fdr_avg": 2, "window": "GW15", "owned": []},
+    {"team": "TOT", "fdr_avg": 2, "window": "GW15", "owned": ["Kinsky", "Van Hecke"]},
+    {"team": "AVL", "fdr_avg": 2, "window": "GW15", "owned": []}
   ],
   "worst_runs": [
-    {"team": "MCI", "fdr_avg": 5, "window": "GW12 only"},
-    {"team": "ARS", "fdr_avg": 4, "window": "GW12 only"},
-    {"team": "EVE", "fdr_avg": 4, "window": "GW12 only"},
-    {"team": "NEW", "fdr_avg": 4, "window": "GW12 only"},
-    {"team": "NFO", "fdr_avg": 4, "window": "GW12 only"}
+    {"team": "BOU", "fdr_avg": 5, "window": "GW15", "owned": ["Tavernier"]},
+    {"team": "CHE", "fdr_avg": 5, "window": "GW15", "owned": ["Rogers"]},
+    {"team": "LEE", "fdr_avg": 4, "window": "GW15", "owned": ["Trafford", "Muharemovic", "Calvert-Lewin (C)"]},
+    {"team": "MCI", "fdr_avg": 4, "window": "GW15", "owned": ["Haaland"]},
+    {"team": "EVE", "fdr_avg": 4, "window": "GW15", "owned": []}
   ],
-  "mid_teams_fdr3": ["TOT", "BOU", "LIV", "BHA", "SUN", "BRE", "COV", "FUL", "IPS", "MUN"],
-  "squad_fixture_notes": {
-    "good_gw12": ["Rogers (CHE, 2)", "Palmer (CHE, 2)", "Egan (HUL, 2, bench)"],
-    "neutral_gw12": ["Kinsky/Van Hecke (TOT, 3)", "De Cuyper/Groß (BHA, 3, Groß is captain)", "Tavernier (BOU, 3)", "Isak (LIV, 3)", "Leno (FUL, 3, bench GK)"],
-    "poor_gw12": ["Konsa/Calafiori (ARS, 4)", "Haaland (MCI, 5, vice-captain)", "Barnes/Wissa (NEW, 4, bench)"]
-  },
-  "key_targets_gw12": {
-    "easy_fixture_high_xpts": ["Hill (BOU, 3, xPts 11.09)", "McBurnie (HUL, 2, 10.48)", "Muharemovic (LEE, 2, 10.18)", "Trafford (LEE GK, 2, 9.44)", "Justin (LEE, 2, 9.28)", "N.Jackson (AVL, 2, 9.11)"],
-    "avoid_hard_fixture": ["Haaland (MCI, 5, xPts 4.48)", "Gabriel/Rice/Odegaard (ARS, 4)"]
+  "squad_gw15_fdr": {
+    "NEW": 2, "TOT": 2, "BHA": 3, "ARS": 3, "LIV": 3, "HUL": 3, "LEE": 4, "MCI": 4, "BOU": 5, "CHE": 5
   },
   "dgw_alerts": [],
   "bgw_alerts": [],
-  "alert_caveat": "Empty means UNVERIFIED, not confirmed clear. All 20 teams appear in the GW12 xpts.json, which suggests none blank in GW12, but no multi-GW fixture list exists, so DGW/BGW for GW13-16 cannot be assessed. Verify against the live FPL fixtures endpoint before any chip decision (1 WC left)."
+  "dgw_bgw_note": "Undetermined, not confirmed absent. All 15 squad players have a GW15 xpts row and fdr value, which suggests a fixture in GW15. Nothing is known for GW16-19.",
+  "notes": [
+    "Captain Calvert-Lewin (LEE) faces FDR 4 in GW15. Captaincy is locked to the cum_pts rule, so this is information only.",
+    "Chip: only WC remains. No DGW or BGW evidence supports using it on fixtures.",
+    "To fix: re-export features.json from the Apps Script with target_gw=15 (fdr.next for GW15-19, with loc and dgw flags), then rerun fixture-room."
+  ]
 }

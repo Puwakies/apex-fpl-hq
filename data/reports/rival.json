@@ -1,86 +1,105 @@
 {
-  "gw": 12,
+  "gw": 15,
   "season": "2026/27",
   "strategy": "top10k",
-  "strategy_note": "Carries on from the rival's own GW11 squad. Elite 3-4-3: safe-haven core (Haaland, De Cuyper, Groß, Raya) plus calculated differentials (Rudoni, Vuskovic). Built blind from data/cache/xpts.json (GW12). No access to the user's squad. data/features.json is a stale GW1 pre-season snapshot, so it was not used for current form or ownership. player_pool.json is empty this week and was ignored.",
+  "strategy_note": "Carries on from the rival's own last saved squad (GW12; no rival.json was saved for GW13-14, so those FTs are treated as rolled). Elite 3-4-3: safe-haven core (Haaland, Wirtz, De Cuyper, Tzolakis) plus calculated differentials (Rudoni, Vuskovic, Barnes). Built blind from data/cache/xpts.json (GW15 pool, updated 2026-12-08). No access to the user's squad. data/features.json is a stale pre-season snapshot (609KB) and was not used for form or ownership.",
   "squad": [
     "Raya",
     "Tzolakis",
     "De Cuyper",
     "Vuskovic",
-    "Konsa",
+    "Mukiele",
     "Bogle",
     "Maitland-Niles",
     "Groß",
     "Rudoni",
-    "Tavernier",
+    "Barnes",
     "Wirtz",
     "Gakpo",
     "Haaland",
-    "N.Jackson",
+    "Calvert-Lewin",
     "Evanilson"
   ],
   "starting_xi": [
     "Tzolakis",
-    "Konsa",
-    "Bogle",
+    "Mukiele",
     "Vuskovic",
+    "De Cuyper",
     "Wirtz",
-    "Tavernier",
+    "Barnes",
     "Rudoni",
     "Groß",
-    "Evanilson",
-    "N.Jackson",
-    "Haaland"
+    "Calvert-Lewin",
+    "Haaland",
+    "Evanilson"
   ],
   "formation": "3-4-3",
   "bench_order": [
-    "De Cuyper",
+    "Bogle",
     "Gakpo",
     "Maitland-Niles",
     "Raya"
   ],
   "captain": "Haaland",
-  "vice": "Evanilson",
+  "vice": "Wirtz",
   "transfers": [
     {
-      "out": "Gibbs-White",
-      "in": "Wirtz",
+      "out": "Tavernier",
+      "in": "Barnes",
       "pos": "MID",
-      "price_out": 7.8,
-      "price_in": 7.4,
-      "xpts_out": 1.89,
-      "xpts_in": 9.53,
-      "reason": "Gibbs-White has collapsed to 1.89 xPts (NFO, FDR 4). Wirtz has the best MID xPts in the pool (9.53, LIV, FDR 3). Gain of +7.64 in the XI. Selling Gibbs-White rather than Gakpo frees 0.4m more (7.8 vs 7.1), and both are dead money. LIV count goes to 2 (Wirtz, Gakpo)."
+      "price_out": 7.0,
+      "price_in": 6.4,
+      "xpts_out": 2.91,
+      "xpts_in": 10.27,
+      "reason": "Tavernier is at BOU FDR 5 (2.91). Barnes (NEW, FDR 2) is the 2nd-best MID in the pool. +7.36 in the XI and +0.6m freed."
+    },
+    {
+      "out": "Konsa",
+      "in": "Mukiele",
+      "pos": "DEF",
+      "price_out": 4.8,
+      "price_in": 5.3,
+      "xpts_out": 3.95,
+      "xpts_in": 8.1,
+      "reason": "Mukiele is the top DEF in the pool (SUN, 8.10). Replaces Konsa (3.95) in the back three. +4.15 in the XI, costs 0.5m."
+    },
+    {
+      "out": "N.Jackson",
+      "in": "Calvert-Lewin",
+      "pos": "FWD",
+      "price_out": 7.1,
+      "price_in": 6.3,
+      "xpts_out": 3.19,
+      "xpts_in": 6.9,
+      "reason": "Calvert-Lewin is the top FWD xPts in the pool (6.90). N.Jackson has dropped to 3.19. +3.71 in the XI and +0.8m freed. LEE goes to 2 (Bogle, Calvert-Lewin)."
     }
   ],
-  "transfer_note": "1 FT assumed because all banked FTs were used in GW11 (5 FT + 1 hit). No hit this week. The best second move (Gakpo -> E.Le Fée, 7.48) would only replace Groß (5.57) in the XI, a gain of +1.91, which is below the -4 cost. Gakpo (0.42) stays as bench fodder and is the next FT target.",
+  "transfer_note": "3 FT assumed: 1 FT was used in GW12, and GW13-14 were rolled because no rival move was recorded. All 3 are used, so there is no hit. The next-best moves, Evanilson -> Muniz (+2.84) and Gakpo -> Szoboszlai (+2.37 over Groß), both fall below the -4 hit cost. Gakpo (0.42) stays as bench fodder and is the first FT target for GW16.",
   "transfer_cost": 0,
   "chip": null,
   "chip_note": "No chip. No BGW (all XI have fixtures), no confirmed DGW, and fewer than 3 starters are rotation-flagged. Save WC/TC/BB/FH under the APEX chip-timing gates.",
   "budget": {
-    "in_the_bank_est": 3.6,
-    "note": "Estimate: GW11 ITB of 3.2 plus 0.4 from Gibbs-White (7.8) -> Wirtz (7.4). The real figure depends on the purchase price of Gibbs-White, because FPL keeps only half of any rise on sale.",
-    "cap_check": "Max 3 per club holds: BHA 3 (De Cuyper/Vuskovic/Groß), ARS 2 (Raya/Konsa), BOU 2 (Tavernier/Evanilson), LIV 2 (Wirtz/Gakpo), all others 1."
+    "in_the_bank_est": 4.5,
+    "note": "Estimate: GW12 ITB of 3.6, plus 0.6 (Tavernier->Barnes), minus 0.5 (Konsa->Mukiele), plus 0.8 (N.Jackson->Calvert-Lewin). Sale prices use current listed prices, so the real figure may differ because of the half-rise sell-on rule.",
+    "cap_check": "Max 3 per club holds: BHA 3 (De Cuyper/Vuskovic/Groß), LIV 2 (Wirtz/Gakpo), LEE 2 (Bogle/Calvert-Lewin), all others 1 or fewer."
   },
-  "projected_xpts": 91.67,
+  "projected_xpts": 88.6,
   "xpts_breakdown": {
-    "GK": 7.41,
-    "DEF": 26.11,
-    "MID": 30.67,
-    "FWD": 23.0,
-    "captain_bonus": 4.48,
+    "GK": 8.76,
+    "DEF": 21.78,
+    "MID": 35.99,
+    "FWD": 16.36,
+    "captain_bonus": 5.71,
     "hit": 0,
-    "gross_before_hit": 91.67
+    "gross_before_hit": 88.6
   },
-  "key_differential": "Rudoni (COV, about 1.2% TSB at GW11, 5.0m, 7.37 xPts, FDR 3). Secondary: Vuskovic (BHA, about 8.6% TSB at GW11, 8.28 xPts). Ownership figures carry over from GW11 because features.json is stale.",
+  "key_differential": "Barnes (NEW, 6.4m, 10.27 xPts, FDR 2): a fresh differential this GW. Secondary: Rudoni (COV, 8.54) and Mukiele (SUN, 8.10). Ownership is not quantified because features.json is stale.",
   "risks": [
-    "Captain Haaland follows the locked APEX cum_pts rule (season leader among nailed outfield premiums, about 70 pts at GW11). He is at FDR 5 with only 4.48 xPts, while Evanilson (9.41) and N.Jackson (9.11) each project about +4.9 more as captain. The armband shields against a very highly owned Haaland, not a play for rank. This is the biggest variance point this GW.",
-    "The locked 3-4-3 starts Haaland (4.48) over De Cuyper (7.23). A 4-4-2 with Haaland benched would add about +2.75 base points, but that breaks both the strategy shape and the captain rule.",
-    "Tzolakis (7.41, HUL FDR 2) starts in goal over Raya (4.10, ARS FDR 4).",
-    "BHA triple-up (De Cuyper/Vuskovic/Groß) all at FDR 3. Correlated clean-sheet risk.",
+    "Captain Haaland follows the locked APEX cum_pts rule. He is at MCI FDR 4 with only 5.71 xPts, while Wirtz (11.44) would project about +5.7 more as captain. The armband shields against a very highly owned Haaland and is not a play for rank. This is the biggest variance point this GW.",
+    "BHA triple-up (De Cuyper/Vuskovic/Groß), all at FDR 3. Correlated clean-sheet risk.",
+    "Evanilson (BOU FDR 5, 3.75) starts as the 3rd FWD only because the 3-4-3 shape is locked. Bogle (3.86) on the bench projects about the same.",
     "Maitland-Niles is not in the xpts.json pool and fails the rotation gate, so he is the 3rd bench sub.",
-    "The FT count is assumed to be 1.",
-    "Sim Lab xpts.json priors run high for defenders. Compare with other engines on the same scale, not as an absolute forecast."
+    "The FT count (3) and ITB are estimates because GW13-14 rival reports are missing.",
+    "Sim Lab xpts.json priors run high for defenders and GKs. Compare with other engines on the same scale, not as an absolute forecast."
   ]
 }

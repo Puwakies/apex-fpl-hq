@@ -1,14 +1,14 @@
 {
   "engine": "gemini",
-  "gw": 12,
-  "captain": "Hill",
-  "vice": "Van Hecke",
-  "starting_xi": ["Kinsky","Hill","Van Hecke","Konsa","Calafiori","Tavernier","Palmer","Rogers","Barnes","Isak","Haaland"],
-  "bench": ["Leno","De Cuyper","Groß","Wissa"],
-  "transfer_out": "Egan",
-  "transfer_in": "Hill",
+  "gw": 15,
+  "captain": "Wirtz",
+  "vice": "Barnes",
+  "starting_xi": ["Kinsky","Van Hecke","De Cuyper","Konsa","Wirtz","Barnes","B.Fernandes","Rogers","Tavernier","Calvert-Lewin","Haaland"],
+  "bench": ["Trafford","Muharemović","Egan","Isak"],
+  "transfer_out": "Groß",
+  "transfer_in": "B.Fernandes",
   "chip": null,
-  "projected_xpts": 65.02,
+  "projected_xpts": 64.25,
   "confidence": "medium",
-  "key_risk": "Several key squad members lack explicit xPts entries in TOP_XPTS table"
+  "key_risk": "Multiple squad players lack explicit xPts data"
 }
