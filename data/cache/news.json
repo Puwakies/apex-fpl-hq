@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T00:29:59.713Z",
+  "updated": "2026-12-17T17:23:52.475Z",
   "items": [
     {
       "player": "Saka",
@@ -7,16 +7,7 @@
       "pos": "MID",
       "status": "INJURED",
       "chance": 0,
-      "news": "Thigh injury - Expected back 20 Dec",
-      "signal": "out"
-    },
-    {
-      "player": "Zubimendi",
-      "team": "ARS",
-      "pos": "MID",
-      "status": "INJURED",
-      "chance": 0,
-      "news": "Hamstring injury - Expected back 13 Dec",
+      "news": "Thigh injury - Expected back 27 Dec",
       "signal": "out"
     },
     {
@@ -26,15 +17,6 @@
       "status": "INJURED",
       "chance": 0,
       "news": "Knee injury - Unknown return date",
-      "signal": "out"
-    },
-    {
-      "player": "Ruggeri",
-      "team": "AVL",
-      "pos": "DEF",
-      "status": "INJURED",
-      "chance": 0,
-      "news": "Hamstring injury - Expected back 13 Dec",
       "signal": "out"
     },
     {
@@ -70,7 +52,7 @@
       "pos": "DEF",
       "status": "INJURED",
       "chance": 0,
-      "news": "Knee injury - Expected back 12 Dec",
+      "news": "Knee injury - Expected back 19 Dec",
       "signal": "out"
     },
     {
@@ -88,25 +70,16 @@
       "pos": "DEF",
       "status": "INJURED",
       "chance": 0,
-      "news": "Hamstring injury - Expected back 12 Dec",
+      "news": "Hamstring injury - Expected back 19 Dec",
       "signal": "out"
     },
     {
-      "player": "Milambo",
+      "player": "Schuster",
       "team": "BRE",
-      "pos": "MID",
+      "pos": "DEF",
       "status": "INJURED",
       "chance": 0,
-      "news": "Lack of match fitness - Expected back 12 Dec",
-      "signal": "out"
-    },
-    {
-      "player": "Furo",
-      "team": "BRE",
-      "pos": "FWD",
-      "status": "INJURED",
-      "chance": 0,
-      "news": "Unspecified injury - Unknown return date",
+      "news": "Knock - Unknown return date",
       "signal": "out"
     },
     {
@@ -115,7 +88,7 @@
       "pos": "FWD",
       "status": "INJURED",
       "chance": 0,
-      "news": "Ankle injury - Expected back 12 Dec",
+      "news": "Ankle injury - Expected back 19 Dec",
       "signal": "out"
     },
     {
@@ -124,7 +97,7 @@
       "pos": "DEF",
       "status": "INJURED",
       "chance": 0,
-      "news": "Unspecified injury - Unknown return date",
+      "news": "Hip injury - Unknown return date",
       "signal": "out"
     },
     {
@@ -134,15 +107,6 @@
       "status": "INJURED",
       "chance": 0,
       "news": "Hamstring injury - Unknown return date",
-      "signal": "out"
-    },
-    {
-      "player": "O'Riley",
-      "team": "BHA",
-      "pos": "MID",
-      "status": "INJURED",
-      "chance": 0,
-      "news": "Ankle injury - Unknown return date",
       "signal": "out"
     },
     {
@@ -169,7 +133,7 @@
       "pos": "MID",
       "status": "INJURED",
       "chance": 0,
-      "news": "Unspecified injury - Unknown return date",
+      "news": "Knee injury - Unknown return date",
       "signal": "out"
     },
     {
@@ -191,18 +155,9 @@
       "signal": "out"
     },
     {
-      "player": "João Pedro",
+      "player": "Emegha",
       "team": "CHE",
       "pos": "FWD",
-      "status": "INJURED",
-      "chance": 0,
-      "news": "Thigh injury - Unknown return date",
-      "signal": "out"
-    },
-    {
-      "player": "Lacroix",
-      "team": "CHE",
-      "pos": "DEF",
       "status": "INJURED",
       "chance": 0,
       "news": "Hamstring injury - Unknown return date",
@@ -224,15 +179,6 @@
       "status": "INJURED",
       "chance": 0,
       "news": "Knee injury - Unknown return date",
-      "signal": "out"
-    },
-    {
-      "player": "Amenda",
-      "team": "COV",
-      "pos": "DEF",
-      "status": "INJURED",
-      "chance": 0,
-      "news": "Calf injury - Unknown return date",
       "signal": "out"
     },
     {
@@ -299,30 +245,30 @@
       "signal": "out"
     },
     {
-      "player": "Andersen",
-      "team": "FUL",
-      "pos": "DEF",
-      "status": "INJURED",
-      "chance": 0,
-      "news": "Unspecified injury - Unknown return date",
-      "signal": "out"
-    },
-    {
-      "player": "Smith Rowe",
-      "team": "FUL",
-      "pos": "MID",
-      "status": "INJURED",
-      "chance": 0,
-      "news": "Hip injury - Expected back 12 Dec",
-      "signal": "out"
-    },
-    {
       "player": "Bobb",
       "team": "FUL",
       "pos": "MID",
       "status": "INJURED",
       "chance": 0,
       "news": "Groin injury - Expected back 16 Jan",
+      "signal": "out"
+    },
+    {
+      "player": "King",
+      "team": "FUL",
+      "pos": "MID",
+      "status": "INJURED",
+      "chance": 0,
+      "news": "Ankle injury - Expected back 16 Jan",
+      "signal": "out"
+    },
+    {
+      "player": "Sessegnon",
+      "team": "FUL",
+      "pos": "DEF",
+      "status": "INJURED",
+      "chance": 0,
+      "news": "Thigh injury - Unknown return date",
       "signal": "out"
     },
     {
@@ -344,12 +290,12 @@
       "signal": "out"
     },
     {
-      "player": "Gelhardt",
+      "player": "McBurnie",
       "team": "HUL",
-      "pos": "MID",
+      "pos": "FWD",
       "status": "INJURED",
       "chance": 0,
-      "news": "Thigh injury - Expected back 14 Dec",
+      "news": "Thigh injury - Unknown return date",
       "signal": "out"
     },
     {
@@ -359,6 +305,60 @@
       "status": "INJURED",
       "chance": 0,
       "news": "Ankle injury - Unknown return date",
+      "signal": "out"
+    },
+    {
+      "player": "Morita",
+      "team": "HUL",
+      "pos": "MID",
+      "status": "INJURED",
+      "chance": 0,
+      "news": "Groin injury - Unknown return date",
+      "signal": "out"
+    },
+    {
+      "player": "Stroud",
+      "team": "HUL",
+      "pos": "MID",
+      "status": "INJURED",
+      "chance": 0,
+      "news": "Calf injury - Unknown return date",
+      "signal": "out"
+    },
+    {
+      "player": "Furlong",
+      "team": "IPS",
+      "pos": "DEF",
+      "status": "INJURED",
+      "chance": 0,
+      "news": "Knee injury - Unknown return date",
+      "signal": "out"
+    },
+    {
+      "player": "Palacios",
+      "team": "IPS",
+      "pos": "MID",
+      "status": "INJURED",
+      "chance": 0,
+      "news": "Hamstring injury - Unknown return date",
+      "signal": "out"
+    },
+    {
+      "player": "Okafor",
+      "team": "LEE",
+      "pos": "MID",
+      "status": "INJURED",
+      "chance": 0,
+      "news": "Thigh injury - Expected back 1 Jan",
+      "signal": "out"
+    },
+    {
+      "player": "Aaronson",
+      "team": "LEE",
+      "pos": "MID",
+      "status": "INJURED",
+      "chance": 0,
+      "news": "Foot injury - Unknown return date",
       "signal": "out"
     }
   ]
