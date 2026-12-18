@@ -1,1 +1,44 @@
-{"gw":15,"see":"data/reports/market-desk.json"}
+{
+  "gw": 16,
+  "source": "data/cache/price.json (2026-12-17T17:23Z) + squad.json",
+  "note": "price_change in source may mean already moved this window; confidence is heuristic (net_rate and size of net_transfers). features.json not used (too large).",
+  "likely_rises": [
+    {"player": "Fernandez-Pardo", "net_transfers": 10866, "confidence": "medium", "owned": false},
+    {"player": "Van den Berg", "net_transfers": 12688, "confidence": "medium", "owned": false},
+    {"player": "Gudmundsson", "net_transfers": 6260, "confidence": "low", "owned": false},
+    {"player": "Anthony", "net_transfers": 12342, "confidence": "medium", "owned": false},
+    {"player": "Elvedi", "net_transfers": 13506, "confidence": "medium", "owned": false},
+    {"player": "Lewis-Potter", "net_transfers": 90538, "confidence": "high", "owned": false},
+    {"player": "Saliba", "net_transfers": 26352, "confidence": "medium", "owned": false},
+    {"player": "O.Dango", "net_transfers": 53189, "confidence": "high", "owned": false, "already_moved": 0.1},
+    {"player": "Hill", "net_transfers": 210389, "confidence": "high", "owned": false, "already_moved": 0.1},
+    {"player": "Neto", "net_transfers": 83170, "confidence": "high", "owned": false},
+    {"player": "Mateta", "net_transfers": 55904, "confidence": "medium", "owned": false, "already_moved": 0.1},
+    {"player": "Odegaard", "net_transfers": 251852, "confidence": "high", "owned": false, "already_moved": 0.1}
+  ],
+  "likely_falls": [
+    {"player": "Okafor", "net_transfers": -48444, "confidence": "high", "owned": false, "already_moved": -0.1},
+    {"player": "Emegha", "net_transfers": -33135, "confidence": "medium", "owned": false},
+    {"player": "King", "net_transfers": -23799, "confidence": "medium", "owned": false},
+    {"player": "Murillo", "net_transfers": -27592, "confidence": "medium", "owned": false},
+    {"player": "Cunha", "net_transfers": -78667, "confidence": "high", "owned": false},
+    {"player": "Konsa", "net_transfers": -236116, "confidence": "high", "owned": true, "already_moved": -0.1},
+    {"player": "Lindelof", "net_transfers": -7660, "confidence": "low", "owned": false},
+    {"player": "Osula", "net_transfers": -6252, "confidence": "low", "owned": false},
+    {"player": "Willock", "net_transfers": -4872, "confidence": "low", "owned": false},
+    {"player": "Madjo", "net_transfers": -3509, "confidence": "low", "owned": false},
+    {"player": "Schade", "net_transfers": -74249, "confidence": "high", "owned": false, "already_moved": -0.1},
+    {"player": "Enciso", "net_transfers": -9739, "confidence": "low", "owned": false}
+  ],
+  "act_now": [
+    {"player": "Konsa", "reason": "Squad bench DEF (slot 13, 4.6). -236k net transfers, heavy fall pressure. Only matters if selling; bench filler so low value loss, but swap before further drop if replacing anyway."},
+    {"player": "Lewis-Potter / Neto / Hill / Odegaard", "reason": "Transfer targets with 50k-250k net inflow. Buy now if planned, since price is likely to rise before the deadline (Hill, Odegaard already +0.1)."}
+  ],
+  "monitor": [
+    {"player": "Calvert-Lewin", "reason": "Owned, DOUBTFUL 75%, no price signal. Fitness is the issue."},
+    {"player": "Van Hecke", "reason": "Owned, DOUBTFUL 75% (illness), no price signal."},
+    {"player": "Gudmundsson", "reason": "Leeds budget DEF 4.5 rising. Low confidence, cover option."},
+    {"player": "Elvedi", "reason": "Leeds budget DEF 4.5 rising. Medium confidence, possible Konsa replacement."}
+  ],
+  "squad_exposure": "Only Konsa of the 15 squad players appears in the price lists. Squad bank 2.2, 1 WC left."
+}

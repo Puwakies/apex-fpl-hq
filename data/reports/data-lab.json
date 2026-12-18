@@ -1,145 +1,181 @@
 {
-  "gw": 15,
-  "agent": "data-lab",
-  "season": "2026/27",
-  "files": {
-    "squad": "OK (15 players, gw15, picks_gw14, updated 2026-12-08T00:29:54Z)",
-    "xpts": "OK (150 rows, gw15, 2026-12-08T00:29:56Z)",
-    "league": "PARTIAL (18 managers, context GW=14 standings; differentials/template arrays empty; rank 5, 871 pts, gap 31 to ztorlafax 902)",
-    "news": "OK (40 items, 2026-12-08T00:29:59Z)",
-    "price": "OK (12 rises/12 falls, 2026-12-08T00:30:01Z)",
-    "gemini": "OK (gw15, 2026-12-08T00:30:02Z)",
-    "player_pool": "EMPTY (players: [], gw15, 2026-12-08T00:30:03Z)"
-  },
-  "missing": [
-    "player_pool.players (empty array)"
+ "gw": 16,
+ "status": "OK",
+ "updated": {
+  "squad": "2026-12-17T17:23:48.147Z",
+  "xpts": "2026-12-17T17:23:49.575Z",
+  "league": "2026-12-17T17:23:51.116Z",
+  "news": "2026-12-17T17:23:52.475Z",
+  "price": "2026-12-17T17:23:53.926Z",
+  "gemini": "2026-12-17T17:23:55.189Z"
+ },
+ "squad": {
+  "count": 15,
+  "captain": "Barnes",
+  "vice": "Wirtz",
+  "chips_used": [
+   "BB@GW2",
+   "WC@GW3",
+   "TC@GW4",
+   "FH@GW9"
   ],
-  "stop": false,
-  "stop_reason": "player_pool.json has zero rows; Apps Script push incomplete for that file",
-  "squad": {
-    "captain": "Calvert-Lewin",
-    "vice": "Barnes",
-    "bank": 3.7,
-    "value": 105.4,
-    "chips_used": [
-      "BB@GW2",
-      "WC@GW3",
-      "TC@GW4",
-      "FH@GW9"
-    ],
-    "chips_left": [
-      "WC×1"
-    ],
-    "xi": [
-      "Trafford",
-      "Muharemović",
-      "De Cuyper",
-      "Konsa",
-      "Rogers",
-      "Barnes",
-      "Groß",
-      "Tavernier",
-      "Wirtz",
-      "Haaland",
-      "Calvert-Lewin"
-    ],
-    "bench": [
-      "Kinsky",
-      "Van Hecke",
-      "Egan",
-      "Isak"
-    ],
-    "squad_xpts": {
-      "Trafford": 5.42,
-      "Muharemović": 5.95,
-      "De Cuyper": 6.23,
-      "Konsa": 3.95,
-      "Rogers": 2.11,
-      "Barnes": 10.27,
-      "Groß": 5.74,
-      "Tavernier": 2.91,
-      "Wirtz": 11.44,
-      "Haaland": 5.71,
-      "Calvert-Lewin": 6.9,
-      "Kinsky": 7.53,
-      "Van Hecke": 7.06,
-      "Egan": 4.11,
-      "Isak": 4.11
-    }
-  },
-  "top_xpts": [
-    [
-      "Wirtz",
-      "LIV",
-      "MID",
-      11.44
-    ],
-    [
-      "Barnes",
-      "NEW",
-      "MID",
-      10.27
-    ],
-    [
-      "B.Fernandes",
-      "MUN",
-      "MID",
-      9.61
-    ],
-    [
-      "Roefs",
-      "SUN",
-      "GK",
-      8.8
-    ],
-    [
-      "Tzolakis",
-      "HUL",
-      "GK",
-      8.76
-    ],
-    [
-      "Rudoni",
-      "COV",
-      "MID",
-      8.54
-    ],
-    [
-      "Szoboszlai",
-      "LIV",
-      "MID",
-      8.11
-    ],
-    [
-      "Mukiele",
-      "SUN",
-      "DEF",
-      8.1
-    ],
-    [
-      "Verbruggen",
-      "BHA",
-      "GK",
-      7.88
-    ],
-    [
-      "Hume",
-      "SUN",
-      "DEF",
-      7.88
-    ]
+  "chips_left": [
+   "WC×1"
   ],
-  "gemini": {
-    "captain": "Wirtz",
-    "captain_xpts": 11.44,
-    "vice": "Barnes",
-    "transfer": "Groß -> B.Fernandes",
-    "chip": null,
-    "projected_xpts": 64.25
-  },
-  "notes": [
-    "Real captain Calvert-Lewin differs from Gemini Wirtz",
-    "Gemini XI includes Isak/Egan/Muharemovic mismatches vs real squad; B.Fernandes not owned (11.6m, bank 3.7 + Groß 6.4 = 10.1, unaffordable)"
+  "bank": 2.2,
+  "value": 105.6,
+  "flagged": [
+   [
+    "Calvert-Lewin",
+    "DOUBTFUL",
+    "Knock - 75% chance of playing"
+   ],
+   [
+    "Van Hecke",
+    "DOUBTFUL",
+    "Illness - 75% chance of playing"
+   ]
   ],
-  "stop_note": "player_pool.json empty (optional file, not in /brief required list) - proceed; transfer targets limited to xpts.json (150 rows)"
+  "names": [
+   "Kinsky",
+   "De Cuyper",
+   "Muharemović",
+   "Vuskovic",
+   "Groß",
+   "Wirtz",
+   "Tavernier",
+   "Barnes",
+   "Calvert-Lewin",
+   "Haaland",
+   "Isak",
+   "Trafford",
+   "Konsa",
+   "Rogers",
+   "Van Hecke"
+  ],
+  "no_xpts_row": []
+ },
+ "top_xpts": [
+  {
+   "name": "Hill",
+   "team": "BOU",
+   "pos": "DEF",
+   "price": 5.9,
+   "xpts": 10.57,
+   "captain_xpts": 21.14,
+   "fdr": 2
+  },
+  {
+   "name": "Calvert-Lewin",
+   "team": "LEE",
+   "pos": "FWD",
+   "price": 6.4,
+   "xpts": 9.8,
+   "captain_xpts": 19.6,
+   "fdr": 2
+  },
+  {
+   "name": "Elvedi",
+   "team": "LEE",
+   "pos": "DEF",
+   "price": 4.5,
+   "xpts": 9.69,
+   "captain_xpts": 19.38,
+   "fdr": 2
+  },
+  {
+   "name": "O'Nien",
+   "team": "SUN",
+   "pos": "DEF",
+   "price": 3.9,
+   "xpts": 9.23,
+   "captain_xpts": 18.46,
+   "fdr": 2
+  },
+  {
+   "name": "Wirtz",
+   "team": "LIV",
+   "pos": "MID",
+   "price": 8.1,
+   "xpts": 9.07,
+   "captain_xpts": 18.14,
+   "fdr": 3
+  },
+  {
+   "name": "Hume",
+   "team": "SUN",
+   "pos": "DEF",
+   "price": 4.1,
+   "xpts": 8.99,
+   "captain_xpts": 17.98,
+   "fdr": 2
+  },
+  {
+   "name": "Trafford",
+   "team": "LEE",
+   "pos": "GK",
+   "price": 5.2,
+   "xpts": 8.69,
+   "captain_xpts": 17.38,
+   "fdr": 2
+  },
+  {
+   "name": "Muharemović",
+   "team": "LEE",
+   "pos": "DEF",
+   "price": 5.4,
+   "xpts": 8.69,
+   "captain_xpts": 17.38,
+   "fdr": 2
+  },
+  {
+   "name": "Kelleher",
+   "team": "BRE",
+   "pos": "GK",
+   "price": 5,
+   "xpts": 8.67,
+   "captain_xpts": 17.34,
+   "fdr": 3
+  },
+  {
+   "name": "Verbruggen",
+   "team": "BHA",
+   "pos": "GK",
+   "price": 4.9,
+   "xpts": 8.49,
+   "captain_xpts": 16.98,
+   "fdr": 2
+  }
+ ],
+ "rows": {
+  "xpts": 150,
+  "news": 40,
+  "likely_rises": 12,
+  "league_differentials": 0,
+  "league_template": 0
+ },
+ "league": {
+  "GW": 15,
+  "My Rank": 6,
+  "League Leader": "Ohmbappe (979pts)",
+  "Top Differentials": "Gabriel(11.1%), Tzolakis(16.7%), Verbruggen(27.8%)",
+  "Template Players": "Haaland, Groß, De Cuyper, Wirtz, Tavernier",
+  "Total Managers": 18,
+  "My Total Pts": 916,
+  "League Leader Pts": 979,
+  "Gap To Leader": 63,
+  "Am I Leading": "NO"
+ },
+ "gemini": {
+  "captain": "Hill",
+  "vice_captain": "Calvert-Lewin",
+  "transfer_out": "Van Hecke",
+  "transfer_in": "Hill",
+  "chip": null,
+  "projected_xpts": 72.82,
+  "key_risk": "Calvert-Lewin has doubtful status in squad details despite high xPts projection."
+ },
+ "missing_data": [
+  "league.json differentials/template arrays empty (context only; GW=15 in league context)"
+ ]
 }

@@ -1,32 +1,31 @@
 {
-  "gw": 12,
-  "agent": "fixture-room",
-  "data_quality": "LIMITED: only a single-GW (GW12) FDR per player exists in data/cache/xpts.json (updated 2026-11-26). data/features.json is stale (generated 2026-07-23, target_gw 1, fixtures GW1-5) and was NOT used. data/cache/player_pool.json ignored per instruction. No GW13-16 fixture data and no home/away flag exists in the cache, so a weighted GW12-16 ranking was NOT possible. Ranks below are GW12 only, with no away weighting.",
+  "gw": 16,
+  "data_limitations": "data/cache/xpts.json only carries a single GW16 fdr per player. No GW17-20 fixtures in cache. data/features.json is stale (generated 2026-07-23, target_gw 1) so it was not used. Ranking is GW16 only; no 5-GW window and no home/away weighting possible.",
+  "window": "GW16 only",
+  "squad_team_fdr_gw16": {
+    "BHA": 2, "LEE": 2, "BOU": 2, "ARS": 2,
+    "LIV": 3, "MCI": 3, "CHE": 3,
+    "TOT": 4, "NEW": 4
+  },
   "best_runs": [
-    {"team": "CHE", "fdr_avg": 2, "window": "GW12 only"},
-    {"team": "AVL", "fdr_avg": 2, "window": "GW12 only"},
-    {"team": "LEE", "fdr_avg": 2, "window": "GW12 only"},
-    {"team": "HUL", "fdr_avg": 2, "window": "GW12 only"},
-    {"team": "CRY", "fdr_avg": 2, "window": "GW12 only"}
+    {"team": "LEE", "fdr_avg": 2, "window": "GW16", "squad_players": ["Muharemović", "Calvert-Lewin (75%)", "Trafford (bench)"]},
+    {"team": "BHA", "fdr_avg": 2, "window": "GW16", "squad_players": ["De Cuyper", "Vuskovic", "Groß"]},
+    {"team": "BOU", "fdr_avg": 2, "window": "GW16", "squad_players": ["Tavernier"]},
+    {"team": "ARS", "fdr_avg": 2, "window": "GW16", "squad_players": ["Konsa (bench)"]}
   ],
   "worst_runs": [
-    {"team": "MCI", "fdr_avg": 5, "window": "GW12 only"},
-    {"team": "ARS", "fdr_avg": 4, "window": "GW12 only"},
-    {"team": "EVE", "fdr_avg": 4, "window": "GW12 only"},
-    {"team": "NEW", "fdr_avg": 4, "window": "GW12 only"},
-    {"team": "NFO", "fdr_avg": 4, "window": "GW12 only"}
+    {"team": "NEW", "fdr_avg": 4, "window": "GW16", "squad_players": ["Barnes (C)"]},
+    {"team": "TOT", "fdr_avg": 4, "window": "GW16", "squad_players": ["Kinsky", "Van Hecke (75%, bench)"]}
   ],
-  "mid_teams_fdr3": ["TOT", "BOU", "LIV", "BHA", "SUN", "BRE", "COV", "FUL", "IPS", "MUN"],
-  "squad_fixture_notes": {
-    "good_gw12": ["Rogers (CHE, 2)", "Palmer (CHE, 2)", "Egan (HUL, 2, bench)"],
-    "neutral_gw12": ["Kinsky/Van Hecke (TOT, 3)", "De Cuyper/Groß (BHA, 3, Groß is captain)", "Tavernier (BOU, 3)", "Isak (LIV, 3)", "Leno (FUL, 3, bench GK)"],
-    "poor_gw12": ["Konsa/Calafiori (ARS, 4)", "Haaland (MCI, 5, vice-captain)", "Barnes/Wissa (NEW, 4, bench)"]
-  },
-  "key_targets_gw12": {
-    "easy_fixture_high_xpts": ["Hill (BOU, 3, xPts 11.09)", "McBurnie (HUL, 2, 10.48)", "Muharemovic (LEE, 2, 10.18)", "Trafford (LEE GK, 2, 9.44)", "Justin (LEE, 2, 9.28)", "N.Jackson (AVL, 2, 9.11)"],
-    "avoid_hard_fixture": ["Haaland (MCI, 5, xPts 4.48)", "Gabriel/Rice/Odegaard (ARS, 4)"]
+  "best_def_attack_gw16": {
+    "defence": ["Hill BOU", "Elvedi LEE", "O'Nien SUN", "Hume SUN"],
+    "attack": ["Calvert-Lewin LEE", "Wirtz LIV (fdr 3)"]
   },
   "dgw_alerts": [],
   "bgw_alerts": [],
-  "alert_caveat": "Empty means UNVERIFIED, not confirmed clear. All 20 teams appear in the GW12 xpts.json, which suggests none blank in GW12, but no multi-GW fixture list exists, so DGW/BGW for GW13-16 cannot be assessed. Verify against the live FPL fixtures endpoint before any chip decision (1 WC left)."
+  "notes": [
+    "No DGW or BGW signal in cache: every squad team has a GW16 fdr, so each appears to have a fixture. Cache has no fixture count, so a DGW cannot be ruled out.",
+    "Captain Barnes (NEW) has fdr 4 in GW16, the hardest of the squad. Captaincy is locked by protocol, so this is informational only.",
+    "Calvert-Lewin is doubtful (75%)."
+  ]
 }

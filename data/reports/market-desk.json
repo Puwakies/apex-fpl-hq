@@ -1,41 +1,44 @@
 {
-  "gw": 15,
-  "agent": "market-desk",
-  "data_asof": "2026-12-08T00:30:01Z",
-  "caveat": "price.json is dated 2026-12-08; today is 2026-12-11. Flags may already have resolved. net_rate is the only momentum measure available (no ownership base).",
-  "squad_exposure": "None of the 15 owned players appear in price.json rises or falls. No owned-player price risk tonight.",
+  "gw": 16,
+  "source": "data/cache/price.json (2026-12-17T17:23Z) + squad.json",
+  "note": "price_change in source may mean already moved this window; confidence is heuristic (net_rate and size of net_transfers). features.json not used (too large).",
   "likely_rises": [
-    {"player": "Mateta", "net_transfers": 47118, "confidence": "high", "note": "Top rate (29.4) but xpts 1.99. Do not chase."},
-    {"player": "O.Dango", "net_transfers": 27154, "confidence": "high", "note": "xpts 6.44 at 6.2"},
-    {"player": "Emegha", "net_transfers": 24492, "confidence": "medium", "note": "FDR5, xpts 2.91. Skip."},
-    {"player": "Cunha", "net_transfers": 86672, "confidence": "medium", "note": "Largest volume, lower rate (14.9). xpts 4.23."},
-    {"player": "Muniz", "net_transfers": 16248, "confidence": "medium", "note": "xpts 6.59 at 5.3, FWD target"},
-    {"player": "Elvedi", "net_transfers": 4182, "confidence": "medium", "note": "LEE DEF 4.5, xpts 6.65, cheap enabler"},
-    {"player": "Rudoni", "net_transfers": 44603, "confidence": "low", "note": "Already +0.1 in feed, so the next rise is less certain. xpts 8.54 at 5.1 is the best value target."},
-    {"player": "Yeremy", "net_transfers": 6750, "confidence": "medium", "note": "xpts 5.16"},
-    {"player": "Estêvão", "net_transfers": 16340, "confidence": "low"},
-    {"player": "Caicedo", "net_transfers": 13789, "confidence": "low"},
-    {"player": "Mbaye", "net_transfers": 2597, "confidence": "low", "note": "Low volume, high rate"},
-    {"player": "Madjo", "net_transfers": 6130, "confidence": "low"}
+    {"player": "Fernandez-Pardo", "net_transfers": 10866, "confidence": "medium", "owned": false},
+    {"player": "Van den Berg", "net_transfers": 12688, "confidence": "medium", "owned": false},
+    {"player": "Gudmundsson", "net_transfers": 6260, "confidence": "low", "owned": false},
+    {"player": "Anthony", "net_transfers": 12342, "confidence": "medium", "owned": false},
+    {"player": "Elvedi", "net_transfers": 13506, "confidence": "medium", "owned": false},
+    {"player": "Lewis-Potter", "net_transfers": 90538, "confidence": "high", "owned": false},
+    {"player": "Saliba", "net_transfers": 26352, "confidence": "medium", "owned": false},
+    {"player": "O.Dango", "net_transfers": 53189, "confidence": "high", "owned": false, "already_moved": 0.1},
+    {"player": "Hill", "net_transfers": 210389, "confidence": "high", "owned": false, "already_moved": 0.1},
+    {"player": "Neto", "net_transfers": 83170, "confidence": "high", "owned": false},
+    {"player": "Mateta", "net_transfers": 55904, "confidence": "medium", "owned": false, "already_moved": 0.1},
+    {"player": "Odegaard", "net_transfers": 251852, "confidence": "high", "owned": false, "already_moved": 0.1}
   ],
   "likely_falls": [
-    {"player": "Barcola", "net_transfers": -82619, "confidence": "high", "note": "Not owned"},
-    {"player": "Okafor", "net_transfers": -40063, "confidence": "high", "note": "Not owned, xpts 1.97"},
-    {"player": "Kostoulas", "net_transfers": -32428, "confidence": "medium", "note": "Not owned"},
-    {"player": "King", "net_transfers": -10491, "confidence": "high", "note": "Already -0.1 in feed"},
-    {"player": "E.Le Fée", "net_transfers": -10917, "confidence": "medium"},
-    {"player": "Mac Allister", "net_transfers": -8529, "confidence": "medium"},
-    {"player": "Dunk", "net_transfers": -7065, "confidence": "low"},
-    {"player": "Bobb", "net_transfers": -2256, "confidence": "low"}
+    {"player": "Okafor", "net_transfers": -48444, "confidence": "high", "owned": false, "already_moved": -0.1},
+    {"player": "Emegha", "net_transfers": -33135, "confidence": "medium", "owned": false},
+    {"player": "King", "net_transfers": -23799, "confidence": "medium", "owned": false},
+    {"player": "Murillo", "net_transfers": -27592, "confidence": "medium", "owned": false},
+    {"player": "Cunha", "net_transfers": -78667, "confidence": "high", "owned": false},
+    {"player": "Konsa", "net_transfers": -236116, "confidence": "high", "owned": true, "already_moved": -0.1},
+    {"player": "Lindelof", "net_transfers": -7660, "confidence": "low", "owned": false},
+    {"player": "Osula", "net_transfers": -6252, "confidence": "low", "owned": false},
+    {"player": "Willock", "net_transfers": -4872, "confidence": "low", "owned": false},
+    {"player": "Madjo", "net_transfers": -3509, "confidence": "low", "owned": false},
+    {"player": "Schade", "net_transfers": -74249, "confidence": "high", "owned": false, "already_moved": -0.1},
+    {"player": "Enciso", "net_transfers": -9739, "confidence": "low", "owned": false}
   ],
   "act_now": [
-    {"player": "Rudoni", "action": "Buy before the rise if you want a cheap mid (xpts 8.54 at 5.1m). Funding is needed because bank is 3.7m."},
-    {"player": "Muniz", "action": "Rise risk, xpts 6.59 at 5.3m. Consider only if a FWD slot opens."},
-    {"player": "Elvedi", "action": "Rise risk, cheap DEF at 4.5m with xpts 6.65. Possible Konsa swap (xpts 3.95)."}
+    {"player": "Konsa", "reason": "Squad bench DEF (slot 13, 4.6). -236k net transfers, heavy fall pressure. Only matters if selling; bench filler so low value loss, but swap before further drop if replacing anyway."},
+    {"player": "Lewis-Potter / Neto / Hill / Odegaard", "reason": "Transfer targets with 50k-250k net inflow. Buy now if planned, since price is likely to rise before the deadline (Hill, Odegaard already +0.1)."}
   ],
-  "monitor": ["Cunha", "O.Dango", "Yeremy", "Mateta (price only, poor xpts)", "King", "Mac Allister"],
-  "notes": [
-    "Gemini Groß -> B.Fernandes is unaffordable. Bank 3.7 plus Groß 6.4 makes 10.1, against 11.6 needed.",
-    "player_pool.json was empty, so there is no ownership data. Confidence is based on net_rate only."
-  ]
+  "monitor": [
+    {"player": "Calvert-Lewin", "reason": "Owned, DOUBTFUL 75%, no price signal. Fitness is the issue."},
+    {"player": "Van Hecke", "reason": "Owned, DOUBTFUL 75% (illness), no price signal."},
+    {"player": "Gudmundsson", "reason": "Leeds budget DEF 4.5 rising. Low confidence, cover option."},
+    {"player": "Elvedi", "reason": "Leeds budget DEF 4.5 rising. Medium confidence, possible Konsa replacement."}
+  ],
+  "squad_exposure": "Only Konsa of the 15 squad players appears in the price lists. Squad bank 2.2, 1 WC left."
 }

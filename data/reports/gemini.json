@@ -1,14 +1,14 @@
 {
   "engine": "gemini",
-  "gw": 15,
-  "captain": "Wirtz",
-  "vice": "Barnes",
-  "starting_xi": ["Kinsky","Van Hecke","De Cuyper","Konsa","Wirtz","Barnes","B.Fernandes","Rogers","Tavernier","Calvert-Lewin","Haaland"],
-  "bench": ["Trafford","Muharemović","Egan","Isak"],
-  "transfer_out": "Groß",
-  "transfer_in": "B.Fernandes",
+  "gw": 16,
+  "captain": "Hill",
+  "vice": "Calvert-Lewin",
+  "starting_xi": ["Trafford","Hill","Muharemović","Konsa","Wirtz","Barnes","Groß","Rogers","Calvert-Lewin","Haaland","Isak"],
+  "bench": ["Kinsky","De Cuyper","Vuskovic","Tavernier"],
+  "transfer_out": "Van Hecke",
+  "transfer_in": "Hill",
   "chip": null,
-  "projected_xpts": 64.25,
+  "projected_xpts": 72.82,
   "confidence": "medium",
-  "key_risk": "Multiple squad players lack explicit xPts data"
+  "key_risk": "Calvert-Lewin has doubtful status in squad details despite high xPts projection."
 }

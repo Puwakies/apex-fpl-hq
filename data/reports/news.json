@@ -1,35 +1,29 @@
 {
-  "gw": 12,
-  "agent": "news-desk",
-  "checked": "2026-11-27",
-  "coverage_note": "Web search returned only prior-season (2020-2025) GW12 articles; no verified 2026/27 pressers or predicted lineups found. Signals below rest on cache news.json (official flags, 40 items) only. 'starts' means no injury flag in cache, NOT confirmed lineup. player_pool.json ignored per instruction.",
+  "gw": 16,
+  "generated": "2026-12-18",
+  "basis": "data/cache/news.json, squad.json, xpts.json (all updated 2026-12-17). Web search returned only prior-season GW16 articles, so no external presser/lineup confirmation was used.",
   "items": [
-    {"player": "Kinsky", "team": "TOT", "signal": "unknown", "note": "No flag in news.json. No presser/lineup source found.", "source": "data/cache/news.json"},
-    {"player": "De Cuyper", "team": "BHA", "signal": "unknown", "note": "No personal flag. BHA has 5 players out (Mitoma back 2 Dec, Yohanna, Tzimas, Ferguson, Yalcouyé): thin squad, likely helps minutes.", "source": "data/cache/news.json"},
-    {"player": "Van Hecke", "team": "TOT", "signal": "unknown", "note": "No flag. Team conflict: squad.json/xpts.json say TOT, data-lab top_xpts says BHA. Verify.", "source": "data/cache/news.json; data/reports/data-lab.json"},
-    {"player": "Konsa", "team": "ARS", "signal": "unknown", "note": "No flag. Team conflict: squad.json/xpts.json say ARS, data-lab says AVL. ARS has Saka (back 20 Dec) and Zubimendi (unknown) out; rotation talk not verified.", "source": "data/cache/news.json; data/reports/data-lab.json"},
-    {"player": "Calafiori", "team": "ARS", "signal": "unknown", "note": "No flag. Low xPts 4.28 (FDR 4), a matchup issue and not a news issue.", "source": "data/cache/news.json"},
-    {"player": "Rogers", "team": "CHE", "signal": "unknown", "note": "No flag. CHE has 5 out (James, Hato, Gittens, Joao Pedro, Lacroix), so attacking minutes are likely secure. Low xPts 4.83 despite FDR 2.", "source": "data/cache/news.json"},
-    {"player": "Palmer", "team": "CHE", "signal": "unknown", "note": "No flag in news.json. xPts only 3.87 at FDR 2, an unusually low outlier. Check for a minutes or fitness reason before trusting it.", "source": "data/cache/news.json; data/cache/xpts.json"},
-    {"player": "Groß", "team": "BHA", "signal": "unknown", "note": "Captain. No flag. BHA injury list is long (see De Cuyper). xPts 5.57 is well below Hill 11.09; captaincy rule is cum_pts-based, so no override from news.", "source": "data/cache/news.json"},
-    {"player": "Tavernier", "team": "BOU", "signal": "unknown", "note": "No flag. BOU missing Milosavljevic, J.Araujo, Sanchez (DEF) and Toth.A (MID), all unknown return.", "source": "data/cache/news.json"},
-    {"player": "Haaland", "team": "MCI", "signal": "unknown", "note": "No flag. FDR 5, xPts 4.48. Vice-captain. No rotation talk found.", "source": "data/cache/news.json"},
-    {"player": "Isak", "team": "LIV", "signal": "unknown", "note": "No flag. xPts 7.28.", "source": "data/cache/news.json"},
-    {"player": "Leno", "team": "FUL", "signal": "unknown", "note": "Bench GK. No flag. Fulham GK Lecomte is out (Achilles), so Leno is the likely starter at FUL.", "source": "data/cache/news.json"},
-    {"player": "Barnes", "team": "NEW", "signal": "unknown", "note": "Bench. No flag. xPts 3.82 (FDR 4).", "source": "data/cache/news.json"},
-    {"player": "Wissa", "team": "NEW", "signal": "unknown", "note": "Bench. No flag, but xPts 0.47 suggests the model sees little or no minutes. Possible rotation or benched risk; unverified.", "source": "data/cache/xpts.json"},
-    {"player": "Egan", "team": "HUL", "signal": "unknown", "note": "Bench. No flag. HUL has 6 out (Iroegbunam, Hughes, Matazo, Gelhardt, Targett, Morita), so HUL defender minutes are likely. Gemini suggests Egan -> Hill.", "source": "data/cache/news.json; data/reports/data-lab.json"},
-    {"player": "Hill", "team": "BOU", "signal": "unknown", "note": "Top xPts 11.09. No flag in news.json, but BOU has 3 defenders out (Milosavljevic, J.Araujo, Sanchez), which probably helps his minutes. Starting status unverified.", "source": "data/cache/news.json; data/cache/xpts.json"},
-    {"player": "McBurnie", "team": "HUL", "signal": "unknown", "note": "xPts 10.48, FDR 2. No flag. Not in HUL injury list. Starting status unverified.", "source": "data/cache/news.json; data/cache/xpts.json"},
-    {"player": "Muharemovic", "team": "LEE", "signal": "unknown", "note": "xPts 10.18, FDR 2. No LEE players in news.json. Starting status unverified.", "source": "data/cache/news.json; data/cache/xpts.json"},
-    {"player": "Wirtz", "team": "LIV", "signal": "unknown", "note": "xPts 9.53. No flag in cache. The only Wirtz injury news found was from Nov 2025 (muscle injury), which is a prior season and irrelevant. Starting status unverified.", "source": "data/cache/news.json"}
+    {"player": "Calvert-Lewin", "team": "LEE", "signal": "rotation_risk", "note": "DOUBTFUL, knock, 75% to play. Currently starting FWD in squad. xPts 9.80 (FDR 2) so high cost if he misses. Not in news.json outage list. Re-check before deadline; Okafor (LEE) is out so no obvious like-for-like cover.", "source": "squad.json"},
+    {"player": "Van Hecke", "team": "TOT", "signal": "rotation_risk", "note": "DOUBTFUL, illness, 75% to play. Bench slot 15. xPts only 2.33 (FDR 4). Low value even if fit; do not rely on as cover.", "source": "squad.json"},
+    {"player": "Hill", "team": "BOU", "signal": "unknown", "note": "Top xPts in the model (10.57, FDR 2, 5.9m). No injury entry in news.json, so no flag. Starting status not independently confirmed. BOU have Araujo, Sanchez and Toth.A out, which raises his minutes/clean-sheet importance.", "source": "xpts.json, news.json"},
+    {"player": "Kinsky", "team": "TOT", "signal": "starts", "note": "AVAILABLE, no flag. xPts 4.47, FDR 4.", "source": "squad.json"},
+    {"player": "De Cuyper", "team": "BHA", "signal": "starts", "note": "AVAILABLE. BHA have Dunk, Mitoma, Ferguson, Yohanna, Yalcouye out, which raises BHA rotation/depth pressure but no flag on him.", "source": "squad.json, news.json"},
+    {"player": "Vuskovic", "team": "BHA", "signal": "starts", "note": "AVAILABLE. Dunk out, likely secure minutes. xPts 6.86.", "source": "squad.json, news.json"},
+    {"player": "Gross", "team": "BHA", "signal": "starts", "note": "AVAILABLE. Mitoma and Yalcouye out, likely secure minutes. xPts 6.67.", "source": "squad.json, news.json"},
+    {"player": "Muharemovic", "team": "LEE", "signal": "starts", "note": "AVAILABLE, FDR 2, xPts 8.69.", "source": "squad.json, xpts.json"},
+    {"player": "Wirtz", "team": "LIV", "signal": "starts", "note": "AVAILABLE, vice-captain. xPts 9.07.", "source": "squad.json, xpts.json"},
+    {"player": "Tavernier", "team": "BOU", "signal": "starts", "note": "AVAILABLE. BOU depth thin (3 out). xPts 5.01.", "source": "squad.json, news.json"},
+    {"player": "Barnes", "team": "NEW", "signal": "starts", "note": "AVAILABLE, captain. xPts 7.72 but FDR 4; model ranks Hill, Calvert-Lewin, Wirtz above him on xPts. Captaincy is locked by protocol, so noted only.", "source": "squad.json, xpts.json"},
+    {"player": "Haaland", "team": "MCI", "signal": "starts", "note": "AVAILABLE. xPts 7.71.", "source": "squad.json, xpts.json"},
+    {"player": "Isak", "team": "LIV", "signal": "starts", "note": "AVAILABLE but xPts only 2.81 (FDR 3). Fitness fine, output expectation low.", "source": "squad.json, xpts.json"},
+    {"player": "Trafford", "team": "LEE", "signal": "starts", "note": "AVAILABLE, on bench. xPts 8.69 vs starter Kinsky 4.47. Bench GK is the better-projected keeper.", "source": "squad.json, xpts.json"},
+    {"player": "Rogers", "team": "CHE", "signal": "unknown", "note": "AVAILABLE, bench. xPts 4.98 for 8.0m. CHE has James, Hato, Emegha, Anselmino out.", "source": "squad.json, news.json"},
+    {"player": "Konsa", "team": "ARS", "signal": "unknown", "note": "AVAILABLE, bench, xPts 3.59. Saka out until about 27 Dec.", "source": "squad.json, news.json"}
   ],
-  "squad_flags": {
-    "squad_players_in_news_json": 0,
-    "rotation_flags": 0,
-    "data_conflicts": [
-      "Van Hecke team: TOT (squad/xpts) vs BHA (data-lab top_xpts)",
-      "Konsa team: ARS (squad/xpts) vs AVL (data-lab top_xpts)"
-    ]
-  }
+  "squad_outages_in_news_json": [],
+  "notes": [
+    "No squad player appears in news.json out-list.",
+    "squad.json picks_gw is 15 while gw is 16, so check the GW16 lineup was saved.",
+    "Budget enablers with good xPts and no flags: O'Nien SUN 3.9m (9.23), Hume SUN 4.1m (8.99), Elvedi LEE 4.5m (9.69). Starting status unconfirmed, no flags in news.json."
+  ]
 }
