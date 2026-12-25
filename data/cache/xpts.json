@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:23:39.518Z",
+  "updated": "2026-12-25T08:08:43.277Z",
   "gw": 17,
   "players": [
     {
@@ -579,6 +579,15 @@
       "fdr": 3
     },
     {
+      "name": "Davis",
+      "team": "IPS",
+      "pos": "DEF",
+      "price": 3.9,
+      "xpts": 4.29,
+      "captain_xpts": 8.58,
+      "fdr": 3
+    },
+    {
       "name": "Gudmundsson",
       "team": "LEE",
       "pos": "DEF",
@@ -771,7 +780,7 @@
       "name": "Konsa",
       "team": "ARS",
       "pos": "DEF",
-      "price": 4.6,
+      "price": 4.5,
       "xpts": 3.42,
       "captain_xpts": 6.84,
       "fdr": 2
@@ -910,15 +919,6 @@
       "xpts": 2.81,
       "captain_xpts": 5.62,
       "fdr": 2
-    },
-    {
-      "name": "Davis",
-      "team": "IPS",
-      "pos": "DEF",
-      "price": 3.9,
-      "xpts": 2.81,
-      "captain_xpts": 5.62,
-      "fdr": 3
     },
     {
       "name": "Kamada",
