@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:23:38.240Z",
+  "updated": "2026-12-25T08:08:42.097Z",
   "gw": 17,
   "picks_gw": 16,
   "team_name": "Puwakies Jjimyang",
@@ -170,7 +170,7 @@
       "name": "Konsa",
       "team": "ARS",
       "pos": "DEF",
-      "price": 4.6,
+      "price": 4.5,
       "status": "AVAILABLE",
       "news": "",
       "is_captain": false,
