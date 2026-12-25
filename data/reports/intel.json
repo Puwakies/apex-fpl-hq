@@ -1,65 +1,73 @@
 {
-  "gw": 16,
+  "gw": 17,
+  "season": "2026/27",
   "agent": "intel",
-  "generated": "2026-12-18",
+  "generated": "2026-12-25",
   "league_context": {
     "managers": 18,
-    "my_rank": 6,
-    "my_pts": 916,
-    "leader": "Ohmbappe",
-    "leader_pts": 979,
-    "gap_to_leader": 63,
-    "overall_rank": 574667,
-    "note": "league.json differentials/template arrays are empty. EO figures come from the context strings plus estimates. In an 18-manager league, 1 manager is about 5.6%. Captain% is an estimate (no league captain feed). Ohmbappe's XI is unknown."
+    "my_rank": 5,
+    "my_pts": 1007,
+    "leader": "ztorlafax",
+    "leader_pts": 1074,
+    "gap_to_leader": 67,
+    "overall_rank": 507595,
+    "note": "league.json is the GW16 snapshot and its differentials/template arrays are empty, so only the summary strings are used. 1 manager = 5.6%. The leader's squad and captain are not in the inputs."
+  },
+  "eo_method": {
+    "status": "ESTIMATE",
+    "formula": "eo_est = own_official + cap_est (fractions, 1.0 = 100%)",
+    "own_official": "Overall ownership from the official FPL API, fetched 2026-12-25. This is all managers, not top 10k.",
+    "cap_est": "Judgement, not measured. No dated GW17 2026/27 captaincy share or top-10k EO was found.",
+    "limits": "Benched copies are not subtracted. League-specific EO is only known for the players named in the league strings. fpl_facts.json has ownership for a subset of players, so a highly owned player outside it could be missing here."
   },
   "sources": {
-    "league_template_string": "Haaland, Groß, De Cuyper, Wirtz, Tavernier",
-    "league_differentials_string": "Gabriel(11.1%), Tzolakis(16.7%), Verbruggen(27.8%)",
-    "web": [
-      "https://www.fantasyfootballfix.com/blog-index/fpl-gameweek-16-stats/ (Haaland captained by ~48% of top 10k, EO ~150% in top 100k; season labelling unclear, so treat as indicative only)",
-      "https://onefpl.com/blog/fpl-gw16-captain-picks-2026 (Haaland at home to Hull is the favourite; alternatives Wirtz, Calvert-Lewin, Gibbs-White)"
-    ]
+    "official": "fpl_facts.json (official FPL API, fetched 2026-12-25)",
+    "league_template_string": "Haaland, De Cuyper, Groß, Wirtz, Tavernier",
+    "league_differentials_string": "B.Fernandes(5.6%), Gabriel(11.1%), Tzolakis(16.7%), Hill(16.7%), Muharemović(22.2%)",
+    "web_gw17_2026_27": [
+      {"url": "https://www.rotowire.com/soccer/article/fpl-gameweek-17-rankings-best-players-captain-picks-gw17-152870", "used_for": "Haaland top captain pick, B.Fernandes the main alternative"},
+      {"url": "https://www.fpldave.com/gameweek/17", "used_for": "Haaland captain pick for the Sat 26 Dec deadline"},
+      {"url": "https://tacticalfootballanalysis.com/fpl-gameweek-17-guide-2026-27-best-picks-free-hit-timing-and-captaincy/", "used_for": "GW17 2026/27 captaincy preview"}
+    ],
+    "web_note": "Read through search summaries, not the full pages. They support the direction of captaincy, not a percentage. Results from other seasons were discarded."
   },
   "template_core": [
-    {"player": "Haaland", "team": "MCI", "owned": true, "own_est": 0.95, "cap_est": 0.65, "eo_est": 1.60, "xpts": 7.71},
-    {"player": "Wirtz", "team": "LIV", "owned": true, "own_est": 0.80, "cap_est": 0.10, "eo_est": 0.90, "xpts": 9.07},
-    {"player": "Groß", "team": "BHA", "owned": true, "own_est": 0.70, "cap_est": 0.0, "eo_est": 0.70, "xpts": 6.67},
-    {"player": "De Cuyper", "team": "BHA", "owned": true, "own_est": 0.65, "cap_est": 0.0, "eo_est": 0.65, "xpts": 6.25},
-    {"player": "Tavernier", "team": "BOU", "owned": true, "own_est": 0.60, "cap_est": 0.0, "eo_est": 0.60, "xpts": 5.01}
+    {"player": "Haaland", "team": "MCI", "owned": true, "own_official": 0.788, "cap_est": 0.50, "eo_est": 1.29, "xpts": 10.82, "fixture": "NEW (A)"},
+    {"player": "De Cuyper", "team": "BHA", "owned": true, "own_official": 0.553, "cap_est": 0.05, "eo_est": 0.60, "xpts": 9.64, "fixture": "FUL (A)"},
+    {"player": "Groß", "team": "BHA", "owned": true, "own_official": 0.499, "cap_est": 0.01, "eo_est": 0.51, "xpts": 7.52, "fixture": "FUL (A)"},
+    {"player": "Rogers", "team": "CHE", "owned": true, "own_official": 0.423, "cap_est": 0.01, "eo_est": 0.43, "xpts": 4.83, "fixture": "COV (A)"},
+    {"player": "Wirtz", "team": "LIV", "owned": true, "own_official": 0.373, "cap_est": 0.04, "eo_est": 0.41, "xpts": 6.43, "fixture": "HUL (A)"},
+    {"player": "Tavernier", "team": "BOU", "owned": true, "own_official": 0.337, "cap_est": 0.0, "eo_est": 0.34, "xpts": 3.24, "fixture": "TOT (A)", "note": "Being sold: net transfers -394018. The most expendable template piece."}
   ],
-  "template_coverage": "5/5 owned. None of the five can cause an ownership rank loss. The only template risk left is captaincy.",
+  "template_coverage": "6/6 owned, including all five in the league template string. The main template exposure left is the armband.",
   "captain_shield": [
     {
       "player": "Haaland",
-      "eo_est": 1.60,
-      "why": "Top league template player. Probably captained by about 60-70% of the 18 managers, and by about 48% of the top 10k. He is at home to Hull (Hull players are all rated FDR 5). He has the highest floor of any premium and is the likely season cum_pts leader, which makes him the LOCKED captain under the APEX rule. You own him at 1.0x, so each Haaland point loses you about 0.6 pts against the field. A 15-point haul with someone else captained costs about 9 pts against the league average and about 15 pts against the managers who captain him. The leader (63 ahead) very probably captains him, so fading gives the leader a free swing. DO NOT FADE. Our xPts model has him at 7.71, which sits below Wirtz/Barnes/CDL, but that gap does not cover the downside of the EO.",
-      "flag": "DO_NOT_FADE"
-    },
-    {
-      "player": "Wirtz",
-      "eo_est": 0.90,
-      "why": "He is the vice-captain, owned by about 80% of the league, and has the top template xPts (9.07). He is an acceptable vice. Captaining him over Haaland is a deliberate fade worth about 0.7 EO and is not recommended given the backtest lesson.",
-      "flag": "VICE_ONLY"
+      "eo_est": 1.29,
+      "eo_range_est": [1.15, 1.45],
+      "flag": "DO_NOT_FADE",
+      "why": "78.8% owned and the captain pick in the GW17 previews found. He leads the listed players on season points (114, next De Cuyper 105), so the locked APEX captain rule also points to him. Floor: 90 minutes and 6+ points in each of the last five (9, 8, 6, 6, 13). Owned but not captained, each Haaland point costs about 0.29 against the average manager and a full 1.0 against anyone who captains him, before counting your own captain's points. The model puts B.Fernandes 1.09 and Barnes 0.20 xPts ahead, which is too thin to justify the fade."
     }
   ],
-  "captain_note": "Last GW captain was Barnes (NEW, FDR 4, xPts 7.72, low league EO). Repeating a non-template captain is the exact pattern the backtest punished. Recommend Haaland (C) and Wirtz (VC). A human override is allowed only on confirmed lineup or injury news.",
+  "vice_note": "De Cuyper is the template-safe vice: 55.3% owned, second on season points among listed players, xPts 9.64. Barnes has the higher xPts (11.02) but faces MCI (FDR 4).",
   "differentials": [
-    {"player": "Calvert-Lewin", "team": "LEE", "owned": true, "eo_est": 0.10, "ceiling": "high", "xpts": 9.8, "why": "Already owned. He is the second-highest xPts player in the pool, LEE are at FDR 2, and league EO is low, so he is a rank gainer as a starter. He is DOUBTFUL (knock, 75%), so check the Rotation-Risk Gate before kickoff. Do not captain him."},
-    {"player": "Hill", "team": "BOU", "owned": false, "eo_est": 0.05, "ceiling": "very high", "xpts": 10.57, "why": "Top xPts in the pool and costs 5.9. BOU are at FDR 2. He would replace Van Hecke (DOUBTFUL illness, xPts 2.33) or Konsa (3.59) with 2.2 ITB. This is the best transfer-in differential."},
-    {"player": "Elvedi", "team": "LEE", "owned": false, "eo_est": 0.05, "ceiling": "high", "xpts": 9.69, "why": "A 4.5 LEE defender at FDR 2. The squad already holds 3 LEE players (CDL, Muharemović, Trafford), so the club limit blocks him unless one of them goes."},
-    {"player": "O.Dango", "team": "BRE", "owned": false, "eo_est": 0.05, "ceiling": "high", "xpts": 8.16, "why": "Attacking mid at 6.3 with a goal ceiling. He could replace Rogers (bench, 4.98)."},
-    {"player": "O'Nien", "team": "SUN", "owned": false, "eo_est": 0.03, "ceiling": "medium", "xpts": 9.23, "why": "A 3.9 SUN defender at FDR 2. A cheap clean-sheet punt and a budget enabler."}
+    {"player": "O.Dango", "team": "BRE", "owned": false, "price": 6.4, "own_official": 0.049, "eo_est": 0.05, "xpts": 9.96, "ceiling": "high", "fixture": "IPS (A)", "why": "Best differential. Highest xPts of any listed player under 8% owned, with 14, 10, 2, 6, 7 in his last five. Costs less than Tavernier (6.8). Minutes were 60 and 62 in the last two, so he only just clears the rotation gate. Net transfers +188010, so ownership is rising."},
+    {"player": "Neto", "team": "CHE", "owned": false, "price": 6.6, "own_official": 0.055, "eo_est": 0.06, "xpts": 8.18, "ceiling": "high", "fixture": "COV (A)", "why": "Safer minutes than Dango (82+ in each of the last five) and 9, 4, 7, 9, 2 in points. Also affordable from Tavernier."},
+    {"player": "Hume", "team": "SUN", "owned": false, "price": 4.1, "own_official": 0.027, "eo_est": 0.03, "xpts": 7.58, "ceiling": "medium", "fixture": "EVE (A)", "why": "Budget defender, 90 minutes in each of the last five, 14 and 8 among his last three scores."}
   ],
-  "league_differentials_not_owned": [
-    {"player": "Verbruggen", "team": "BHA", "eo_est": 0.278, "xpts": 8.49, "note": "Over 25% league EO and a good fixture (FDR 2). A BHA clean sheet already pays you through De Cuyper and Vuskovic, so the risk is partly covered."},
-    {"player": "Tzolakis", "team": "HUL", "eo_est": 0.167, "xpts": 5.91, "note": "Hull are away at MCI (FDR 5). Low risk because he is likely to blank."},
-    {"player": "Gabriel", "team": "ARS", "eo_est": 0.111, "xpts": 6.13, "note": "Low risk. You have partial ARS defensive cover through Konsa (bench)."}
+  "league_only_differentials": [
+    {"player": "B.Fernandes", "team": "MUN", "owned": false, "price": 11.7, "own_official": 0.207, "own_league": 0.056, "cap_est": 0.08, "eo_est": 0.29, "xpts": 11.91, "ceiling": "very high", "fixture": "NFO (H)", "why": "Top xPts in the pool and held by 1 of 18 in the league at GW16, but above the 8% cut overall. At listed prices with 4.7 in the bank, selling Rogers (8.0) or Wirtz (8.1) funds him; Tavernier (6.8) falls 0.2 short. Actual selling prices and free transfers are unknown."}
+  ],
+  "differentials_blocked": [
+    {"player": "Gomez", "team": "BHA", "own_official": 0.062, "xpts": 9.04, "reason": "Already at 3 BHA (Vuskovic, De Cuyper, Groß)"},
+    {"player": "F.Kadıoğlu", "team": "BHA", "own_official": 0.013, "xpts": 8.72, "reason": "Already at 3 BHA"},
+    {"player": "Elvedi", "team": "LEE", "own_official": 0.008, "xpts": 7.59, "reason": "Already at 3 LEE (Trafford, Muharemović, Calvert-Lewin)"},
+    {"player": "Alysson", "team": "AVL", "own_official": 0.039, "xpts": 7.5, "reason": "Fails the rotation gate: 45, 15, 72 minutes in the last three"}
   ],
   "rank_risks": [
-    {"risk": "Captain fade of Haaland", "severity": "high", "detail": "This is the biggest single swing. With EO around 160%, a non-Haaland captain loses about 9-15 pts against the field if he hauls. The gap to the leader is 63 pts, and 38 GWs is a long season, so you do not need to gamble on the armband now. Close the gap through differentials instead."},
-    {"risk": "Calvert-Lewin knock (75%)", "severity": "medium", "detail": "If he is benched or misses, the main owned differential is lost and the sub chain falls to Trafford/Rogers/Konsa."},
-    {"risk": "Van Hecke illness (75%) on bench", "severity": "low", "detail": "This weakens bench cover only. He is the natural sell for Hill."},
-    {"risk": "Isak low xPts (2.81) at 9.3m", "severity": "medium", "detail": "He is a starter with very low xPts and his league EO is unknown. If he is not template, keeping him is a negative differential. Check him for the transfer or bench decision."},
-    {"risk": "Leader overlap unknown", "severity": "info", "detail": "Ohmbappe's picks were not supplied. Gaining 63 pts needs non-overlapping returns, so add Hill or Dango differentials rather than template sideways moves."}
+    {"risk": "Fading Haaland as captain", "severity": "high", "detail": "The largest single swing. A repeat of his 13 points would lose 13 to every manager who captains him, offset only by your own captain's points. A 67-point gap with GW17-38 to play does not require an armband gamble."},
+    {"risk": "Unowned players with 20%+ overall ownership", "severity": "medium", "detail": "Gabriel 31.0% (xPts 6.32), N.Jackson 30.0% (6.07), Verbruggen 28.7% (9.90), B.Fernandes 20.7% (11.91). Verbruggen is blocked by the BHA limit, and a BHA clean sheet already pays through De Cuyper and Vuskovic. B.Fernandes is the one with the biggest haul risk."},
+    {"risk": "Barnes left on the bench again", "severity": "medium", "detail": "He was benched in the GW16 picks and scored 18. He is 24.8% owned with net transfers +227630 and xPts 11.02, second in the pool."},
+    {"risk": "Leader overlap unknown", "severity": "info", "detail": "ztorlafax's squad is not in the inputs, so it is not known whether any differential here is one against the leader."}
   ]
 }

@@ -1,68 +1,86 @@
 {
   "engine": "claude",
-  "gw": 16,
+  "gw": 17,
   "captain": "Haaland",
   "captain_type": "template",
   "captain_trigger": "none",
-  "captain_reason": "LOCKED rule. sim-lab.recommend_c = Haaland is the season cum_pts leader among owned nailed premiums (101 pts, 270/270 mins GW13-15, sub60=0). intel.captain_shield flags DO_NOT_FADE with EO about 160%. The differential trigger does not apply: it is GW16 (not late season) and the 63-pt gap to the leader can be closed through differentials instead. Barnes (last GW's captain) is not a premium and is not eligible.",
-  "vice": "Wirtz",
-  "vice_reason": "Second-highest cum_pts among eligible premiums (82), nailed (262 mins GW13-15), and intel flags him VICE_ONLY.",
+  "captain_reason": "LOCKED rule. sim-lab.recommend_c = Haaland: season cum_pts leader among owned nailed premiums (114, next premium Wirtz 88), 90 mins in each of the last 5. intel.captain_shield says DO_NOT_FADE (EO about 129%, estimate). Maresca's 23 Dec comment that Haaland needs rest named no match and FPL has no flag, so it does not meet the OUT/doubt exception. B.Fernandes has higher xPts (11.91 vs 10.82) but xPts is not a captain signal under the rule. No differential trigger: GW17 is not late season.",
+  "vice": "De Cuyper",
+  "vice_reason": "Next highest cum_pts in the squad (105), which is the literal vice rule. sim-lab says Wirtz (88) because it limits the vice to premiums (price >= 7.5); the spec does not put that limit on the vice. The vice matters more than usual because Haaland could be rested. De Cuyper also has higher xPts than Wirtz (9.64 vs 6.43) and 55.3% ownership, but the pick rests on cum_pts.",
   "formation": "4-4-2",
   "starting_xi": [
-    {"name": "Trafford", "team": "LEE", "pos": "GK", "price": 5.2, "xpts": 8.69},
-    {"name": "Hill", "team": "BOU", "pos": "DEF", "price": 5.9, "xpts": 10.57},
-    {"name": "Muharemović", "team": "LEE", "pos": "DEF", "price": 5.4, "xpts": 8.69},
-    {"name": "Vuskovic", "team": "BHA", "pos": "DEF", "price": 5.5, "xpts": 6.86},
-    {"name": "De Cuyper", "team": "BHA", "pos": "DEF", "price": 5.7, "xpts": 6.25},
-    {"name": "Wirtz", "team": "LIV", "pos": "MID", "price": 8.1, "xpts": 9.07},
-    {"name": "Barnes", "team": "NEW", "pos": "MID", "price": 6.5, "xpts": 7.72},
-    {"name": "Groß", "team": "BHA", "pos": "MID", "price": 6.3, "xpts": 6.67},
-    {"name": "Rogers", "team": "CHE", "pos": "MID", "price": 8.0, "xpts": 4.98},
-    {"name": "Haaland", "team": "MCI", "pos": "FWD", "price": 15.8, "xpts": 7.71},
-    {"name": "Calvert-Lewin", "team": "LEE", "pos": "FWD", "price": 6.4, "xpts": 9.8}
+    {"name": "Trafford", "team": "LEE", "pos": "GK", "price": 5.2, "xpts": 7.38},
+    {"name": "De Cuyper", "team": "BHA", "pos": "DEF", "price": 5.8, "xpts": 9.64},
+    {"name": "Vuskovic", "team": "BHA", "pos": "DEF", "price": 5.6, "xpts": 8.48},
+    {"name": "Muharemović", "team": "LEE", "pos": "DEF", "price": 5.5, "xpts": 7.38},
+    {"name": "Van Hecke", "team": "TOT", "pos": "DEF", "price": 5.2, "xpts": 4.17},
+    {"name": "B.Fernandes", "team": "MUN", "pos": "MID", "price": 11.7, "xpts": 11.91},
+    {"name": "Barnes", "team": "NEW", "pos": "MID", "price": 6.6, "xpts": 11.02},
+    {"name": "Groß", "team": "BHA", "pos": "MID", "price": 6.4, "xpts": 7.52},
+    {"name": "Wirtz", "team": "LIV", "pos": "MID", "price": 8.1, "xpts": 6.43},
+    {"name": "Haaland", "team": "MCI", "pos": "FWD", "price": 15.9, "xpts": 10.82},
+    {"name": "Calvert-Lewin", "team": "LEE", "pos": "FWD", "price": 6.5, "xpts": 8.61}
   ],
   "bench": [
-    {"order": "GK", "name": "Kinsky", "team": "TOT", "pos": "GK", "price": 4.5, "xpts": 4.47},
-    {"order": 1, "name": "Tavernier", "team": "BOU", "pos": "MID", "price": 6.9, "xpts": 5.01},
-    {"order": 2, "name": "Isak", "team": "LIV", "pos": "FWD", "price": 9.3, "xpts": 2.81},
-    {"order": 3, "name": "Van Hecke", "team": "TOT", "pos": "DEF", "price": 5.3, "xpts": 2.33}
+    {"order": "GK", "name": "Kinsky", "team": "TOT", "pos": "GK", "price": 4.5, "xpts": 4.93},
+    {"order": 1, "name": "Tavernier", "team": "BOU", "pos": "MID", "price": 6.8, "xpts": 3.24},
+    {"order": 2, "name": "Evanilson", "team": "BOU", "pos": "FWD", "price": 6.7, "xpts": 3.0},
+    {"order": 3, "name": "Konsa", "team": "ARS", "pos": "DEF", "price": 4.6, "xpts": 3.42}
   ],
   "selection_notes": [
-    "GK: Trafford (LEE, FDR 2, 8.69) starts ahead of Kinsky (TOT, FDR 4, 4.47). Both are nailed, so this is an xPts call only.",
-    "Rule A (rotation gate): Konsa (90/270 mins, sub<60 in 2 of last 3) is sold. Van Hecke (135/270, sub<60 in 2 of 3, plus 75% illness) is benched last. Tavernier (174/270 = 58 mean mins, under the 60 threshold, 1 sub<60) is benched. Rogers (270/270, nailed) is promoted; the xPts cost is nil (4.98 vs 5.01).",
-    "Calvert-Lewin starts despite news-desk's 'rotation_risk' label. That label comes from the 75% knock flag, not from minutes: he played 270/270 in GW13-15 with 0 early subs. At 9.8 xPts and FDR 2, his EV even at 75% (about 7.35) beats every bench option. Tavernier is first sub, so if CDL misses the side auto-subs to a valid 4-5-1.",
-    "Rule B (blank check): fixture-room shows every squad team with a GW16 fixture. No BGW, no DGW, and 0 starters at FDR 5.",
-    "Rule C (bench): reliable GK (Kinsky, 100% mins) plus Tavernier (58 avg) and Isak (77 avg) both over 45 mins. Rule satisfied.",
-    "Isak is benched: 9.3m with 2.81 xPts. That is the lowest outfield projection among the starter candidates."
+    "The 11th place is a close call: Van Hecke 4.17, Tavernier 3.24, Evanilson 3.00. Van Hecke only just passes Rule A: last 3 mins 90/0/90 (mean 60.0, one game under 60), last 5 mean 63, and most previews start him after illness. If he does not play, Tavernier is first sub and the side becomes a valid 3-5-2.",
+    "Rule A: Konsa is benched last (last 5 mins 90/0/90/0/90, mean 54; a preview has Saliba replacing him). Haaland carries a news-desk rotation label, but his minutes are 90 in each of the last 5 and no match was named, so he starts.",
+    "Rule B: every team plays once in GW17. No blanks, no doubles, no starter at FDR 5.",
+    "Rule C: Kinsky is a 90-minute GK. Tavernier (last 5 mean 69) and Evanilson (77) are both above 45 minutes.",
+    "Barnes starts despite MCI (H), FDR 4: 98 cum_pts, 11.02 xPts, nailed."
   ],
   "transfers": {
-    "out": "Konsa",
-    "in": "Hill",
+    "out": "Rogers",
+    "in": "B.Fernandes",
     "hits": 0,
-    "bank": 0.9,
+    "bank": 1.0,
     "free_transfers_assumed": 1,
-    "reason": "This differs from Gemini (which sells Van Hecke). Konsa fails the rotation gate harder (90/270 mins vs Van Hecke's 135), has already dropped 0.1, and faces -236k net transfers (high fall confidence), so selling now protects value. Van Hecke's problem is a short-term illness. Hill has the top pool xPts (10.57), FDR 2, 270/270 mins, and +210k net transfers that are already pushing his price up, so buy before the deadline. Club limits: BOU goes to 2 (Tavernier, Hill) and LEE stays at 3. Bank 2.2 + 4.6 - 5.9 = 0.9.",
+    "assumption": "FT count and selling prices are not in the cache. This assumes 1 FT, no hit, and a Rogers sale at the listed 8.0, which is the maximum: 4.7 + 8.0 - 11.7 = 1.0 bank. The move works only if Rogers sells for at least 7.0.",
+    "reason": "Largest gain to the best valid XI of the single moves compared: 86.28 -> 93.36 = +7.08. Rogers is the weaker of the two players who can fund it (76 cum_pts and 4.83 xPts, vs Wirtz 88 and 6.43). B.Fernandes has 90 mins in each of the last 5 and home FDR 2 games in GW17 (NFO) and GW18 (SUN). Cost: CHE have the best fixture run (COV A, IPS A next) and Rogers is 42.3% owned, so a Rogers haul would hurt.",
+    "best_xi_no_transfer": 86.28,
+    "single_transfer_comparison": [
+      {"out": "Rogers", "in": "B.Fernandes", "best_xi": 93.36, "gain": 7.08},
+      {"out": "Tavernier", "in": "O.Dango", "best_xi": 92.07, "gain": 5.79},
+      {"out": "Wirtz", "in": "B.Fernandes", "best_xi": 91.76, "gain": 5.48},
+      {"out": "Rogers", "in": "O.Dango", "best_xi": 91.41, "gain": 5.13},
+      {"out": "Tavernier", "in": "Neto", "best_xi": 90.29, "gain": 4.01},
+      {"out": "Konsa or Van Hecke", "in": "Hume", "best_xi": 89.69, "gain": 3.41},
+      {"out": "Evanilson", "in": "N.Jackson", "best_xi": 88.18, "gain": 1.9},
+      {"out": "Groß", "in": "Gomez", "best_xi": 87.8, "gain": 1.52}
+    ],
+    "comparison_note": "Gains exclude the captain's doubled points, which are the same in every row. Tavernier -> B.Fernandes is not affordable (4.7 + 6.8 = 11.5). Verbruggen, F.Kadıoğlu and Elvedi are blocked by the 3-per-club limit unless a BHA or LEE player is sold.",
+    "fallback": "If Rogers sells for under 7.0, use Wirtz -> B.Fernandes if Wirtz sells for at least 7.0; otherwise Tavernier -> O.Dango.",
     "optional_second_if_2FT": {
-      "out": "Van Hecke",
-      "in": "O'Nien (SUN DEF 3.9, xPts 9.23) or Hume (SUN DEF 4.1, xPts 8.99)",
-      "note": "Make this move only if a free transfer is banked. squad.json has no FT field, so 1 FT is assumed. Do NOT take a -4 for it; Van Hecke is bench-only this week."
+      "out": "Tavernier",
+      "in": "O.Dango",
+      "gain_after_first_move": 5.79,
+      "best_xi_after_both": 99.15,
+      "bank_after_both": 1.4,
+      "note": "Only with a banked FT. O.Dango (6.4) would replace Van Hecke in the XI (3-5-2). At listed prices the bank is 1.4; the two sales together must raise at least 13.4. O.Dango played 60 and 62 mins in the last two; Neto (6.6, 82+ mins in each of the last 5) is the safer option at +4.01. Do not take a -4: the net gain would be only 1.79 on an inflated xPts scale."
     }
   },
   "chip": {
-    "name": "Wildcard",
-    "action": "hold",
-    "reason": "No WC trigger is met. After the Konsa->Hill move and Rule A benching, 0 starters are rotation-flagged (threshold 3+). The 3-GW rolling average is not in the cache, but the season average is 916/15 = 61/GW, above 55. No DGW or BGW is signalled, so TC, BB and FH are moot (all used: BB@GW2, TC@GW4, FH@GW9). FORCING-RULE FLAG: first-half deadline in 3 GWs (GW19 deadline 13:30 GMT Sat 2 Jan), WC unused. All four first-half chip types already show as used (WC@GW3), so this WC×1 is probably a second-half chip. Verify on the FPL site. If it is a first-half chip, it must be deployed in GW17 or GW18 at the latest. Use it on whichever week has the better GW17-20 fixture swing, since the cache has no fixture data beyond GW16. Candidate overhaul targets would be Isak (9.3m, 2.81), Kinsky and Van Hecke."
+    "name": null,
+    "action": "none",
+    "reason": "No chip is playable. The first-half set is used (BB@GW2, WC@GW3, TC@GW4, FH@GW9). The WC×1 in squad.json is the second-half wildcard, which opens in GW20. The first-half forcing rule does not apply. No DGW or BGW in GW17-21."
   },
-  "projected_xpts": 94.72,
-  "projected_xpts_calc": "XI sum 87.01 + captain Haaland 7.71 = 94.72. This is over 80, so it was recomputed and the arithmetic is correct. The total is high because 7 of the 11 starters are at FDR 2 and the GW16 xpts.json scale is high (Hill 10.57 for a DEF). Discounting CDL to 75% (9.8 -> 7.35) gives 92.27. For calibration, Gemini projects 72.82. Treat the absolute number as optimistic.",
-  "projected_xpts_risk_adjusted": 92.27,
+  "projected_xpts": 104.18,
+  "projected_xpts_calc": "GK 7.38 + DEF 29.67 (9.64+8.48+7.38+4.17) + MID 36.88 (11.91+11.02+7.52+6.43) + FWD 19.43 (10.82+8.61) = 93.36. Captain Haaland once more: 93.36 + 10.82 = 104.18. Over 80, so rechecked: the arithmetic is correct. The xpts.json scale is high; the real team has averaged 62.9 points per GW (1007/16). Use the total for comparing options, not as a forecast.",
+  "projected_xpts_if_haaland_rested": 95.42,
+  "projected_xpts_if_haaland_rested_calc": "104.18 - 21.64 (Haaland x2) + 9.64 (De Cuyper as captain) + 3.24 (Tavernier off the bench) = 95.42. This applies only if Haaland plays 0 minutes.",
+  "gw18_turnaround": "The GW18 deadline is 29 Dec 18:00 UTC; the last GW17 match kicks off 27 Dec 19:00 UTC. This transfer uses the assumed FT, so expect 1 FT for GW18. Recheck Haaland's rest first (EVE A, 29 Dec 20:15, also after the deadline), then any bans or knocks.",
   "risks": [
-    "Calvert-Lewin knock (75%). He is the XI's second-highest xPts player. Check the Friday presser. If he is ruled out, Tavernier auto-subs in.",
-    "Haaland's xPts (7.71) is below Wirtz (9.07) and CDL (9.8) on the model. The captain is locked by protocol plus EO shield, so only a human override on confirmed lineup or injury news should change it.",
-    "Hill is unconfirmed by medical-bay ('ambiguous name' note). Confirm BOU Hill's starting status before the transfer goes in. BOU have Araujo, Sanchez and Toth out, which supports his minutes.",
-    "The xPts scale looks inflated this GW, so the projection is likely overstated by about 15-20 pts in absolute terms. Relative rankings are still usable.",
-    "Free-transfer count is not in squad.json. If 0 FT, Konsa->Hill costs -4; it is still worth it (+10.57 vs 3.59 bench value, plus price protection), but be aware of the cost.",
-    "WC chip status is ambiguous between first and second set. If it is first-half, it is lost at the GW19 deadline. Resolve before the GW17 brief.",
-    "squad.json picks_gw=15 while gw=16. Confirm the GW16 lineup and captain are saved in the FPL app (the current saved captain is Barnes)."
+    "Haaland could be rested. MCI play at 20:00 UTC on 26 Dec, nine hours after the deadline, so his lineup will not be known. If he plays 0 minutes De Cuyper takes the armband; if he comes on as a sub, the vice does not activate. Change the captain before the deadline only on confirmed news.",
+    "Selling price and FT count are unknown. Check both in the FPL app before confirming the transfer.",
+    "Selling Rogers goes against the best fixture run in the league and 42.3% ownership. The +7.08 is mostly a GW17 gain and rests on an inflated xPts scale.",
+    "Van Hecke is a marginal starter after illness (last 5 mins 90/45/90/0/90).",
+    "Three BHA and three LEE starters, all away, concentrate the risk in two matches.",
+    "De Cuyper and Groß were listed on 4 yellows before GW16. A booking in GW17 would likely ban them for GW18.",
+    "Tavernier and Evanilson are likely to fall in price tonight. That alone does not justify a hit."
   ]
 }

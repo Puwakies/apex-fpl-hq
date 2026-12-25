@@ -1,14 +1,20 @@
 {
   "engine": "gemini",
-  "gw": 16,
-  "captain": "Hill",
-  "vice": "Calvert-Lewin",
-  "starting_xi": ["Trafford","Hill","Muharemović","Konsa","Wirtz","Barnes","Groß","Rogers","Calvert-Lewin","Haaland","Isak"],
-  "bench": ["Kinsky","De Cuyper","Vuskovic","Tavernier"],
-  "transfer_out": "Van Hecke",
-  "transfer_in": "Hill",
+  "gw": 17,
+  "captain": "B.Fernandes",
+  "captain_xpts": 11.91,
+  "vice": "Barnes",
+  "starting_xi": ["Trafford","De Cuyper","Vuskovic","Muharemović","B.Fernandes","Barnes","Groß","Wirtz","Haaland","Calvert-Lewin","Evanilson"],
+  "bench": ["Kinsky","Rogers","Konsa","Van Hecke"],
+  "transfer_out": "Tavernier",
+  "transfer_in": "B.Fernandes",
+  "transfer_reason": "Target highest xPts player B.Fernandes as key differential to close 67pt mini-league gap",
   "chip": null,
-  "projected_xpts": 72.82,
+  "projected_xpts": 101.1,
   "confidence": "medium",
-  "key_risk": "Calvert-Lewin has doubtful status in squad details despite high xPts projection."
+  "key_risk": "Differential strategy reliance on new transfer performance",
+  "validity_issues": [
+    "Transfer Tavernier -> B.Fernandes is unaffordable: bank 4.7 + 6.8 = 11.5 < 11.7",
+    "Reported projected_xpts 101.1 does not match the xpts.json rescore: XI 92.19 + captain 11.91 = 104.10"
+  ]
 }

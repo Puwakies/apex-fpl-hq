@@ -1,8 +1,8 @@
 {
-  "gw": 16,
+  "gw": 17,
   "season": "2026/27",
   "strategy": "top10k",
-  "strategy_note": "Continues from the rival's own GW15 squad. Elite 3-4-3: safe-haven core (Haaland, Wirtz, Hill, Mukiele, Calvert-Lewin) plus calculated differentials (Rudoni, Barnes). Built blind from data/cache/xpts.json (GW16 pool, updated 2026-12-17), price.json and news.json. No access to the user's squad. data/features.json is a stale pre-season snapshot and was not used.",
+  "strategy_note": "Continues from the rival's own GW16 squad. Elite 3-4-3: safe-haven core (Haaland, De Cuyper, Groß, Wirtz) plus calculated differentials (O.Dango 4.9% owned, Barnes 24.8%). xPts and prices are from data/cache/xpts.json (GW17, updated 2026-12-24). squad.json was not read. The GW17 reports label the user's players; those labels were not used in any pick. data/features.json was not used (stale, and too large to load in one read).",
   "squad": [
     "Raya",
     "Tzolakis",
@@ -15,71 +15,91 @@
     "Rudoni",
     "Barnes",
     "Groß",
-    "Gakpo",
+    "O.Dango",
     "Calvert-Lewin",
     "Haaland",
-    "Evanilson"
+    "Barry"
   ],
   "starting_xi": [
     "Tzolakis",
-    "Hill",
-    "Mukiele",
+    "De Cuyper",
     "Vuskovic",
-    "Wirtz",
-    "Rudoni",
+    "Hill",
     "Barnes",
+    "O.Dango",
     "Groß",
-    "Calvert-Lewin",
+    "Wirtz",
     "Haaland",
-    "Evanilson"
+    "Calvert-Lewin",
+    "Barry"
   ],
   "formation": "3-4-3",
   "bench_order": [
+    "Mukiele",
     "Bogle",
-    "De Cuyper",
-    "Gakpo",
+    "Rudoni",
     "Raya"
   ],
   "captain": "Haaland",
-  "vice": "Wirtz",
+  "vice": "De Cuyper",
   "transfers": [
     {
-      "out": "Maitland-Niles",
-      "in": "Hill",
-      "pos": "DEF",
-      "price_out": null,
-      "price_in": 5.9,
-      "xpts_out": 0,
-      "xpts_in": 10.57,
-      "reason": "Hill (BOU, FDR 2) is the top player in the whole GW16 pool at 10.57. Maitland-Niles is not in the pool and fails the rotation gate. Hill goes into the back three and pushes De Cuyper (6.25) to the bench, a gain of +4.32 in the XI. Hill is a likely riser (+0.1 already, net +210k), so buying now also beats the price rise."
+      "out": "Gakpo",
+      "in": "O.Dango",
+      "pos": "MID",
+      "price_out": 7.0,
+      "price_in": 6.4,
+      "xpts_out": 1.8,
+      "xpts_in": 9.96,
+      "reason": "Free transfer. Gakpo was already the first target for GW17. Dango (IPS away, FDR 2) has the highest xPts of any player under 8% owned and is a likely riser. He starts over Rudoni (3.21), a gain of +6.75 in the XI."
+    },
+    {
+      "out": "Evanilson",
+      "in": "Barry",
+      "pos": "FWD",
+      "price_out": 6.7,
+      "price_in": 5.7,
+      "xpts_out": 3,
+      "xpts_in": 5.28,
+      "reason": "Taken for a -4 hit. The GW16 squad is worth 100.8 at current prices, and Gakpo -> O.Dango alone leaves it at 100.2. This move brings it under the 100.0 cap. It gains +2.28 this GW, so it costs a net 1.72 in GW17. Evanilson also has the heaviest outflow in the market report (-489k)."
     }
   ],
-  "transfer_note": "1 FT, because all 3 were used in GW15. Hill is the best use of it. The next-best moves are worth less than a -4 hit: Gakpo -> O.Dango (+1.49 over Groß), Gakpo -> Lewis-Potter (+1.40), and Evanilson -> Mateta (+1.36). So no hit is taken. Gakpo (0.67) is still dead weight and remains the first FT target for GW17.",
-  "transfer_cost": 0,
+  "transfer_note": "1 FT, because the only one was used in GW16. Second move costs -4. It is made for the 100.0 cap, not for GW17 points: without it the 3-4-3 would project 98.61.",
+  "transfer_cost": -4,
   "chip": null,
-  "chip_note": "No chip. No BGW (all XI have fixtures), no confirmed DGW, and no starter is flagged in news.json. Save WC/TC/BB/FH under the APEX chip-timing gates.",
+  "chip_note": "No chip. The APEX gates are not met: no DGW or BGW in GW17-21, and fewer than 3 starters are rotation-flagged. First-half chips expire at GW19, so any still held have only GW18 and GW19 left after this week. Wildcard is the natural one to reconsider then.",
   "budget": {
-    "in_the_bank_est": 3.1,
-    "note": "Estimate: GW15 ITB of about 4.5, plus the Maitland-Niles sale (about 4.5, unlisted), minus Hill at 5.9. The current-price squad value is 100.1 for the 15 players.",
-    "cap_check": "Max 3 per club holds: BHA 3 (Vuskovic/De Cuyper/Groß), BOU 2 (Hill/Evanilson), LEE 2 (Bogle/Calvert-Lewin), LIV 2 (Wirtz/Gakpo), all others 1."
+    "squad_price_sum": 99.2,
+    "by_position": {
+      "GK": 10.9,
+      "DEF": 27.6,
+      "MID": 32.6,
+      "FWD": 28.1
+    },
+    "cap": 100.0,
+    "within_cap": true,
+    "in_the_bank_est": 4.7,
+    "note": "Prices are current list prices. The bank is an estimate: GW16 estimate of 3.1, plus 13.7 in listed sales, minus 12.1 in buys. Actual selling prices are unknown.",
+    "cap_check": "Max 3 per club holds: BHA 3 (Vuskovic/De Cuyper/Groß), LEE 2 (Bogle/Calvert-Lewin), and 1 each from ARS, HUL, BOU, SUN, LIV, COV, NEW, BRE, MCI, EVE. Total 15: 2 GK, 5 DEF, 5 MID, 3 FWD."
   },
-  "projected_xpts": 93.06,
+  "projected_xpts": 96.89,
   "xpts_breakdown": {
-    "GK": 5.91,
-    "DEF": 25.67,
-    "MID": 31.53,
-    "FWD": 22.24,
-    "captain_bonus": 7.71,
-    "hit": 0,
-    "gross_before_hit": 93.06
+    "GK": 5.71,
+    "DEF": 24.72,
+    "MID": 34.93,
+    "FWD": 24.71,
+    "captain_bonus": 10.82,
+    "hit": -4,
+    "gross_before_hit": 100.89
   },
-  "key_differential": "Rudoni (COV, 5.1m, 8.07 xPts, FDR 3): a low-owned budget MID projecting at premium level. Secondary: Barnes (NEW, 7.72).",
+  "key_differential": "O.Dango (BRE, 6.4m, 9.96 xPts, FDR 2, 4.9% owned). Secondary: Barnes (NEW, 11.02 xPts, 24.8% owned).",
   "risks": [
-    "Captain Haaland (7.71, captain 15.42) follows the locked APEX cum_pts rule. Calvert-Lewin (9.80) would project about +2.1 more as captain. The armband shields against a highly owned Haaland.",
-    "Tzolakis starts in goal at HUL FDR 5 (5.91), but he still beats Raya (4.69). The GK slot is weak and is a target for a later FT.",
-    "In the locked 3-4-3, Evanilson (4.73) starts over Bogle (6.64) and De Cuyper (6.25). A 4-4-2 would add about +1.9.",
-    "BHA triple-up (Vuskovic/De Cuyper/Groß) and BOU double-up (Hill/Evanilson). Correlated clean-sheet and attacking risk.",
-    "ITB and FT count are estimates, and the Maitland-Niles sale price is unknown.",
-    "Sim Lab xpts.json priors run high for defenders and GKs. Compare with other engines on the same scale, not as an absolute forecast."
+    "Haaland rotation: on 23 Dec Maresca said he needs rest over the festive run, without naming a match. Previews mostly still start him at NEW. De Cuyper (9.64) is vice as cover.",
+    "O.Dango played 60 and 62 minutes in his last two, so he only just clears the rotation gate.",
+    "Barry, Tzolakis, Raya, Bogle and Rudoni are not covered in the GW17 news or medical reports, so their fitness and minutes are unchecked.",
+    "The 3-4-3 is a strategy choice. Mukiele (6.14) for Barry (5.28) in a 4-4-2 would add 0.86.",
+    "Tzolakis starts at home to LIV (FDR 4) at 5.71, ahead of Raya (4.71).",
+    "BHA triple-up (Vuskovic/De Cuyper/Groß): correlated clean-sheet risk.",
+    "xpts.json priors run high. Compare with the other engines on the same scale, not as an absolute forecast."
   ]
 }
