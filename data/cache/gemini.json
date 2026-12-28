@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-25T08:08:48.168Z",
+  "updated": "2026-12-28T00:34:49.012Z",
   "engine": "gemini",
-  "gw": 17,
-  "captain": "B.Fernandes",
-  "captain_xpts": 23.82,
-  "vice_captain": "Barnes",
+  "gw": 18,
+  "captain": "Barnes",
+  "captain_xpts": 13.01,
+  "vice_captain": "Haaland",
   "starting_xi": [
     "Trafford",
     "De Cuyper",
     "Vuskovic",
-    "Muharemović",
-    "B.Fernandes",
+    "Gabriel",
+    "Hall",
     "Barnes",
     "Groß",
     "Wirtz",
@@ -21,14 +21,14 @@
   "bench": [
     "Kinsky",
     "Van Hecke",
-    "Konsa",
-    "Rogers"
+    "Rogers",
+    "Tavernier"
   ],
-  "transfer_out": "Tavernier",
-  "transfer_in": "B.Fernandes",
-  "transfer_reason": "Target top xPts projected midfielder and key differential to close gap on league leader",
+  "transfer_out": "Muharemović",
+  "transfer_in": "Hall",
+  "transfer_reason": "Upgrade defense with Hall (8.81 xPts, FDR2) who has strong form and high PPM",
   "chip": null,
-  "projected_xpts": 101.1,
-  "confidence": "medium",
-  "key_risk": "Multiple starting squad members lack explicit top xPts projections"
+  "projected_xpts": 92.41,
+  "confidence": "high",
+  "key_risk": "Defensive rotation risk and potential clean sheet variance"
 }
