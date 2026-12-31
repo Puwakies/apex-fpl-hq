@@ -1,34 +1,7 @@
 {
-  "updated": "2026-12-28T00:34:49.012Z",
+  "updated": "2026-12-31T04:37:03.105Z",
   "engine": "gemini",
-  "gw": 18,
-  "captain": "Barnes",
-  "captain_xpts": 13.01,
-  "vice_captain": "Haaland",
-  "starting_xi": [
-    "Trafford",
-    "De Cuyper",
-    "Vuskovic",
-    "Gabriel",
-    "Hall",
-    "Barnes",
-    "Groß",
-    "Wirtz",
-    "Haaland",
-    "Calvert-Lewin",
-    "Evanilson"
-  ],
-  "bench": [
-    "Kinsky",
-    "Van Hecke",
-    "Rogers",
-    "Tavernier"
-  ],
-  "transfer_out": "Muharemović",
-  "transfer_in": "Hall",
-  "transfer_reason": "Upgrade defense with Hall (8.81 xPts, FDR2) who has strong form and high PPM",
-  "chip": null,
-  "projected_xpts": 92.41,
-  "confidence": "high",
-  "key_risk": "Defensive rotation risk and potential clean sheet variance"
+  "gw": 19,
+  "error": "parse_failed",
+  "raw": ""
 }
