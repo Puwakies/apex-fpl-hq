@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T00:34:46.508Z",
+  "updated": "2026-12-31T04:37:00.986Z",
   "items": [
     {
       "player": "Saka",
@@ -7,16 +7,7 @@
       "pos": "MID",
       "status": "INJURED",
       "chance": 0,
-      "news": "Thigh injury - Expected back 30 Dec",
-      "signal": "out"
-    },
-    {
-      "player": "Lindelöf",
-      "team": "AVL",
-      "pos": "DEF",
-      "status": "INJURED",
-      "chance": 0,
-      "news": "Hamstring injury - Expected back 2 Jan",
+      "news": "Thigh injury - Expected back 2 Jan",
       "signal": "out"
     },
     {
@@ -92,6 +83,15 @@
       "signal": "out"
     },
     {
+      "player": "Jensen",
+      "team": "BRE",
+      "pos": "MID",
+      "status": "INJURED",
+      "chance": 0,
+      "news": "Knock - Unknown return date",
+      "signal": "out"
+    },
+    {
       "player": "Wilson",
       "team": "BRE",
       "pos": "FWD",
@@ -161,6 +161,15 @@
       "status": "INJURED",
       "chance": 0,
       "news": "Back injury - Unknown return date",
+      "signal": "out"
+    },
+    {
+      "player": "Palestra",
+      "team": "CHE",
+      "pos": "DEF",
+      "status": "INJURED",
+      "chance": 0,
+      "news": "Unspecified injury - Unknown return date",
       "signal": "out"
     },
     {
@@ -254,15 +263,6 @@
       "signal": "out"
     },
     {
-      "player": "Chilwell",
-      "team": "CRY",
-      "pos": "DEF",
-      "status": "INJURED",
-      "chance": 0,
-      "news": "Calf injury - Unknown return date",
-      "signal": "out"
-    },
-    {
       "player": "Timber",
       "team": "CRY",
       "pos": "MID",
@@ -331,7 +331,7 @@
       "pos": "DEF",
       "status": "INJURED",
       "chance": 0,
-      "news": "Concussion - Expected back 29 Dec",
+      "news": "Concussion - Expected back 2 Jan",
       "signal": "out"
     },
     {
