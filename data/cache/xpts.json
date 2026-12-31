@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T04:36:58.706Z",
+  "updated": "2026-12-31T13:21:00.111Z",
   "gw": 19,
   "players": [
     {
@@ -16,8 +16,8 @@
       "team": "MUN",
       "pos": "MID",
       "price": 11.8,
-      "xpts": 10.68,
-      "captain_xpts": 21.36,
+      "xpts": 10.7,
+      "captain_xpts": 21.4,
       "fdr": 4
     },
     {
@@ -30,21 +30,21 @@
       "fdr": 2
     },
     {
+      "name": "Elvedi",
+      "team": "LEE",
+      "pos": "DEF",
+      "price": 4.5,
+      "xpts": 10.2,
+      "captain_xpts": 20.4,
+      "fdr": 3
+    },
+    {
       "name": "Haaland",
       "team": "MCI",
       "pos": "FWD",
       "price": 15.9,
       "xpts": 10.08,
       "captain_xpts": 20.16,
-      "fdr": 3
-    },
-    {
-      "name": "Elvedi",
-      "team": "LEE",
-      "pos": "DEF",
-      "price": 4.5,
-      "xpts": 9.99,
-      "captain_xpts": 19.98,
       "fdr": 3
     },
     {
@@ -124,8 +124,8 @@
       "team": "NEW",
       "pos": "MID",
       "price": 6.8,
-      "xpts": 8.53,
-      "captain_xpts": 17.06,
+      "xpts": 8.51,
+      "captain_xpts": 17.02,
       "fdr": 4
     },
     {
@@ -151,9 +151,18 @@
       "team": "BRE",
       "pos": "DEF",
       "price": 4.9,
-      "xpts": 8.07,
-      "captain_xpts": 16.14,
+      "xpts": 8.33,
+      "captain_xpts": 16.66,
       "fdr": 2
+    },
+    {
+      "name": "Trafford",
+      "team": "LEE",
+      "pos": "GK",
+      "price": 5.3,
+      "xpts": 7.95,
+      "captain_xpts": 15.9,
+      "fdr": 3
     },
     {
       "name": "Ødegaard",
@@ -174,12 +183,12 @@
       "fdr": 3
     },
     {
-      "name": "Trafford",
+      "name": "Justin",
       "team": "LEE",
-      "pos": "GK",
-      "price": 5.3,
-      "xpts": 7.74,
-      "captain_xpts": 15.48,
+      "pos": "DEF",
+      "price": 4.6,
+      "xpts": 7.73,
+      "captain_xpts": 15.46,
       "fdr": 3
     },
     {
@@ -192,10 +201,10 @@
       "fdr": 3
     },
     {
-      "name": "Justin",
+      "name": "Muharemović",
       "team": "LEE",
       "pos": "DEF",
-      "price": 4.6,
+      "price": 5.5,
       "xpts": 7.52,
       "captain_xpts": 15.04,
       "fdr": 3
@@ -210,12 +219,12 @@
       "fdr": 2
     },
     {
-      "name": "Muharemović",
+      "name": "Bogle",
       "team": "LEE",
       "pos": "DEF",
-      "price": 5.5,
-      "xpts": 7.31,
-      "captain_xpts": 14.62,
+      "price": 4.9,
+      "xpts": 7.3,
+      "captain_xpts": 14.6,
       "fdr": 3
     },
     {
@@ -255,48 +264,12 @@
       "fdr": 2
     },
     {
-      "name": "Bogle",
-      "team": "LEE",
-      "pos": "DEF",
-      "price": 4.9,
-      "xpts": 7.09,
-      "captain_xpts": 14.18,
-      "fdr": 3
-    },
-    {
       "name": "McGinn",
       "team": "AVL",
       "pos": "MID",
       "price": 5.3,
-      "xpts": 6.7,
-      "captain_xpts": 13.4,
-      "fdr": 3
-    },
-    {
-      "name": "Anthony",
-      "team": "BRE",
-      "pos": "MID",
-      "price": 5.9,
-      "xpts": 6.6,
-      "captain_xpts": 13.2,
-      "fdr": 2
-    },
-    {
-      "name": "Suzuki",
-      "team": "AVL",
-      "pos": "GK",
-      "price": 5.1,
-      "xpts": 6.52,
-      "captain_xpts": 13.04,
-      "fdr": 3
-    },
-    {
-      "name": "Tzolakis",
-      "team": "HUL",
-      "pos": "GK",
-      "price": 4.8,
-      "xpts": 6.43,
-      "captain_xpts": 12.86,
+      "xpts": 6.66,
+      "captain_xpts": 13.32,
       "fdr": 3
     },
     {
@@ -304,9 +277,18 @@
       "team": "BOU",
       "pos": "DEF",
       "price": 5.3,
-      "xpts": 6.38,
-      "captain_xpts": 12.76,
+      "xpts": 6.65,
+      "captain_xpts": 13.3,
       "fdr": 3
+    },
+    {
+      "name": "Anthony",
+      "team": "BRE",
+      "pos": "MID",
+      "price": 5.9,
+      "xpts": 6.64,
+      "captain_xpts": 13.28,
+      "fdr": 2
     },
     {
       "name": "A.Becker",
@@ -318,21 +300,39 @@
       "fdr": 2
     },
     {
+      "name": "Tzolakis",
+      "team": "HUL",
+      "pos": "GK",
+      "price": 4.8,
+      "xpts": 6.3,
+      "captain_xpts": 12.6,
+      "fdr": 3
+    },
+    {
+      "name": "Suzuki",
+      "team": "AVL",
+      "pos": "GK",
+      "price": 5.1,
+      "xpts": 6.29,
+      "captain_xpts": 12.58,
+      "fdr": 3
+    },
+    {
+      "name": "Kayode",
+      "team": "BRE",
+      "pos": "DEF",
+      "price": 4.6,
+      "xpts": 6.15,
+      "captain_xpts": 12.3,
+      "fdr": 2
+    },
+    {
       "name": "Manzambi",
       "team": "AVL",
       "pos": "MID",
       "price": 6.4,
-      "xpts": 6.21,
-      "captain_xpts": 12.42,
-      "fdr": 3
-    },
-    {
-      "name": "Egan",
-      "team": "HUL",
-      "pos": "DEF",
-      "price": 3.9,
-      "xpts": 6.08,
-      "captain_xpts": 12.16,
+      "xpts": 6.15,
+      "captain_xpts": 12.3,
       "fdr": 3
     },
     {
@@ -354,13 +354,22 @@
       "fdr": 3
     },
     {
-      "name": "Kayode",
-      "team": "BRE",
+      "name": "Egan",
+      "team": "HUL",
       "pos": "DEF",
-      "price": 4.6,
-      "xpts": 5.89,
-      "captain_xpts": 11.78,
-      "fdr": 2
+      "price": 3.9,
+      "xpts": 5.95,
+      "captain_xpts": 11.9,
+      "fdr": 3
+    },
+    {
+      "name": "Kluivert",
+      "team": "BOU",
+      "pos": "MID",
+      "price": 5.9,
+      "xpts": 5.84,
+      "captain_xpts": 11.68,
+      "fdr": 3
     },
     {
       "name": "Kostoulas",
@@ -370,15 +379,6 @@
       "xpts": 5.81,
       "captain_xpts": 11.62,
       "fdr": 2
-    },
-    {
-      "name": "Kluivert",
-      "team": "BOU",
-      "pos": "MID",
-      "price": 5.9,
-      "xpts": 5.79,
-      "captain_xpts": 11.58,
-      "fdr": 3
     },
     {
       "name": "Tzolis",
@@ -396,6 +396,15 @@
       "price": 5.3,
       "xpts": 5.7,
       "captain_xpts": 11.4,
+      "fdr": 2
+    },
+    {
+      "name": "Kelleher",
+      "team": "BRE",
+      "pos": "GK",
+      "price": 5,
+      "xpts": 5.69,
+      "captain_xpts": 11.38,
       "fdr": 2
     },
     {
@@ -417,15 +426,6 @@
       "fdr": 2
     },
     {
-      "name": "Ajayi",
-      "team": "HUL",
-      "pos": "DEF",
-      "price": 4.2,
-      "xpts": 5.48,
-      "captain_xpts": 10.96,
-      "fdr": 3
-    },
-    {
       "name": "Neto",
       "team": "CHE",
       "pos": "MID",
@@ -435,21 +435,21 @@
       "fdr": 3
     },
     {
-      "name": "Kelleher",
-      "team": "BRE",
-      "pos": "GK",
-      "price": 5,
-      "xpts": 5.4,
-      "captain_xpts": 10.8,
-      "fdr": 2
-    },
-    {
       "name": "Reinildo",
       "team": "SUN",
       "pos": "DEF",
       "price": 4.4,
       "xpts": 5.36,
       "captain_xpts": 10.72,
+      "fdr": 3
+    },
+    {
+      "name": "Ajayi",
+      "team": "HUL",
+      "pos": "DEF",
+      "price": 4.2,
+      "xpts": 5.35,
+      "captain_xpts": 10.7,
       "fdr": 3
     },
     {
@@ -462,6 +462,15 @@
       "fdr": 2
     },
     {
+      "name": "Gudmundsson",
+      "team": "LEE",
+      "pos": "DEF",
+      "price": 4.5,
+      "xpts": 5.21,
+      "captain_xpts": 10.42,
+      "fdr": 3
+    },
+    {
       "name": "Raya",
       "team": "ARS",
       "pos": "GK",
@@ -469,15 +478,6 @@
       "xpts": 5.19,
       "captain_xpts": 10.38,
       "fdr": 2
-    },
-    {
-      "name": "Hall",
-      "team": "NEW",
-      "pos": "DEF",
-      "price": 5.3,
-      "xpts": 5.13,
-      "captain_xpts": 10.26,
-      "fdr": 4
     },
     {
       "name": "Murillo",
@@ -498,6 +498,15 @@
       "fdr": 4
     },
     {
+      "name": "Hall",
+      "team": "NEW",
+      "pos": "DEF",
+      "price": 5.3,
+      "xpts": 5.03,
+      "captain_xpts": 10.06,
+      "fdr": 4
+    },
+    {
       "name": "Rice",
       "team": "ARS",
       "pos": "MID",
@@ -507,15 +516,6 @@
       "fdr": 2
     },
     {
-      "name": "Gudmundsson",
-      "team": "LEE",
-      "pos": "DEF",
-      "price": 4.5,
-      "xpts": 4.96,
-      "captain_xpts": 9.92,
-      "fdr": 3
-    },
-    {
       "name": "Anderson",
       "team": "MCI",
       "pos": "MID",
@@ -523,6 +523,15 @@
       "xpts": 4.89,
       "captain_xpts": 9.78,
       "fdr": 3
+    },
+    {
+      "name": "Ajer",
+      "team": "BRE",
+      "pos": "DEF",
+      "price": 4.8,
+      "xpts": 4.88,
+      "captain_xpts": 9.76,
+      "fdr": 2
     },
     {
       "name": "Araujo",
@@ -547,8 +556,8 @@
       "team": "BOU",
       "pos": "MID",
       "price": 5,
-      "xpts": 4.76,
-      "captain_xpts": 9.52,
+      "xpts": 4.81,
+      "captain_xpts": 9.62,
       "fdr": 3
     },
     {
@@ -558,15 +567,6 @@
       "price": 5.8,
       "xpts": 4.76,
       "captain_xpts": 9.52,
-      "fdr": 2
-    },
-    {
-      "name": "Ajer",
-      "team": "BRE",
-      "pos": "DEF",
-      "price": 4.8,
-      "xpts": 4.62,
-      "captain_xpts": 9.24,
       "fdr": 2
     },
     {
@@ -585,6 +585,15 @@
       "price": 9.5,
       "xpts": 4.45,
       "captain_xpts": 8.9,
+      "fdr": 3
+    },
+    {
+      "name": "Petrović",
+      "team": "BOU",
+      "pos": "GK",
+      "price": 4.5,
+      "xpts": 4.34,
+      "captain_xpts": 8.68,
       "fdr": 3
     },
     {
@@ -624,40 +633,22 @@
       "fdr": 2
     },
     {
-      "name": "Giles",
-      "team": "HUL",
-      "pos": "DEF",
-      "price": 4,
-      "xpts": 4.22,
-      "captain_xpts": 8.44,
-      "fdr": 3
-    },
-    {
-      "name": "Petrović",
-      "team": "BOU",
-      "pos": "GK",
-      "price": 4.5,
-      "xpts": 4.07,
-      "captain_xpts": 8.14,
-      "fdr": 3
-    },
-    {
-      "name": "Thiaw",
-      "team": "NEW",
-      "pos": "DEF",
-      "price": 4.9,
-      "xpts": 4.03,
-      "captain_xpts": 8.06,
-      "fdr": 4
-    },
-    {
       "name": "Lewis-Potter",
       "team": "BRE",
       "pos": "MID",
       "price": 5.7,
-      "xpts": 4.01,
-      "captain_xpts": 8.02,
+      "xpts": 4.05,
+      "captain_xpts": 8.1,
       "fdr": 2
+    },
+    {
+      "name": "Giles",
+      "team": "HUL",
+      "pos": "DEF",
+      "price": 4,
+      "xpts": 4.04,
+      "captain_xpts": 8.08,
+      "fdr": 3
     },
     {
       "name": "White",
@@ -669,12 +660,21 @@
       "fdr": 2
     },
     {
+      "name": "Thiaw",
+      "team": "NEW",
+      "pos": "DEF",
+      "price": 4.9,
+      "xpts": 3.93,
+      "captain_xpts": 7.86,
+      "fdr": 4
+    },
+    {
       "name": "Janelt",
       "team": "BRE",
       "pos": "MID",
       "price": 5,
-      "xpts": 3.86,
-      "captain_xpts": 7.72,
+      "xpts": 3.9,
+      "captain_xpts": 7.8,
       "fdr": 2
     },
     {
@@ -696,13 +696,13 @@
       "fdr": 2
     },
     {
-      "name": "Horníček",
-      "team": "NEW",
-      "pos": "GK",
-      "price": 5,
-      "xpts": 3.6,
-      "captain_xpts": 7.2,
-      "fdr": 4
+      "name": "O.Dango",
+      "team": "BRE",
+      "pos": "MID",
+      "price": 6.4,
+      "xpts": 3.57,
+      "captain_xpts": 7.14,
+      "fdr": 2
     },
     {
       "name": "Dewsbury-Hall",
@@ -714,13 +714,22 @@
       "fdr": 4
     },
     {
-      "name": "O.Dango",
-      "team": "BRE",
-      "pos": "MID",
-      "price": 6.4,
-      "xpts": 3.53,
-      "captain_xpts": 7.06,
-      "fdr": 2
+      "name": "Horníček",
+      "team": "NEW",
+      "pos": "GK",
+      "price": 5,
+      "xpts": 3.5,
+      "captain_xpts": 7,
+      "fdr": 4
+    },
+    {
+      "name": "Hill",
+      "team": "BOU",
+      "pos": "DEF",
+      "price": 6,
+      "xpts": 3.5,
+      "captain_xpts": 7,
+      "fdr": 3
     },
     {
       "name": "Bruno G.",
@@ -732,6 +741,15 @@
       "fdr": 2
     },
     {
+      "name": "Smith",
+      "team": "BOU",
+      "pos": "DEF",
+      "price": 4.5,
+      "xpts": 3.48,
+      "captain_xpts": 6.96,
+      "fdr": 3
+    },
+    {
       "name": "Konsa",
       "team": "ARS",
       "pos": "DEF",
@@ -739,6 +757,15 @@
       "xpts": 3.45,
       "captain_xpts": 6.9,
       "fdr": 2
+    },
+    {
+      "name": "Mbeumo",
+      "team": "MUN",
+      "pos": "MID",
+      "price": 7.5,
+      "xpts": 3.43,
+      "captain_xpts": 6.86,
+      "fdr": 4
     },
     {
       "name": "Doku",
@@ -750,31 +777,13 @@
       "fdr": 3
     },
     {
-      "name": "Mbeumo",
-      "team": "MUN",
-      "pos": "MID",
-      "price": 7.5,
-      "xpts": 3.41,
-      "captain_xpts": 6.82,
-      "fdr": 4
-    },
-    {
       "name": "Rudoni",
       "team": "COV",
       "pos": "MID",
       "price": 5,
-      "xpts": 3.31,
-      "captain_xpts": 6.62,
+      "xpts": 3.29,
+      "captain_xpts": 6.58,
       "fdr": 4
-    },
-    {
-      "name": "Alysson",
-      "team": "AVL",
-      "pos": "MID",
-      "price": 5.1,
-      "xpts": 3.3,
-      "captain_xpts": 6.6,
-      "fdr": 3
     },
     {
       "name": "Fernandez-Pardo",
@@ -786,12 +795,12 @@
       "fdr": 4
     },
     {
-      "name": "Hill",
-      "team": "BOU",
-      "pos": "DEF",
-      "price": 6,
-      "xpts": 3.23,
-      "captain_xpts": 6.46,
+      "name": "Alysson",
+      "team": "AVL",
+      "pos": "MID",
+      "price": 5.1,
+      "xpts": 3.24,
+      "captain_xpts": 6.48,
       "fdr": 3
     },
     {
@@ -799,15 +808,6 @@
       "team": "FUL",
       "pos": "DEF",
       "price": 4.2,
-      "xpts": 3.16,
-      "captain_xpts": 6.32,
-      "fdr": 3
-    },
-    {
-      "name": "Smith",
-      "team": "BOU",
-      "pos": "DEF",
-      "price": 4.5,
       "xpts": 3.16,
       "captain_xpts": 6.32,
       "fdr": 3
@@ -858,21 +858,21 @@
       "fdr": 2
     },
     {
+      "name": "Tielemans",
+      "team": "MUN",
+      "pos": "MID",
+      "price": 5.5,
+      "xpts": 2.68,
+      "captain_xpts": 5.36,
+      "fdr": 4
+    },
+    {
       "name": "Garner",
       "team": "EVE",
       "pos": "MID",
       "price": 6,
       "xpts": 2.67,
       "captain_xpts": 5.34,
-      "fdr": 4
-    },
-    {
-      "name": "Tielemans",
-      "team": "MUN",
-      "pos": "MID",
-      "price": 5.5,
-      "xpts": 2.66,
-      "captain_xpts": 5.32,
       "fdr": 4
     },
     {
@@ -925,17 +925,8 @@
       "team": "HUL",
       "pos": "MID",
       "price": 4.5,
-      "xpts": 2.48,
-      "captain_xpts": 4.96,
-      "fdr": 3
-    },
-    {
-      "name": "Kamara",
-      "team": "AVL",
-      "pos": "MID",
-      "price": 4.9,
-      "xpts": 2.45,
-      "captain_xpts": 4.9,
+      "xpts": 2.46,
+      "captain_xpts": 4.92,
       "fdr": 3
     },
     {
@@ -945,24 +936,6 @@
       "price": 4.4,
       "xpts": 2.43,
       "captain_xpts": 4.86,
-      "fdr": 4
-    },
-    {
-      "name": "Belloumi",
-      "team": "HUL",
-      "pos": "MID",
-      "price": 5,
-      "xpts": 2.43,
-      "captain_xpts": 4.86,
-      "fdr": 3
-    },
-    {
-      "name": "Thomas",
-      "team": "COV",
-      "pos": "DEF",
-      "price": 3.9,
-      "xpts": 2.42,
-      "captain_xpts": 4.84,
       "fdr": 4
     },
     {
@@ -984,10 +957,37 @@
       "fdr": 5
     },
     {
+      "name": "Belloumi",
+      "team": "HUL",
+      "pos": "MID",
+      "price": 5,
+      "xpts": 2.4,
+      "captain_xpts": 4.8,
+      "fdr": 3
+    },
+    {
+      "name": "Kamara",
+      "team": "AVL",
+      "pos": "MID",
+      "price": 4.9,
+      "xpts": 2.4,
+      "captain_xpts": 4.8,
+      "fdr": 3
+    },
+    {
       "name": "Bassey",
       "team": "FUL",
       "pos": "DEF",
       "price": 4.5,
+      "xpts": 2.31,
+      "captain_xpts": 4.62,
+      "fdr": 3
+    },
+    {
+      "name": "Ampadu",
+      "team": "LEE",
+      "pos": "MID",
+      "price": 5.3,
       "xpts": 2.31,
       "captain_xpts": 4.62,
       "fdr": 3
@@ -1011,22 +1011,22 @@
       "fdr": 5
     },
     {
-      "name": "Ampadu",
-      "team": "LEE",
-      "pos": "MID",
-      "price": 5.3,
-      "xpts": 2.27,
-      "captain_xpts": 4.54,
-      "fdr": 3
+      "name": "Thomas",
+      "team": "COV",
+      "pos": "DEF",
+      "price": 3.9,
+      "xpts": 2.3,
+      "captain_xpts": 4.6,
+      "fdr": 4
     },
     {
-      "name": "Rushworth",
-      "team": "COV",
-      "pos": "GK",
-      "price": 4.4,
-      "xpts": 2.25,
-      "captain_xpts": 4.5,
-      "fdr": 4
+      "name": "Truffert",
+      "team": "BOU",
+      "pos": "DEF",
+      "price": 5.4,
+      "xpts": 2.24,
+      "captain_xpts": 4.48,
+      "fdr": 3
     },
     {
       "name": "Barry",
@@ -1035,6 +1035,15 @@
       "price": 5.6,
       "xpts": 2.2,
       "captain_xpts": 4.4,
+      "fdr": 4
+    },
+    {
+      "name": "Rushworth",
+      "team": "COV",
+      "pos": "GK",
+      "price": 4.4,
+      "xpts": 2.13,
+      "captain_xpts": 4.26,
       "fdr": 4
     },
     {
@@ -1047,6 +1056,15 @@
       "fdr": 3
     },
     {
+      "name": "Tavernier",
+      "team": "BOU",
+      "pos": "MID",
+      "price": 6.6,
+      "xpts": 2.02,
+      "captain_xpts": 4.04,
+      "fdr": 3
+    },
+    {
       "name": "Castagne",
       "team": "FUL",
       "pos": "DEF",
@@ -1056,30 +1074,12 @@
       "fdr": 3
     },
     {
-      "name": "Truffert",
-      "team": "BOU",
-      "pos": "DEF",
-      "price": 5.4,
-      "xpts": 1.97,
-      "captain_xpts": 3.94,
-      "fdr": 3
-    },
-    {
-      "name": "Tavernier",
-      "team": "BOU",
-      "pos": "MID",
-      "price": 6.6,
-      "xpts": 1.97,
-      "captain_xpts": 3.94,
-      "fdr": 3
-    },
-    {
       "name": "Mainoo",
       "team": "MUN",
       "pos": "MID",
       "price": 5.5,
-      "xpts": 1.91,
-      "captain_xpts": 3.82,
+      "xpts": 1.94,
+      "captain_xpts": 3.88,
       "fdr": 4
     },
     {
@@ -1119,15 +1119,6 @@
       "fdr": 5
     },
     {
-      "name": "Mendy",
-      "team": "HUL",
-      "pos": "DEF",
-      "price": 4.1,
-      "xpts": 1.55,
-      "captain_xpts": 3.1,
-      "fdr": 3
-    },
-    {
       "name": "Thomas-Asante",
       "team": "COV",
       "pos": "FWD",
@@ -1164,12 +1155,21 @@
       "fdr": 3
     },
     {
+      "name": "Mendy",
+      "team": "HUL",
+      "pos": "DEF",
+      "price": 4.1,
+      "xpts": 1.4,
+      "captain_xpts": 2.8,
+      "fdr": 3
+    },
+    {
       "name": "Schade",
       "team": "BRE",
       "pos": "MID",
       "price": 5.7,
-      "xpts": 1.34,
-      "captain_xpts": 2.68,
+      "xpts": 1.39,
+      "captain_xpts": 2.78,
       "fdr": 2
     },
     {
@@ -1213,8 +1213,8 @@
       "team": "MUN",
       "pos": "MID",
       "price": 7.7,
-      "xpts": 0.71,
-      "captain_xpts": 1.42,
+      "xpts": 0.74,
+      "captain_xpts": 1.48,
       "fdr": 4
     },
     {
