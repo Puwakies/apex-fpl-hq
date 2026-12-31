@@ -1,7 +1,34 @@
 {
-  "updated": "2026-12-31T04:37:03.105Z",
+  "updated": "2026-12-31T13:21:07.029Z",
   "engine": "gemini",
   "gw": 19,
-  "error": "parse_failed",
-  "raw": ""
+  "captain": "De Cuyper",
+  "captain_xpts": 11.68,
+  "vice_captain": "B.Fernandes",
+  "starting_xi": [
+    "Raya",
+    "De Cuyper",
+    "Vuskovic",
+    "Muharemović",
+    "Gabriel",
+    "B.Fernandes",
+    "Groß",
+    "Barnes",
+    "Wirtz",
+    "Haaland",
+    "Calvert-Lewin"
+  ],
+  "bench": [
+    "Kinsky",
+    "Van Hecke",
+    "Tavernier",
+    "João Pedro"
+  ],
+  "transfer_out": "Neto",
+  "transfer_in": "B.Fernandes",
+  "transfer_reason": "Upgrade Neto to top xPts target Bruno Fernandes",
+  "chip": null,
+  "projected_xpts": 88.52,
+  "confidence": "high",
+  "key_risk": "Multiple squad players lack explicit xPts projections in TOP_XPTS table"
 }
