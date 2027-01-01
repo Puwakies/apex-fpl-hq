@@ -1,19 +1,19 @@
 {
- "gw": 17,
+ "gw": 19,
  "status": "OK",
  "updated": {
-  "squad": "2026-12-24T17:23:38.240Z",
-  "xpts": "2026-12-24T17:23:39.518Z",
-  "league": "2026-12-24T17:23:40.726Z",
-  "news": "2026-12-24T17:23:41.915Z",
-  "price": "2026-12-24T17:23:43.439Z",
-  "gemini": "2026-12-24T17:23:44.626Z"
+  "squad": "2026-12-31T13:20:58.637Z",
+  "xpts": "2026-12-31T13:21:00.111Z",
+  "league": "2026-12-31T13:21:01.265Z",
+  "news": "2026-12-31T13:21:04.293Z",
+  "price": "2026-12-31T13:21:05.564Z",
+  "gemini": "2026-12-31T13:21:07.029Z"
  },
  "squad": {
   "count": 15,
-  "picks_gw": 16,
-  "captain": "De Cuyper",
-  "vice": "Groß",
+  "picks_gw": 18,
+  "captain": "João Pedro",
+  "vice": "Haaland",
   "chips_used": [
    "BB@GW2",
    "WC@GW3",
@@ -23,117 +23,117 @@
   "chips_left": [
    "WC×1"
   ],
-  "bank": 4.7,
-  "value": 105.8,
+  "bank": 0.2,
+  "value": 105.9,
   "flagged": [],
   "names": [
-   "Trafford",
+   "Raya",
    "Vuskovic",
    "De Cuyper",
-   "Muharemović",
-   "Groß",
+   "Gabriel",
    "Tavernier",
+   "Groß",
    "Wirtz",
-   "Rogers",
-   "Haaland",
-   "Calvert-Lewin",
-   "Evanilson",
-   "Kinsky",
-   "Konsa",
+   "Neto",
    "Barnes",
+   "Haaland",
+   "João Pedro",
+   "Kinsky",
+   "Calvert-Lewin",
+   "Muharemović",
    "Van Hecke"
   ],
   "no_xpts_row": []
  },
  "top_xpts": [
   {
-   "name": "B.Fernandes",
-   "team": "MUN",
-   "pos": "MID",
-   "price": 11.7,
-   "xpts": 11.91,
-   "captain_xpts": 23.82,
+   "name": "De Cuyper",
+   "team": "BHA",
+   "pos": "DEF",
+   "price": 5.9,
+   "xpts": 11.68,
+   "captain_xpts": 23.36,
    "fdr": 2
   },
   {
-   "name": "Barnes",
-   "team": "NEW",
+   "name": "B.Fernandes",
+   "team": "MUN",
    "pos": "MID",
-   "price": 6.6,
-   "xpts": 11.02,
-   "captain_xpts": 22.04,
+   "price": 11.8,
+   "xpts": 10.7,
+   "captain_xpts": 21.4,
    "fdr": 4
+  },
+  {
+   "name": "Vuskovic",
+   "team": "BHA",
+   "pos": "DEF",
+   "price": 5.7,
+   "xpts": 10.54,
+   "captain_xpts": 21.08,
+   "fdr": 2
+  },
+  {
+   "name": "Elvedi",
+   "team": "LEE",
+   "pos": "DEF",
+   "price": 4.5,
+   "xpts": 10.2,
+   "captain_xpts": 20.4,
+   "fdr": 3
   },
   {
    "name": "Haaland",
    "team": "MCI",
    "pos": "FWD",
    "price": 15.9,
-   "xpts": 10.82,
-   "captain_xpts": 21.64,
+   "xpts": 10.08,
+   "captain_xpts": 20.16,
    "fdr": 3
-  },
-  {
-   "name": "O.Dango",
-   "team": "BRE",
-   "pos": "MID",
-   "price": 6.4,
-   "xpts": 9.96,
-   "captain_xpts": 19.92,
-   "fdr": 2
-  },
-  {
-   "name": "Verbruggen",
-   "team": "BHA",
-   "pos": "GK",
-   "price": 5,
-   "xpts": 9.9,
-   "captain_xpts": 19.8,
-   "fdr": 2
-  },
-  {
-   "name": "De Cuyper",
-   "team": "BHA",
-   "pos": "DEF",
-   "price": 5.8,
-   "xpts": 9.64,
-   "captain_xpts": 19.28,
-   "fdr": 2
   },
   {
    "name": "Gomez",
    "team": "BHA",
    "pos": "MID",
    "price": 5.1,
-   "xpts": 9.04,
-   "captain_xpts": 18.08,
+   "xpts": 9.53,
+   "captain_xpts": 19.06,
    "fdr": 2
   },
   {
-   "name": "F.Kadıoğlu",
-   "team": "BHA",
-   "pos": "DEF",
-   "price": 4.3,
-   "xpts": 8.72,
-   "captain_xpts": 17.44,
-   "fdr": 2
-  },
-  {
-   "name": "Calvert-Lewin",
-   "team": "LEE",
-   "pos": "FWD",
-   "price": 6.5,
-   "xpts": 8.61,
-   "captain_xpts": 17.22,
+   "name": "Caicedo",
+   "team": "CHE",
+   "pos": "MID",
+   "price": 5.3,
+   "xpts": 9.52,
+   "captain_xpts": 19.04,
    "fdr": 3
   },
   {
-   "name": "Vuskovic",
+   "name": "Verbruggen",
    "team": "BHA",
-   "pos": "DEF",
-   "price": 5.6,
-   "xpts": 8.48,
-   "captain_xpts": 16.96,
+   "pos": "GK",
+   "price": 5,
+   "xpts": 9.49,
+   "captain_xpts": 18.98,
+   "fdr": 2
+  },
+  {
+   "name": "Thiago",
+   "team": "BRE",
+   "pos": "FWD",
+   "price": 8,
+   "xpts": 9.43,
+   "captain_xpts": 18.86,
+   "fdr": 2
+  },
+  {
+   "name": "Groß",
+   "team": "BHA",
+   "pos": "MID",
+   "price": 6.4,
+   "xpts": 9.03,
+   "captain_xpts": 18.06,
    "fdr": 2
   }
  ],
@@ -143,38 +143,43 @@
   "likely_rises": 12,
   "likely_falls": 12,
   "league_differentials": 0,
-  "league_template": 0
+  "league_template": 0,
+  "player_pool": 60
  },
  "league": {
-  "GW": 16,
-  "My Rank": 5,
-  "League Leader": "ztorlafax (1074pts)",
-  "Top Differentials": "B.Fernandes(5.6%), Gabriel(11.1%), Tzolakis(16.7%), Hill(16.7%), Muharemović(22.2%)",
-  "Template Players": "Haaland, De Cuyper, Groß, Wirtz, Tavernier",
+  "GW": 18,
+  "My Rank": 7,
+  "League Leader": "Ohmbappe (1217pts)",
+  "Top Differentials": "Manzambi(5.6%), Justin(5.6%), Evanilson(5.6%), Hill(11.1%), Tzolakis(16.7%)",
+  "Template Players": "Haaland, De Cuyper, Groß, Calvert-Lewin",
   "Total Managers": 18,
-  "My Total Pts": 1007,
-  "League Leader Pts": 1074,
-  "Gap To Leader": 67,
+  "My Total Pts": 1135,
+  "League Leader Pts": 1217,
+  "Gap To Leader": 82,
   "Am I Leading": "NO"
  },
  "gemini": {
-  "captain": "B.Fernandes",
-  "vice_captain": "Barnes",
-  "transfer_out": "Tavernier",
+  "captain": "De Cuyper",
+  "vice_captain": "B.Fernandes",
+  "transfer_out": "Neto",
   "transfer_in": "B.Fernandes",
   "chip": null,
-  "projected_xpts": 101.1,
-  "key_risk": "Differential strategy reliance on new transfer performance"
+  "projected_xpts": 88.52,
+  "key_risk": "Multiple squad players lack explicit xPts projections in TOP_XPTS table"
  },
  "missing_data": [
-  "news.json: exactly 40 items, teams ARS to HUL only; IPS to TOT absent (apparent truncation)",
-  "league.json: differentials and template arrays empty (summary strings in context only)",
-  "player_pool.json: players array empty for GW17 (not one of the six required inputs)"
+  "news.json: exactly 40 items, teams ARS to HUL only; IPS to TOT absent (apparent truncation), so no news coverage for squad players at LEE, LIV, MCI, MUN, NEW, TOT",
+  "league.json: differentials and template arrays empty (summary strings in context only); no gw field",
+  "cache has no fixture list or recent-minutes data, so blank/DGW and rotation-risk gates cannot be checked from these files"
  ],
  "warnings": [
-  "Gemini transfer unaffordable: B.Fernandes 11.7 > bank 4.7 + Tavernier 6.8 = 11.5 (short 0.2 at current price)",
-  "Gemini projected_xpts 101.1 does not match xpts.json: XI 92.19 + captain 11.91 = 104.10 (gap 3.00 equals Evanilson xpts; cause unconfirmed)",
-  "squad_value 105.8 minus bank 4.7 = 101.1, but current squad prices sum to 101.4",
-  "league.json context is as of GW16 (expected before the GW17 deadline)"
+  "Gemini transfer unaffordable: B.Fernandes 11.8 > bank 0.2 + Neto 6.6 = 6.8 (short 5.0 at current price), so its XI, vice-captain and projection are not executable",
+  "Gemini projected_xpts 88.52 does not match xpts.json: XI 95.16 + captain 11.68 = 106.84 (gap 18.32; cause unknown)",
+  "Gemini key_risk says squad players lack xPts, but all 15 squad players and B.Fernandes have xpts rows",
+  "Squad captain João Pedro has xpts 2.07 (Tavernier 2.02, starting); status AVAILABLE, cause of low values not shown in cache",
+  "squad_value 105.9 but current squad prices sum to 106.0",
+  "chips_left WC x1: WC already used at GW3; confirm whether the remaining one is playable in GW19 or only from GW20",
+  "league.json context is as of GW18 (expected before the GW19 deadline)",
+  "Cache was pulled 2026-12-31 13:21Z, about 29h before the 2027-01-01T18:30Z deadline; recheck injuries and prices (Saka, not in squad, listed as expected back 2 Jan)"
  ]
 }

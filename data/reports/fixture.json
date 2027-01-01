@@ -1,41 +1,59 @@
 {
-  "gw": 17,
-  "window": "GW17-21",
-  "source": "Official FPL API fixtures and FDR, fetched 2026-12-25 (scratchpad fpl_facts.json). data/features.json is stale and data/reports/fixtures.json is older; neither was used for ranking.",
+  "gw": 19,
+  "window": "GW19-23",
+  "source": "Official FPL API fixtures and FDR, fetched 2027-01-01 (scratchpad fpl_facts.json). data/features.json is preseason and stale and was not used.",
   "method": "fdr_avg is the plain official FDR mean over 5 fixtures. weighted_avg adds 0.5 to each away fixture's FDR before averaging. Teams are ranked on weighted_avg (lower is easier). The 0.5 away penalty is this report's own choice.",
   "best_runs": [
-    {"team": "CHE", "fdr_avg": 2.2, "weighted_avg": 2.5, "window": "GW17-21", "next": ["COV(A) 2", "IPS(A) 2", "NEW(H) 3", "CRY(A) 2", "SUN(H) 2"], "owned": ["Rogers"], "targets": ["Neto"]},
-    {"team": "ARS", "fdr_avg": 2.4, "weighted_avg": 2.7, "window": "GW17-21", "next": ["CRY(A) 2", "FUL(A) 2", "IPS(H) 2", "BRE(H) 3", "HUL(A) 3"], "owned": ["Konsa"], "targets": ["Gabriel"]},
-    {"team": "LIV", "fdr_avg": 2.6, "weighted_avg": 2.9, "window": "GW17-21", "next": ["HUL(A) 3", "AVL(A) 3", "COV(H) 2", "SUN(A) 3", "CRY(H) 2"], "owned": ["Wirtz"], "targets": []},
-    {"team": "MUN", "fdr_avg": 2.8, "weighted_avg": 3.0, "window": "GW17-21", "next": ["NFO(H) 2", "SUN(H) 2", "BHA(A) 4", "NEW(H) 3", "AVL(A) 3"], "owned": [], "targets": ["B.Fernandes"]},
-    {"team": "BHA", "fdr_avg": 2.8, "weighted_avg": 3.1, "window": "GW17-21", "next": ["FUL(A) 2", "TOT(A) 3", "MUN(H) 2", "BOU(H) 3", "BRE(A) 4"], "owned": ["De Cuyper", "Vuskovic", "Groß"], "targets": ["Verbruggen", "Gomez", "F.Kadıoğlu"]},
-    {"team": "BOU", "fdr_avg": 2.8, "weighted_avg": 3.1, "window": "GW17-21", "next": ["TOT(A) 3", "CRY(A) 2", "AVL(H) 3", "BHA(A) 4", "IPS(H) 2"], "owned": ["Tavernier", "Evanilson"], "targets": ["Silva", "Hill"]}
+    {"team": "AVL", "fdr_avg": 2.4, "weighted_avg": 2.7, "window": "GW19-23", "next": ["BOU(A) 3", "EVE(A) 3", "MUN(H) 2", "FUL(A) 2", "IPS(H) 2"], "owned": [], "targets": ["N.Jackson", "Manzambi", "McGinn", "Suzuki"]},
+    {"team": "CHE", "fdr_avg": 2.6, "weighted_avg": 2.8, "window": "GW19-23", "next": ["NEW(H) 3", "CRY(A) 2", "SUN(H) 2", "LEE(A) 4", "NFO(H) 2"], "owned": ["Neto", "João Pedro"], "targets": ["Rogers", "Caicedo"]},
+    {"team": "LIV", "fdr_avg": 2.6, "weighted_avg": 2.8, "window": "GW19-23", "next": ["COV(H) 2", "SUN(A) 3", "CRY(H) 2", "MUN(A) 3", "EVE(H) 3"], "owned": ["Wirtz"], "targets": ["Szoboszlai"]},
+    {"team": "BOU", "fdr_avg": 2.8, "weighted_avg": 3.0, "window": "GW19-23", "next": ["AVL(H) 3", "BHA(A) 4", "IPS(H) 2", "NFO(A) 3", "FUL(H) 2"], "owned": ["Tavernier"], "targets": ["Silva"]},
+    {"team": "HUL", "fdr_avg": 2.8, "weighted_avg": 3.1, "window": "GW19-23", "next": ["SUN(A) 3", "NFO(A) 3", "ARS(H) 4", "IPS(A) 2", "CRY(H) 2"], "owned": [], "targets": ["Tzolakis", "Ajayi"]},
+    {"team": "TOT", "fdr_avg": 2.8, "weighted_avg": 3.1, "window": "GW19-23", "next": ["MCI(A) 5", "FUL(A) 2", "LEE(H) 3", "CRY(A) 2", "SUN(H) 2"], "owned": ["Kinsky", "Van Hecke"], "targets": []}
   ],
   "worst_runs": [
-    {"team": "CRY", "fdr_avg": 3.6, "weighted_avg": 3.8, "window": "GW17-21", "next": ["ARS(H) 4", "BOU(H) 3", "BRE(A) 4", "CHE(H) 3", "LIV(A) 4"], "owned": []},
-    {"team": "SUN", "fdr_avg": 3.4, "weighted_avg": 3.7, "window": "GW17-21", "next": ["EVE(A) 3", "MUN(A) 3", "HUL(H) 3", "LIV(H) 4", "CHE(A) 4"], "owned": []},
-    {"team": "TOT", "fdr_avg": 3.4, "weighted_avg": 3.6, "window": "GW17-21", "next": ["BOU(H) 3", "BHA(H) 4", "MCI(A) 5", "FUL(A) 2", "LEE(H) 3"], "owned": ["Kinsky", "Van Hecke"]},
-    {"team": "FUL", "fdr_avg": 3.4, "weighted_avg": 3.6, "window": "GW17-21", "next": ["BHA(H) 4", "ARS(H) 4", "NFO(A) 3", "TOT(H) 3", "NEW(A) 3"], "owned": []},
-    {"team": "HUL", "fdr_avg": 3.4, "weighted_avg": 3.6, "window": "GW17-21", "next": ["LIV(H) 4", "LEE(H) 3", "SUN(A) 3", "NFO(A) 3", "ARS(H) 4"], "owned": []}
+    {"team": "MUN", "fdr_avg": 3.6, "weighted_avg": 3.9, "window": "GW19-23", "next": ["BHA(A) 4", "NEW(H) 3", "AVL(A) 3", "LIV(H) 4", "BRE(A) 4"], "owned": []},
+    {"team": "NEW", "fdr_avg": 3.6, "weighted_avg": 3.9, "window": "GW19-23", "next": ["CHE(A) 4", "MUN(A) 3", "FUL(H) 2", "ARS(A) 5", "BHA(H) 4"], "owned": ["Barnes"]},
+    {"team": "CRY", "fdr_avg": 3.4, "weighted_avg": 3.7, "window": "GW19-23", "next": ["BRE(A) 4", "CHE(H) 3", "LIV(A) 4", "TOT(H) 3", "HUL(A) 3"], "owned": []},
+    {"team": "MCI", "fdr_avg": 3.4, "weighted_avg": 3.6, "window": "GW19-23", "next": ["TOT(H) 3", "LEE(A) 4", "NFO(H) 2", "BHA(A) 4", "ARS(H) 4"], "owned": ["Haaland"]},
+    {"team": "NFO", "fdr_avg": 3.4, "weighted_avg": 3.6, "window": "GW19-23", "next": ["FUL(H) 2", "HUL(H) 3", "MCI(A) 5", "BOU(H) 3", "CHE(A) 4"], "owned": []}
   ],
   "squad_team_runs": [
-    {"team": "CHE", "weighted_avg": 2.5, "gw17": "COV(A) 2", "players": ["Rogers"]},
-    {"team": "ARS", "weighted_avg": 2.7, "gw17": "CRY(A) 2", "players": ["Konsa"]},
-    {"team": "LIV", "weighted_avg": 2.9, "gw17": "HUL(A) 3", "players": ["Wirtz"]},
-    {"team": "BHA", "weighted_avg": 3.1, "gw17": "FUL(A) 2", "players": ["De Cuyper", "Vuskovic", "Groß"]},
-    {"team": "BOU", "weighted_avg": 3.1, "gw17": "TOT(A) 3", "players": ["Tavernier", "Evanilson"]},
-    {"team": "NEW", "weighted_avg": 3.2, "gw17": "MCI(H) 4", "players": ["Barnes"]},
-    {"team": "MCI", "weighted_avg": 3.3, "gw17": "NEW(A) 3", "players": ["Haaland"]},
-    {"team": "LEE", "weighted_avg": 3.5, "gw17": "AVL(A) 3", "players": ["Trafford", "Muharemović", "Calvert-Lewin"]},
-    {"team": "TOT", "weighted_avg": 3.6, "gw17": "BOU(H) 3", "players": ["Kinsky", "Van Hecke"]}
+    {"team": "CHE", "weighted_avg": 2.8, "gw19": "NEW(H) 3", "players": ["Neto", "João Pedro"]},
+    {"team": "LIV", "weighted_avg": 2.8, "gw19": "COV(H) 2", "players": ["Wirtz"]},
+    {"team": "BOU", "weighted_avg": 3.0, "gw19": "AVL(H) 3", "players": ["Tavernier"]},
+    {"team": "TOT", "weighted_avg": 3.1, "gw19": "MCI(A) 5", "players": ["Kinsky", "Van Hecke"]},
+    {"team": "LEE", "weighted_avg": 3.2, "gw19": "EVE(H) 3", "players": ["Muharemović", "Calvert-Lewin"]},
+    {"team": "ARS", "weighted_avg": 3.4, "gw19": "IPS(H) 2", "players": ["Raya", "Gabriel"]},
+    {"team": "BHA", "weighted_avg": 3.4, "gw19": "MUN(H) 2", "players": ["De Cuyper", "Vuskovic", "Groß"]},
+    {"team": "MCI", "weighted_avg": 3.6, "gw19": "TOT(H) 3", "players": ["Haaland"]},
+    {"team": "NEW", "weighted_avg": 3.9, "gw19": "CHE(A) 4", "players": ["Barnes"]}
   ],
-  "other_teams_weighted_avg": {"AVL": 3.2, "EVE": 3.2, "COV": 3.2, "BRE": 3.3, "IPS": 3.4, "NFO": 3.5},
+  "owned_gw19": [
+    {"player": "Raya", "team": "ARS", "opp": "IPS", "venue": "H", "fdr": 2},
+    {"player": "Kinsky", "team": "TOT", "opp": "MCI", "venue": "A", "fdr": 5},
+    {"player": "Gabriel", "team": "ARS", "opp": "IPS", "venue": "H", "fdr": 2},
+    {"player": "De Cuyper", "team": "BHA", "opp": "MUN", "venue": "H", "fdr": 2},
+    {"player": "Vuskovic", "team": "BHA", "opp": "MUN", "venue": "H", "fdr": 2},
+    {"player": "Muharemović", "team": "LEE", "opp": "EVE", "venue": "H", "fdr": 3},
+    {"player": "Van Hecke", "team": "TOT", "opp": "MCI", "venue": "A", "fdr": 5},
+    {"player": "Groß", "team": "BHA", "opp": "MUN", "venue": "H", "fdr": 2},
+    {"player": "Wirtz", "team": "LIV", "opp": "COV", "venue": "H", "fdr": 2},
+    {"player": "Barnes", "team": "NEW", "opp": "CHE", "venue": "A", "fdr": 4},
+    {"player": "Neto", "team": "CHE", "opp": "NEW", "venue": "H", "fdr": 3},
+    {"player": "Tavernier", "team": "BOU", "opp": "AVL", "venue": "H", "fdr": 3},
+    {"player": "Haaland", "team": "MCI", "opp": "TOT", "venue": "H", "fdr": 3},
+    {"player": "Calvert-Lewin", "team": "LEE", "opp": "EVE", "venue": "H", "fdr": 3},
+    {"player": "João Pedro", "team": "CHE", "opp": "NEW", "venue": "H", "fdr": 3}
+  ],
+  "other_teams_weighted_avg": {"LEE": 3.2, "COV": 3.3, "FUL": 3.3, "ARS": 3.4, "BRE": 3.4, "BHA": 3.4, "SUN": 3.4, "EVE": 3.5, "IPS": 3.5},
   "dgw_alerts": [],
   "bgw_alerts": [],
   "notes": [
-    "No DGW or BGW in GW17-21: every team plays once each GW. Nothing is stated here about GW22 onwards.",
-    "GW18 deadline is 2026-12-29 18:00 UTC, three days after GW17, and GW19 is 2027-01-01. Congestion raises rotation risk.",
-    "Haaland (MCI) is away in GW17, GW18 and GW20. Barnes (NEW) hosts MCI (FDR 4) in GW17.",
-    "LEE (three owned players) has a below-average run: MCI(H) in GW20 is the hardest fixture."
+    "No DGW or BGW in GW19-24 as listed: every team plays once each GW. Nothing is known here about GW25 onwards or later rescheduling.",
+    "Official FDR gives one number per fixture, so this report does not separate attacking from defensive difficulty.",
+    "Targets are non-owned players from these teams in fpl_facts.json. Affordability and free transfers were not checked (bank 0.2; selling prices and free-transfer count unknown).",
+    "TOT is hard in GW19 (MCI away, FDR 5) but easier over GW20-23: a bench question for Kinsky and Van Hecke this week more than a sale signal.",
+    "GW20 starts 2027-01-05, three days after the GW19 matches begin, and GW19 runs to 2027-01-03. Congestion may raise rotation risk."
   ]
 }

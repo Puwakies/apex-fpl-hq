@@ -1,51 +1,58 @@
 {
-  "gw": 17,
-  "source": "data/cache/price.json (2026-12-24T17:23Z) + squad.json + official FPL API facts fetched 2026-12-25; data/features.json not used",
-  "note": "Confidence is a heuristic from net transfers relative to ownership, not an official price predictor. already_moved = price_change shown in price.json; a second move is less certain. Net transfers are the 2026-12-25 figure where available, else price.json (2026-12-24). Tonight is the last price change before the 2026-12-26 11:00 UTC deadline.",
+  "gw": 19,
+  "source": "data/cache/price.json (2026-12-31T13:21Z) + data/cache/squad.json + official FPL API facts fetched 2027-01-01 (fpl_facts.json: price, net_transfers_event, cost_change_event, ownership). data/features.json not used (preseason, stale).",
+  "note": "Confidence is a heuristic from net transfers (absolute and relative to ownership), not an official price predictor. already_moved = non-zero cost_change_event this gameweek; a further move is less certain. fpl_facts.json covers only 72 players, so this is not a full-market scan.",
+  "timing": "Deadline 2027-01-01 18:30 UTC (2027-01-02 01:30 ICT). From general knowledge, not from the input files: FPL price changes usually run overnight UK time, so the next one is expected AFTER this deadline. Price movement therefore does not force a GW19 move; it only affects the price of transfers made after the change (GW20 onward).",
   "likely_rises": [
-    {"player": "Alysson", "net_transfers": 190832, "confidence": "high", "owned": false, "already_moved": 0.1},
-    {"player": "O.Dango", "net_transfers": 188010, "confidence": "high", "owned": false, "already_moved": 0.1},
-    {"player": "Calvert-Lewin", "net_transfers": 371185, "confidence": "high", "owned": true},
-    {"player": "Gomez", "net_transfers": 135606, "confidence": "medium", "owned": false, "already_moved": 0.1},
-    {"player": "Thiago", "net_transfers": 222330, "confidence": "medium", "owned": false, "already_moved": 0.1},
-    {"player": "Barnes", "net_transfers": 227630, "confidence": "medium", "owned": true},
-    {"player": "Fernandez-Pardo", "net_transfers": 18491, "confidence": "medium", "owned": false},
-    {"player": "Hume", "net_transfers": 45233, "confidence": "medium", "owned": false}
+    {"player": "João Pedro", "net_transfers": 389798, "confidence": "high", "owned": true, "price": 7.8, "already_moved": 0.1},
+    {"player": "Wirtz", "net_transfers": 246597, "confidence": "medium", "owned": true, "price": 8.1, "already_moved": 0.0},
+    {"player": "Barnes", "net_transfers": 211163, "confidence": "medium", "owned": true, "price": 6.8, "already_moved": 0.1},
+    {"player": "Jacquet", "net_transfers": 136467, "confidence": "medium", "owned": false, "price": 5.4, "already_moved": 0.1},
+    {"player": "Manzambi", "net_transfers": 122144, "confidence": "medium", "owned": false, "price": 6.4, "already_moved": 0.1},
+    {"player": "Elvedi", "net_transfers": 85599, "confidence": "medium", "owned": false, "price": 4.6, "already_moved": 0.1},
+    {"player": "Szoboszlai", "net_transfers": 93398, "confidence": "medium", "owned": false, "price": 6.9, "already_moved": 0.0},
+    {"player": "Justin", "net_transfers": 47232, "confidence": "medium", "owned": false, "price": 4.6, "already_moved": 0.0},
+    {"player": "Tzolis", "net_transfers": 44898, "confidence": "low", "owned": false, "price": 6.0, "already_moved": 0.0},
+    {"player": "Caicedo", "net_transfers": 33092, "confidence": "low", "owned": false, "price": 5.3, "already_moved": 0.0},
+    {"player": "Calvert-Lewin", "net_transfers": 119229, "confidence": "low", "owned": true, "price": 6.6, "already_moved": 0.1},
+    {"player": "Muharemović", "net_transfers": 114123, "confidence": "low", "owned": true, "price": 5.6, "already_moved": 0.1}
   ],
   "likely_falls": [
-    {"player": "Evanilson", "net_transfers": -489299, "confidence": "high", "owned": true, "already_moved": -0.1},
-    {"player": "Tavernier", "net_transfers": -394018, "confidence": "high", "owned": true},
-    {"player": "McBurnie", "net_transfers": -57317, "confidence": "medium", "owned": false, "already_moved": -0.1},
-    {"player": "Mateta", "net_transfers": -70852, "confidence": "medium", "owned": false},
-    {"player": "Gibbs-White", "net_transfers": -104940, "confidence": "medium", "owned": false},
-    {"player": "Araujo", "net_transfers": -79570, "confidence": "medium", "owned": false},
-    {"player": "Kelleher", "net_transfers": -78305, "confidence": "medium", "owned": false},
-    {"player": "Emegha", "net_transfers": -19487, "confidence": "medium", "owned": false},
-    {"player": "Okafor", "net_transfers": -19027, "confidence": "medium", "owned": false}
+    {"player": "Tavernier", "net_transfers": -437322, "confidence": "high", "owned": true, "price": 6.6, "already_moved": -0.1},
+    {"player": "Evanilson", "net_transfers": -311272, "confidence": "high", "owned": false, "price": 6.5, "already_moved": -0.1},
+    {"player": "Calafiori", "net_transfers": -227174, "confidence": "medium", "owned": false, "price": 5.4, "already_moved": -0.1},
+    {"player": "Konsa", "net_transfers": -92098, "confidence": "medium", "owned": false, "price": 4.4, "already_moved": -0.1},
+    {"player": "Neto", "net_transfers": -51798, "confidence": "medium", "owned": true, "price": 6.6, "already_moved": 0.0},
+    {"player": "Palmer", "net_transfers": -77768, "confidence": "low", "owned": false, "price": 9.5, "already_moved": 0.0}
   ],
   "act_now": [
-    {"player": "Tavernier", "reason": "Owned, heavy outflow. Only if already planning to sell: do it before tonight's change. O.Dango (6.4, likely rising) is the matching MID move. Not a reason to sell on its own."},
-    {"player": "Evanilson", "reason": "Owned, largest outflow. Only if already planning to sell: do it before tonight's change. Already -0.1, so a second fall is less certain than the flow suggests."}
+    {"player": "Tavernier", "owned": true, "reason": "Heaviest owned outflow (-437k, 23.7% owned). Only if already planning to sell: doing it before tonight's expected change avoids a possible further 0.1 drop. Already -0.1 this gameweek, so a second fall is less certain than the flow suggests. Not a reason to sell on its own."}
   ],
   "monitor": [
-    {"player": "B.Fernandes", "reason": "11.7, +61k net on 20.7% ownership: low rise risk, no price urgency."},
-    {"player": "Alysson", "reason": "Likely riser but rotation-flagged (45 and 15 minutes in 2 of last 3). Do not chase the price."},
-    {"player": "Gomez", "reason": "Blocked by 3-per-club limit (Vuskovic, De Cuyper, Gross are BHA) unless one of them is sold."},
-    {"player": "Konsa", "reason": "Owned, -77k net. Low fall confidence; listed 4.5 against 4.6 in squad.json."},
-    {"player": "Van Hecke", "reason": "Owned, -75k net. Low fall confidence."},
-    {"player": "N.Jackson", "reason": "-101k net on 30% ownership. Low fall confidence."},
-    {"player": "Muharemović", "reason": "Owned, +127k net. Low rise confidence, no action needed."}
+    {"player": "Neto", "reason": "Owned, -52k on 5.5% ownership. Selling only for price is not worthwhile."},
+    {"player": "B.Fernandes", "reason": "11.8, +3k net: no price urgency. Neto -> B.Fernandes is unaffordable (0.2 bank + at most 6.6 = 6.8)."},
+    {"player": "Wirtz", "reason": "Owned. Now 8.1 against 8.0 in squad.json. No action needed."},
+    {"player": "Rogers", "reason": "+114k on 44.7% ownership, already +0.1: low further-rise confidence."},
+    {"player": "Van Hecke", "reason": "Owned, -22k. Low fall risk."},
+    {"player": "N.Jackson", "reason": "-68k on 29.0% ownership. Low fall risk."},
+    {"player": "Isak", "reason": "-61k, already -0.1. Low further-fall confidence."}
   ],
-  "funding": {
-    "target": "B.Fernandes",
-    "price": 11.7,
-    "bank": 4.7,
-    "min_sale_price_needed": 7.0,
-    "single_sales_that_can_fund": [
-      {"player": "Wirtz", "listed_price": 8.1},
-      {"player": "Rogers", "listed_price": 8.0}
+  "stale_cached_prices": {
+    "price_json": [
+      {"player": "Elvedi", "cached": 4.5, "current": 4.6, "owned": false, "cached_price_change": 0, "current_cost_change_event": 0.1}
     ],
-    "note": "Both are conditional on actual selling price being at least 7.0 (selling prices unknown; listed price is the upper bound). Haaland (15.9) would cover the money but is a FWD, so cannot be swapped one-for-one for a MID. Tavernier (at most 4.7 + 6.8 = 11.5) is short."
+    "squad_json": [
+      {"player": "Wirtz", "cached": 8.0, "current": 8.1, "owned": true},
+      {"player": "Muharemović", "cached": 5.5, "current": 5.6, "owned": true}
+    ],
+    "unchanged_in_price_json": ["Justin", "Caicedo", "Tavernier", "Evanilson", "Neto"],
+    "price_json_not_verifiable": ["Nyoni", "Rulli", "Rashford", "Hincapie", "Gusto", "Saliba", "Longstaff", "Balcombe", "Mac Allister", "Kudus", "Hill", "O.Dango", "Emegha", "Mateta", "Mount", "Barry", "McBurnie", "Fernandez-Pardo"],
+    "unverifiable_note": "No current price or transfer figures for these in fpl_facts.json, so their price.json entries are left out of the predictions. Kudus, Hill, Mateta and McBurnie appear only in the injury list (Kudus 75%, Hill 75%, Mateta and McBurnie 0%)."
   },
-  "squad_exposure": "Fall risk: Tavernier, Evanilson (Konsa, Van Hecke low). Rise: Calvert-Lewin, Barnes (Muharemovic low). Free-transfer count and selling prices unknown."
+  "funding": {
+    "bank": 0.2,
+    "tavernier_sale_max_budget": 6.8,
+    "note": "Upper bound: selling prices are unknown and may be below current price. Free-transfer count is also unknown."
+  },
+  "squad_exposure": "Fall risk: Tavernier (high), Neto (medium), Van Hecke (low). Rise: João Pedro (high), Wirtz and Barnes (medium), Calvert-Lewin and Muharemović (low)."
 }

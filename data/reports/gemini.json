@@ -1,20 +1,25 @@
 {
   "engine": "gemini",
-  "gw": 17,
-  "captain": "B.Fernandes",
-  "captain_xpts": 11.91,
-  "vice": "Barnes",
-  "starting_xi": ["Trafford","De Cuyper","Vuskovic","Muharemović","B.Fernandes","Barnes","Groß","Wirtz","Haaland","Calvert-Lewin","Evanilson"],
-  "bench": ["Kinsky","Rogers","Konsa","Van Hecke"],
-  "transfer_out": "Tavernier",
+  "gw": 19,
+  "captain": "De Cuyper",
+  "captain_xpts": 11.68,
+  "vice": "B.Fernandes",
+  "starting_xi": ["Raya","De Cuyper","Vuskovic","Muharemović","Gabriel","B.Fernandes","Groß","Barnes","Wirtz","Haaland","Calvert-Lewin"],
+  "bench": ["Kinsky","Van Hecke","Tavernier","João Pedro"],
+  "transfer_out": "Neto",
   "transfer_in": "B.Fernandes",
-  "transfer_reason": "Target highest xPts player B.Fernandes as key differential to close 67pt mini-league gap",
+  "transfer_reason": "Upgrade Neto to top xPts target Bruno Fernandes",
   "chip": null,
-  "projected_xpts": 101.1,
-  "confidence": "medium",
-  "key_risk": "Differential strategy reliance on new transfer performance",
+  "projected_xpts": 88.52,
+  "confidence": "high",
+  "key_risk": "Multiple squad players lack explicit xPts projections in TOP_XPTS table",
   "validity_issues": [
-    "Transfer Tavernier -> B.Fernandes is unaffordable: bank 4.7 + 6.8 = 11.5 < 11.7",
-    "Reported projected_xpts 101.1 does not match the xpts.json rescore: XI 92.19 + captain 11.91 = 104.10"
+    "Transfer Neto -> B.Fernandes is unaffordable: bank 0.2 + 6.6 = 6.8 < 11.8",
+    "Reported projected_xpts 88.52 does not match the xpts.json rescore: XI 95.16 + captain 11.68 = 106.84"
+  ],
+  "sources": ["data/cache/gemini.json (updated 2026-12-31T13:21:07.029Z)"],
+  "caveats": [
+    "Gemini picks are relayed unchanged and not re-analysed",
+    "Free-transfer count and selling prices are unknown"
   ]
 }

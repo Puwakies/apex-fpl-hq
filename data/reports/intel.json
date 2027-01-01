@@ -1,73 +1,80 @@
 {
-  "gw": 17,
+  "gw": 19,
   "season": "2026/27",
   "agent": "intel",
-  "generated": "2026-12-25",
+  "generated": "2027-01-01",
   "league_context": {
     "managers": 18,
-    "my_rank": 5,
-    "my_pts": 1007,
-    "leader": "ztorlafax",
-    "leader_pts": 1074,
-    "gap_to_leader": 67,
-    "overall_rank": 507595,
-    "note": "league.json is the GW16 snapshot and its differentials/template arrays are empty, so only the summary strings are used. 1 manager = 5.6%. The leader's squad and captain are not in the inputs."
+    "my_rank": 7,
+    "my_pts": 1135,
+    "leader": "Ohmbappe",
+    "leader_pts": 1217,
+    "gap_to_leader": 82,
+    "overall_rank": 616099,
+    "note": "league.json is the GW18 snapshot and its differentials/template arrays are empty, so only the summary strings are used. 1 manager = 5.6%. The leader's squad and captain are not in the inputs. 82 points over the 20 gameweeks left (GW19-38) is 4.1 per gameweek."
   },
   "eo_method": {
     "status": "ESTIMATE",
     "formula": "eo_est = own_official + cap_est (fractions, 1.0 = 100%)",
-    "own_official": "Overall ownership from the official FPL API, fetched 2026-12-25. This is all managers, not top 10k.",
-    "cap_est": "Judgement, not measured. No dated GW17 2026/27 captaincy share or top-10k EO was found.",
-    "limits": "Benched copies are not subtracted. League-specific EO is only known for the players named in the league strings. fpl_facts.json has ownership for a subset of players, so a highly owned player outside it could be missing here."
+    "own_official": "Overall ownership from the official FPL API, fetched 2027-01-01. This is all managers, not top 10k.",
+    "cap_est": "Judgement, not measured. No GW19 2026/27 captaincy share or top-10k EO was found.",
+    "limits": "Benched copies are not subtracted. League-specific ownership is only known for the players named in the league strings. fpl_facts.json covers 72 players, so a highly owned player outside it could be missing here."
   },
   "sources": {
-    "official": "fpl_facts.json (official FPL API, fetched 2026-12-25)",
-    "league_template_string": "Haaland, De Cuyper, Groß, Wirtz, Tavernier",
-    "league_differentials_string": "B.Fernandes(5.6%), Gabriel(11.1%), Tzolakis(16.7%), Hill(16.7%), Muharemović(22.2%)",
-    "web_gw17_2026_27": [
-      {"url": "https://www.rotowire.com/soccer/article/fpl-gameweek-17-rankings-best-players-captain-picks-gw17-152870", "used_for": "Haaland top captain pick, B.Fernandes the main alternative"},
-      {"url": "https://www.fpldave.com/gameweek/17", "used_for": "Haaland captain pick for the Sat 26 Dec deadline"},
-      {"url": "https://tacticalfootballanalysis.com/fpl-gameweek-17-guide-2026-27-best-picks-free-hit-timing-and-captaincy/", "used_for": "GW17 2026/27 captaincy preview"}
+    "official": "fpl_facts.json (official FPL API, fetched 2027-01-01): ownership, prices, minutes, points, fixtures",
+    "xpts": "data/cache/xpts.json (pulled 2026-12-31)",
+    "league_template_string": "Haaland, De Cuyper, Groß, Calvert-Lewin",
+    "league_differentials_string": "Manzambi(5.6%), Justin(5.6%), Evanilson(5.6%), Hill(11.1%), Tzolakis(16.7%)",
+    "web_gw19_2026_27": [
+      {"url": "https://www.fiso.co.uk/fpl-gameweek-19-preview-2026-27/", "used_for": "Haaland named preferred GW19 captain"},
+      {"url": "https://tacticalfootballanalysis.com/fpl-gameweek-19-guide-2026-27-rotation-transfers-and-captaincy/", "used_for": "Captain Haaland if protecting a rank"},
+      {"url": "https://fplconsensus.com/captains", "used_for": "Haaland captaincy forecast, 79% owned overall"},
+      {"url": "https://premierleaguenewsnow.com/2026/12/31/fpl-gameweek-19-tips-joao-pedro-wirtz/", "used_for": "Headline: João Pedro to buy, Haaland captain"},
+      {"url": "https://www.rotowire.com/soccer/article/fpl-gameweek-19-rankings-best-players-captain-picks-gw19-155003", "used_for": "Dissenting view: ranks Isak above Haaland"}
     ],
-    "web_note": "Read through search summaries, not the full pages. They support the direction of captaincy, not a percentage. Results from other seasons were discarded."
+    "web_note": "Read through search summaries, not the full pages. They support the direction of captaincy, not a percentage. Results from other seasons and one page that looked stale (fplcaptain.com) were discarded."
   },
   "template_core": [
-    {"player": "Haaland", "team": "MCI", "owned": true, "own_official": 0.788, "cap_est": 0.50, "eo_est": 1.29, "xpts": 10.82, "fixture": "NEW (A)"},
-    {"player": "De Cuyper", "team": "BHA", "owned": true, "own_official": 0.553, "cap_est": 0.05, "eo_est": 0.60, "xpts": 9.64, "fixture": "FUL (A)"},
-    {"player": "Groß", "team": "BHA", "owned": true, "own_official": 0.499, "cap_est": 0.01, "eo_est": 0.51, "xpts": 7.52, "fixture": "FUL (A)"},
-    {"player": "Rogers", "team": "CHE", "owned": true, "own_official": 0.423, "cap_est": 0.01, "eo_est": 0.43, "xpts": 4.83, "fixture": "COV (A)"},
-    {"player": "Wirtz", "team": "LIV", "owned": true, "own_official": 0.373, "cap_est": 0.04, "eo_est": 0.41, "xpts": 6.43, "fixture": "HUL (A)"},
-    {"player": "Tavernier", "team": "BOU", "owned": true, "own_official": 0.337, "cap_est": 0.0, "eo_est": 0.34, "xpts": 3.24, "fixture": "TOT (A)", "note": "Being sold: net transfers -394018. The most expendable template piece."}
+    {"player": "Haaland", "team": "MCI", "owned": true, "own_official": 0.789, "cap_est": 0.50, "eo_est": 1.29, "xpts": 10.08, "fixture": "TOT (H)"},
+    {"player": "De Cuyper", "team": "BHA", "owned": true, "own_official": 0.568, "cap_est": 0.03, "eo_est": 0.60, "xpts": 11.68, "fixture": "MUN (H)"},
+    {"player": "Groß", "team": "BHA", "owned": true, "own_official": 0.492, "cap_est": 0.02, "eo_est": 0.51, "xpts": 9.03, "fixture": "MUN (H)"},
+    {"player": "Rogers", "team": "CHE", "owned": false, "own_official": 0.447, "cap_est": 0.02, "eo_est": 0.47, "xpts": 8.39, "fixture": "NEW (H)", "note": "Biggest template gap. 90 minutes in each of the last six, 16 points in GW18, net transfers +114196."},
+    {"player": "Wirtz", "team": "LIV", "owned": true, "own_official": 0.377, "cap_est": 0.06, "eo_est": 0.44, "xpts": 6.01, "fixture": "COV (H)"},
+    {"player": "Raya", "team": "ARS", "owned": true, "own_official": 0.428, "cap_est": 0.0, "eo_est": 0.43, "xpts": 5.19, "fixture": "IPS (H)"},
+    {"player": "João Pedro", "team": "CHE", "owned": true, "own_official": 0.390, "cap_est": 0.04, "eo_est": 0.43, "xpts": 2.07, "fixture": "NEW (H)", "note": "Ownership is climbing (net transfers +389798), but he fails the rotation gate: 28, 65, 10 minutes in the last three."},
+    {"player": "Calvert-Lewin", "team": "LEE", "owned": true, "own_official": 0.324, "cap_est": 0.01, "eo_est": 0.33, "xpts": 8.78, "fixture": "EVE (H)", "note": "On the bench in the GW18 picks. Also in the league template string."},
+    {"player": "Gabriel", "team": "ARS", "owned": true, "own_official": 0.316, "cap_est": 0.01, "eo_est": 0.33, "xpts": 7.12, "fixture": "IPS (H)"},
+    {"player": "Barnes", "team": "NEW", "owned": true, "own_official": 0.302, "cap_est": 0.02, "eo_est": 0.32, "xpts": 8.51, "fixture": "CHE (A)"},
+    {"player": "Calafiori", "team": "ARS", "owned": false, "own_official": 0.319, "cap_est": 0.0, "eo_est": 0.32, "xpts": 4.24, "fixture": "IPS (H)", "note": "Not a must-own: 0, 56, 0 minutes in the last three and net transfers -227174."}
   ],
-  "template_coverage": "6/6 owned, including all five in the league template string. The main template exposure left is the armband.",
+  "template_coverage": "9 of the 11 listed players with 30%+ overall ownership are owned, including all four in the league template string. Rogers is the one gap that matters.",
   "captain_shield": [
     {
       "player": "Haaland",
       "eo_est": 1.29,
       "eo_range_est": [1.15, 1.45],
       "flag": "DO_NOT_FADE",
-      "why": "78.8% owned and the captain pick in the GW17 previews found. He leads the listed players on season points (114, next De Cuyper 105), so the locked APEX captain rule also points to him. Floor: 90 minutes and 6+ points in each of the last five (9, 8, 6, 6, 13). Owned but not captained, each Haaland point costs about 0.29 against the average manager and a full 1.0 against anyone who captains him, before counting your own captain's points. The model puts B.Fernandes 1.09 and Barnes 0.20 xPts ahead, which is too thin to justify the fade."
+      "why": "78.9% owned, at home to TOT, and the captain pick in most GW19 previews found (RotoWire prefers Isak). He leads the listed players on season points (128, next De Cuyper 117), so the locked APEX captain rule also points to him. Floor: 90 minutes in each of the last 12 and 6+ points in six of the last seven (9, 8, 6, 6, 13, 12, 2); the 2 came in GW18. Owned but not captained, each Haaland point costs about 0.29 against the average manager and a full 1.0 against anyone who captains him, before counting your own captain's points. The model puts De Cuyper 1.60, B.Fernandes 0.62, Vuskovic 0.46 and Elvedi 0.12 xPts ahead, which is not enough to justify the fade.",
+      "action": "squad.json still has João Pedro as captain (carried from GW18) with Haaland as vice. The armband must be moved."
     }
   ],
-  "vice_note": "De Cuyper is the template-safe vice: 55.3% owned, second on season points among listed players, xPts 9.64. Barnes has the higher xPts (11.02) but faces MCI (FDR 4).",
+  "vice_note": "De Cuyper is the template-safe vice: 56.8% owned, second on season points among listed players, and the highest xPts in the pool (11.68). João Pedro should not be vice given his minutes.",
   "differentials": [
-    {"player": "O.Dango", "team": "BRE", "owned": false, "price": 6.4, "own_official": 0.049, "eo_est": 0.05, "xpts": 9.96, "ceiling": "high", "fixture": "IPS (A)", "why": "Best differential. Highest xPts of any listed player under 8% owned, with 14, 10, 2, 6, 7 in his last five. Costs less than Tavernier (6.8). Minutes were 60 and 62 in the last two, so he only just clears the rotation gate. Net transfers +188010, so ownership is rising."},
-    {"player": "Neto", "team": "CHE", "owned": false, "price": 6.6, "own_official": 0.055, "eo_est": 0.06, "xpts": 8.18, "ceiling": "high", "fixture": "COV (A)", "why": "Safer minutes than Dango (82+ in each of the last five) and 9, 4, 7, 9, 2 in points. Also affordable from Tavernier."},
-    {"player": "Hume", "team": "SUN", "owned": false, "price": 4.1, "own_official": 0.027, "eo_est": 0.03, "xpts": 7.58, "ceiling": "medium", "fixture": "EVE (A)", "why": "Budget defender, 90 minutes in each of the last five, 14 and 8 among his last three scores."}
-  ],
-  "league_only_differentials": [
-    {"player": "B.Fernandes", "team": "MUN", "owned": false, "price": 11.7, "own_official": 0.207, "own_league": 0.056, "cap_est": 0.08, "eo_est": 0.29, "xpts": 11.91, "ceiling": "very high", "fixture": "NFO (H)", "why": "Top xPts in the pool and held by 1 of 18 in the league at GW16, but above the 8% cut overall. At listed prices with 4.7 in the bank, selling Rogers (8.0) or Wirtz (8.1) funds him; Tavernier (6.8) falls 0.2 short. Actual selling prices and free transfers are unknown."}
+    {"player": "Elvedi", "team": "LEE", "owned": false, "price": 4.6, "own_official": 0.020, "eo_est": 0.02, "xpts": 10.2, "ceiling": "high for a defender", "fixture": "EVE (H)", "why": "Best differential. Highest xPts of any listed player under 8% owned. 8, 6, 5, 3, 14 points in his last five, with 78+ minutes in each. Van Hecke (5.1, xPts 2.30, away to MCI) covers the cost at listed prices, and he would be the third LEE player, which is allowed. Net transfers +85599, so ownership is rising."},
+    {"player": "Caicedo", "team": "CHE", "owned": false, "price": 5.3, "own_official": 0.018, "eo_est": 0.02, "xpts": 9.52, "ceiling": "high", "fixture": "NEW (H)", "why": "16 and 15 points in two of his last five, but 1, 4 and 3 in the others, so the xPts leans on two hauls. Affordable from Tavernier (6.6, xPts 2.02) and would be the third CHE player. On 4 yellow cards, so close to a suspension."},
+    {"player": "Tzolis", "team": "ARS", "owned": false, "price": 6.0, "own_official": 0.043, "eo_est": 0.04, "xpts": 5.71, "ceiling": "high", "fixture": "IPS (H)", "why": "Started the last four with 9, 6, 3, 10 points and has one of the best fixtures of the week. Lower xPts than Caicedo. Affordable from Tavernier and would be the third ARS player. Saka is listed as expected back on 2 Jan, which could threaten his minutes."},
+    {"player": "Hume", "team": "SUN", "owned": false, "price": 4.2, "own_official": 0.041, "eo_est": 0.04, "xpts": 8.71, "ceiling": "medium", "fixture": "HUL (H)", "why": "Budget defender with 90 minutes in each of the last six and 14 and 8 among his last five scores. An alternative to Elvedi if a fourth-club spread is preferred."}
   ],
   "differentials_blocked": [
-    {"player": "Gomez", "team": "BHA", "own_official": 0.062, "xpts": 9.04, "reason": "Already at 3 BHA (Vuskovic, De Cuyper, Groß)"},
-    {"player": "F.Kadıoğlu", "team": "BHA", "own_official": 0.013, "xpts": 8.72, "reason": "Already at 3 BHA"},
-    {"player": "Elvedi", "team": "LEE", "own_official": 0.008, "xpts": 7.59, "reason": "Already at 3 LEE (Trafford, Muharemović, Calvert-Lewin)"},
-    {"player": "Alysson", "team": "AVL", "own_official": 0.039, "xpts": 7.5, "reason": "Fails the rotation gate: 45, 15, 72 minutes in the last three"}
+    {"player": "Gomez", "team": "BHA", "own_official": 0.075, "xpts": 9.53, "reason": "Already at 3 BHA (Vuskovic, De Cuyper, Groß)"},
+    {"player": "F.Kadıoğlu", "team": "BHA", "own_official": 0.015, "xpts": 8.69, "reason": "Already at 3 BHA"}
   ],
   "rank_risks": [
-    {"risk": "Fading Haaland as captain", "severity": "high", "detail": "The largest single swing. A repeat of his 13 points would lose 13 to every manager who captains him, offset only by your own captain's points. A 67-point gap with GW17-38 to play does not require an armband gamble."},
-    {"risk": "Unowned players with 20%+ overall ownership", "severity": "medium", "detail": "Gabriel 31.0% (xPts 6.32), N.Jackson 30.0% (6.07), Verbruggen 28.7% (9.90), B.Fernandes 20.7% (11.91). Verbruggen is blocked by the BHA limit, and a BHA clean sheet already pays through De Cuyper and Vuskovic. B.Fernandes is the one with the biggest haul risk."},
-    {"risk": "Barnes left on the bench again", "severity": "medium", "detail": "He was benched in the GW16 picks and scored 18. He is 24.8% owned with net transfers +227630 and xPts 11.02, second in the pool."},
-    {"risk": "Leader overlap unknown", "severity": "info", "detail": "ztorlafax's squad is not in the inputs, so it is not known whether any differential here is one against the leader."}
+    {"risk": "Fading Haaland as captain", "severity": "high", "detail": "The largest single swing. A 13-point Haaland game would lose 13 to every manager who captains him, offset only by your own captain's points. A gap of 82 with 20 gameweeks left does not require an armband gamble; take the risk in the lower-owned squad places instead."},
+    {"risk": "Not owning Rogers", "severity": "medium", "detail": "44.7% owned with xPts 8.39. At listed prices only Wirtz (8.1 plus 0.2 in the bank) funds him (8.2) among the midfielders, and Wirtz is 37.7% owned with COV at home, so the swap trades one template exposure for another. Actual selling prices and free transfers are unknown."},
+    {"risk": "João Pedro starting or on the bench", "severity": "medium", "detail": "The rotation gate says bench him (two substitute appearances under 60 minutes in the last three). The cost of benching is his 39.0% ownership and 17 points in his one recent start. Team news could change this."},
+    {"risk": "B.Fernandes not owned", "severity": "medium", "detail": "22.0% owned, estimated EO 0.25, xPts 10.70, away to BHA. At 11.8 he cannot be reached in one transfer without selling Haaland."},
+    {"risk": "Verbruggen not owned", "severity": "low", "detail": "29.1% owned, xPts 9.49, but blocked by the BHA limit. A BHA clean sheet already pays through De Cuyper and Vuskovic."},
+    {"risk": "Leader overlap unknown", "severity": "info", "detail": "Ohmbappe's squad is not in the inputs, so it is not known whether any differential here is one against the leader."}
   ]
 }
